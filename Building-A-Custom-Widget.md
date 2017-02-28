@@ -40,12 +40,15 @@ if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
             //Widget Framework
             var widgetName = "HelloWorld";
             Akumina.Digispace.WidgetPropertyViews.AddViewForProperty(widgetName,"DisplayTemplateUrl", "TemplatePicker");
-            _cur.Prerender();
+           
+           _cur.Prerender();
         };
         this.Prerender = function () {
             var targetDiv = this.HelloWorldRequest.SenderId;
             $("#" + targetDiv).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
+            //subscribe to loader completed event, this is fired at the end of the DWP page lifecycle
             Akumina.Digispace.AppPart.Eventing.Subscribe('/loader/completed/', _cur.Render);
+            //subscribe to refresh event, called by Widget Manager on DWP
             Akumina.Digispace.AppPart.Eventing.Subscribe('/widget/updated/', _cur.RefreshWidget);
         };
         this.Render = function () {
