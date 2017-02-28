@@ -1,7 +1,9 @@
 Welcome to the AkuminaTraining wiki!
 
 
-`if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
+```Javascript
+
+if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
      Akumina.AddIn.HelloWorldWidget = function () {
      var _cur = this;
      this.GetPropertyValue = function (requestIn, key, defaultValue) {
@@ -12,4 +14,4 @@ Welcome to the AkuminaTraining wiki!
             propertyValue = requestIn[prop];
             break;
          }
-`
+```
