@@ -33,6 +33,7 @@ if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
             requestOut.Test = _cur.GetPropertyValue(requestIn, "test", "");
             return requestOut;
         };
+        //"Init" is the main function called from the framework, everything else is specific to this widget
         this.Init = function (HelloWorldRequest) {
             _cur.HelloWorldRequest = _cur.SetDefaultsProperties(HelloWorldRequest);
             _cur.HelloWorldRequest.EditMode = Akumina.AddIn.Utilities.getEditMode();
