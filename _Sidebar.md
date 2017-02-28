@@ -1,2 +1,2 @@
-* Test
+* Akumina Framework
   * Test2
