@@ -69,3 +69,70 @@ function ListItems(data) {
 	{{/if}}
 </div>
 ```
+##Widget Manager - Widget Definition
+As this is a GLC widget we will be editing the GenericList widget within the Widget Manager.
+<insert image here>
+We will only be adding our new views to the WidgetViews section
+<insert image here>
+###WidgetViews
+####ListItems-Table
+#####View Name
+ListItems-Table
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/ListItems.html
+####ListItems-List
+#####View Name
+ListItems-List
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/ListItems2.html
+
+##Widget Manager - Widget Instance
+<insert image here>
+<insert image here>
+###Title
+ListItems1
+###WidgetProperties
+#####selectfields
+Title,Value
+#####listname
+Sample_AK
+#####callbackmethod
+ListItems
+###WidgetOptions
+####ListItems-Table
+#####Display View
+Checked
+#####Selected View
+Selected
+####ListItems-List
+#####Display View
+Checked
+#####Selected View
+Not Selected
+
+##Widget Manager - Widget Snippet
+<insert image here>
+
+##Widget Manager - Changing the View
+<insert image here>
+<insert image here>
+
+##Adding to the Dashboard
+###How to Deploy
+1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the ListItems GLC we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
+2. Navigate to the Dashboard.aspx page of your site. Click Customize, check ListItemsDashboard. Click Save.
+3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+4. Refresh the page. You will see your GLC List Items Widget
+
+###Dashboard Widget Manager
+<insert image here>
+####Title
+ListItemsDashboard
+####Widget Instance
+ListItems1
+####IsEnabled
+Checked
+
+###Screenshots
+<insert image here>
+<insert image here>
