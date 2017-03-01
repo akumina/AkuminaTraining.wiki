@@ -125,5 +125,31 @@ this.RefreshWidget resets the properties and calls this.Render
 </div>
 ```
 
+##Widget Manager - Widget Definition
+<insert image here>
+###WidgetName
+HelloWorld
+###WidgetClass
+Akumina.AddIn.HelloWorldWidget
+###WidgetProperties
+#####Property Name
+Test
+#####Property Value
+default
+#####Property Type
+Text
+###WidgetViews
+####View 1
+#####View Name
+View 1
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/helloworld1.html
+####View 2
+#####View Name
+View 2
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/helloworld2.html
+
+
 
 
