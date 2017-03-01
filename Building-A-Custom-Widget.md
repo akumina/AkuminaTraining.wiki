@@ -109,3 +109,21 @@ this.Render gets the data and the template
 ###this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
 
+##Templates
+
+####helloworld1.html
+```html
+<div class="interAction">
+  <h1 style="color:green;">View 1!!! - This is the coolest view: {{Test}}</h1>
+</div>
+```
+
+####helloworld2.html
+```html
+<div class="interAction">
+   <h1 style="color:red;">View 2: This is the view 2! {{Test}}</h1>
+</div>
+```
+
+
+
