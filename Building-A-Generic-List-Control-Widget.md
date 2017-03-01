@@ -24,4 +24,48 @@ In this document we will go through an example of using the Digital Workplace wi
 Create a new custom list called ‘Sample_AK’. Add an additional column called ‘Value’ with the type ‘Single Line of Text’. Add the following values to the list.
 <insert image here>
 
-
+##Callback
+```javascript
+function ListItems(data) {    
+    var itemList = {};
+    itemList.Items = [];
+    for (var i = 0; i < data.Items.length; i++) {
+	
+        itemList.Items.push({ Key: data.Items[i].Title, Value: data.Items[i].Value });
+    }
+    return itemList;
+}
+```
+##Templates
+###ListItems.html
+```html
+<div>   
+    {{#if Items}}
+    <table>
+        <thead>
+            <tr><th>Key</th><th>Value</th></tr>
+        </thead>
+        {{#Items}}
+            <tr><td>{{Key}}</td><td>{{Value}}</td></tr>
+        {{/Items}}
+    </table> 
+    {{else}}
+        No Items available.
+	{{/if}}
+</div>
+```
+###ListItems2.html
+```html
+{{debug}}
+<div>
+	{{#if Items}}
+	<ul>
+		{{#Items}}
+		<li><strong>Key:</strong> {{Key}}, <strong>Value:</strong> {{Value}}</li>
+		{{/Items}}
+	</ul>
+	{{else}}
+		<h2>No Items available</h2>
+	{{/if}}
+</div>
+```
