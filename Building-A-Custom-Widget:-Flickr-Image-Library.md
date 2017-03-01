@@ -182,3 +182,44 @@ Create a file called FlickrGallery.html and paste the markup below within
     });
 </script>
 ```
+
+##Widget Manager - Widget Definition
+<insert image here>
+###WidgetName
+Flickr
+###WidgetClass
+Akumina.AddIn.FlickrWidget
+###WidgetProperties
+#####Property Name
+tags
+#####Friendly Name
+tags
+#####Property Value
+cat
+Property Type
+Text
+###Widget Views
+####View 1
+#####View Name
+View 1
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/FlickrGallery.html
+
+##Widget Manager - Widget Instance
+<insert image here>
+###Title
+Flickr 1
+###WidgetOptions
+####View 1
+#####Display View
+Checked
+#####Selected View
+Selected
+
+##Widget Manager - Widget Snippet
+<insert image here>
+
+##Widget Manager - Change the Property Value
+In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your FlickrWidget to bring up the Widget Manager. Change the tags value to havanese. Click Update.
+<insert image here>
+<insert image here>
