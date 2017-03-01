@@ -10,6 +10,6 @@ In the WidgetProperties Panel, find the callbacktype property. Type in customdat
 
 ###dataloadproperties
 Within the WidgetProperties Panel there is a property called dataloadproperties. Here we can define custom properties to pass to our customdataload callback. This is crucial in customizing the data retrieval of the callback. Custom properties and their respective values should be defined in the following fashion:
-```json
+```html
 {‘<PropertyName1>’:’<Value>’,’<PropertyName2>’:’<Value>’,…,‘<PropertyNameX>’:’<Value>’}
 ```
