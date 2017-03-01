@@ -125,5 +125,83 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 		};
 	}
 };
+```
+###if ((typeof Akumina.AddIn.StockTickerWidget) === ‘undefined’)
+We define the Stock Ticker widget with this line.
+###this.GetPropertyValue
+Helper method to get properties
+###this.SetDefaultProperties
+We set the default values to properties if nothing is passed in for them.
+###this.Init
+this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
+###this.Prerender
+this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
+###this.Render
+We make a GET call to google finance with our stocklist values as paramters. Upon successful query we call the Success function
+###this.Success
+We assign the results from our GET to values to be used in our template
+###this.BindTemplate
+We bind our data to our template and render
+###this.RefreshWidget
+this.RefreshWidget resets the properties and calls this.Render
 
+##Template
+Create a file called StockTicker.html and paste the following markup within
+```html
+<style>
+    .ia-announcement-wrapper
+    {
+        background-color:white; 
+		padding:10px;
+    }
+</style>
+<div class="interAction">
+    <div class="ia-announcement-wrapper">
+        <div class="ia-control-header">
+            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
+            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
+        </div>
+        <div class="ia-announcements">
+            <ul>
+                {{#Items}}
+                <li>
+                    <h4 class="ia-announcement-title"><a href="{{Url}}">{{StockTitle}}</a></h4>
+					{{#if Positive}}
+                    <p class="ia-annoucement-summary">{{Price}} <font color="green"> {{Differential}} ({{Percent}}%)</font>
+					<br/>
+					{{Time}}</p>
+					{{else}}
+					<p class="ia-annoucement-summary">{{Price}} <font color="red"> {{Differential}} ({{Percent}}%)</font>
+					<br/>
+					{{Time}}</p>
+					{{/if}}
+                </li>
+                {{/Items}}
+            </ul>
+        </div>
+    </div>
+</div>
+```
+Create a file called StockTickerChart.html and paste the following markup within
+```html
+<style>
+    .ia-announcement-wrapper
+    {
+        background-color:white; 
+		padding:10px;
+    }
+</style>
+<div class="interAction">
+    <div class="ia-announcement-wrapper">
+        <div class="ia-control-header">
+            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
+            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
+        </div>
+        <div class="ia-announcements">
+		{{#Items}}
+            <img class="stockticker-chart" src="{{Chart}}">
+		{{/Items}}
+        </div>
+    </div>
+</div>
 ```
