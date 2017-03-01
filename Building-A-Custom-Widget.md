@@ -9,7 +9,7 @@ Digital	Workplace site.	When building a	Custom Widget you will need to create th
 
 # Hello World Widget
 ##Screenshot
->insert image here<
+<insert image here>
 ##How to Deploy
 *Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 *Paste the Widget Definition within digitalworkplace.custom.js
