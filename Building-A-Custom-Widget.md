@@ -150,6 +150,49 @@ View 2
 #####Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/helloworld2.html
 
+##Widget Manager - Widget Instance
+Most of the fields here will be auto generated
+<insert image here>
+
+###Title
+Instance 1
+###WidgetOptions
+####View 1
+#####Display View
+Checked
+#####Selected View
+Selected
+####View 2
+#####Display View
+Checked
+
+##Widget Manager - Widget Snippet
+<insert image here>
+
+##Widget Manager - Change the View
+In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your HelloWorldWidget to bring up the Widget Manager. Change the View to View 2. Click Update.
+<insert image here>
+<insert image here>
+
+##Adding to the Dashboard
+###How to Deploy
+1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then click Add New. Add the instance of the HelloWorldWidget we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
+2. Navigate to the Dashboard.aspx page of your site. Click Customize, check HelloWorldDashboard. Click Save
+3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+4. Refresh the page. You will see your Hello World Widget
+
+###Dashboard Widget Manager
+<insert image here>
+####Title
+HelloWorldDashboard
+####Widget Instance
+Instance 1
+####IsEnabled
+Checked
+###Screenshots
+<insert image here>
+<insert image here>
+
 
 
 
