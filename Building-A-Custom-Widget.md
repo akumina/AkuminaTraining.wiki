@@ -8,8 +8,10 @@ Digital	Workplace site.	When building a	Custom Widget you will need to create th
 * The View Template
 
 # Hello World Widget
+
 ##Screenshot
 <insert image here>
+
 ##How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 2. Paste the Widget Definition within digitalworkplace.custom.js
@@ -22,7 +24,7 @@ Digital	Workplace site.	When building a	Custom Widget you will need to create th
 9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 10. Refresh the page. You will see your Hello World Widget
 
-
+##Widget Definition
 ```Javascript
 
 if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
@@ -86,4 +88,24 @@ if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
 }
 
 ```
+###if ((typeofAkumina.AddIn.HelloWorldWidget) === 'undefined')
+We define the widget name with this line. Naming will follow the convention of **Akumina.AddIn**.<WidgetName>
+
+###this.GetPropertyValue
+Helper method to get properties
+
+###this.SetDefaultProperties
+We set the default values to properties if nothing is passed in for them.
+
+###this.Init
+this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
+
+###this.Prerender
+this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
+
+###this.Render
+this.Render gets the data and the template
+
+###this.RefreshWidget
+this.RefreshWidget resets the properties and calls this.Render
 
