@@ -49,26 +49,26 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
             _cur.hostUrl = decodeURIComponent(Akumina.AddIn.Utilities.getQueryStringParameter("SPHostUrl", ""));
             _cur.StockTickerRequest = _cur.SetDefaultsProperties(StockTickerRequest);
             _cur.StockTickerRequest.EditMode = Akumina.AddIn.Utilities.getEditMode();
-	    var widgetName = "StockTicker";
+			var widgetName = "StockTicker";
             Akumina.Digispace.WidgetPropertyViews.AddViewForProperty(widgetName, "DisplayTemplateUrl", "TemplatePicker");
 			
             _cur.Prerender();
         };
 		
-	this.Prerender = function () {
+		this.Prerender = function () {
             var targetDiv = this.StockTickerRequest.SenderId;
             $("#" + targetDiv).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
             Akumina.Digispace.AppPart.Eventing.Subscribe('/loader/completed/', _cur.Render);
 			Akumina.Digispace.AppPart.Eventing.Subscribe('/widget/updated/', _cur.RefreshWidget);
         };
 		
-	this.Render = function () {
+		this.Render = function () {
             
             var stocklist = _cur.StockTickerRequest.StockList;
 			
 			$.getJSON('https://finance.google.com/finance/info?client=ig&q=' + stocklist + '&callback=?', function (response) {
 						_cur.Success(response);
-					});
+			});
 		};
 		
 		this.RefreshWidget = function (newProps) {
@@ -83,46 +83,47 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 		this.Success = function(response)
 		{
 			var data = {};
-                        data.Items = [];
+		    data.Items = [];
 			data.SenderId = _cur.StockTickerRequest.SenderId;
-                        for (i = 0; i < response.length; i++) {
-			        var stockInfo = response[i];	
-                                var title = stockInfo.t;
-                                var url = "http://finance.yahoo.com/q?s=" + stockInfo.t;
-			        var chart = "http://chart.finance.yahoo.com/z?s=" + stockInfo.t + "&t=1d";
+			for (i = 0; i < response.length; i++) {
+				var stockInfo = response[i];	
+				var title = stockInfo.t;
+				var url = "http://finance.yahoo.com/q?s=" + stockInfo.t;
+				var chart = "http://chart.finance.yahoo.com/z?s=" + stockInfo.t + "&t=1d";
 				var changeValue = parseFloat(stockInfo.c);
 				var changeIsPositive = changeValue >= 0;
-                                var stockPrice = stockInfo.l;
+				var stockPrice = stockInfo.l;
 				var differential = stockInfo.c;
 				var percent = stockInfo.cp;
 				var time = stockInfo.lt;
 					
 					
-                                var stockItem = {
-                                        "Title": title,
-                                        "StockTitle": title, 
-                                        "Url": url,
-				        "Positive": changeIsPositive,
+				var stockItem = {
+					"Title": title,
+					"StockTitle": title, 
+					"Url": url,
+					"Positive": changeIsPositive,
 					"Price": stockPrice,
 					"Differential": differential,
 					"Percent": percent,
 					"Time": time,
 					"Chart": chart
 
-                                 };                    
-                                data.Items.push(stockItem);
-                       }				
+				};                    
+				data.Items.push(stockItem);
+		    }				
 			
-		       if (!_cur.StockTickerRequest.EditMode) {
+		    if (!_cur.StockTickerRequest.EditMode) {
 				_cur.BindTemplate(_cur.StockTickerRequest.DisplayTemplateUrl, data, _cur.StockTickerRequest.SenderId);
-		       }		
+		    }		
 		};
             
-		 this.BindTemplate = function (templateUri, data, targetDiv) {
-                     new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
-                          $("#" + targetDiv).html(html);
-                      });
-                };
-         }
+		this.BindTemplate = function (templateUri, data, targetDiv) {
+			new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
+			    $("#" + targetDiv).html(html);
+		    });
+		};
+	}
 };
 
+```
