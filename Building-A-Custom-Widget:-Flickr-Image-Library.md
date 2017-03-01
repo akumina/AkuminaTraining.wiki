@@ -138,3 +138,47 @@ We assign the results from our GET to values to be used in our template
 We bind our data to our template and render
 ###this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
+
+##Template
+Create a file called FlickrGallery.html and paste the markup below within
+```html
+<div class="interAction">
+    <div class="row">
+        <div class="small-12 columns">
+            <div class="ak-media-tabs">
+                <h1 class="ak-media-tab">{{Title}}</h1>
+            </div>
+            <div class="ak-photo-list">
+                <ul id="ak-photo-container">
+					{{#if Items}}
+                    {{#Items}}
+                    <li>
+                        <a href="#photo-popup" class="ak-photo-link">
+                            <div class="ak-photo-image">
+                                <img src="{{Image}}">
+							</div>
+                        </a>
+                    </li>
+                    {{/Items}}
+					{{else}}
+					<h4>No Photos Found</h4>
+                </ul>
+            </div>
+            <div class="holder"></div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    $('.ak-photo-link').magnificPopup({
+        type: 'inline',
+        preloader: false,
+        closeBtnInside: true,
+        showCloseBtn: true,
+        fixedBgPos: true,
+        mainClass: 'ak-photo-modal'
+    });
+    $('.ak-photo-link').on('click', function () {
+        $('.imagepreview').attr('src', $(this).find('img').attr('src'));
+    });
+</script>
+```
