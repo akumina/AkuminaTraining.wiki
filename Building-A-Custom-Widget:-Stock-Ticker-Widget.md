@@ -205,3 +205,79 @@ Create a file called StockTickerChart.html and paste the following markup within
     </div>
 </div>
 ```
+##Widget Manager - Widget Definition
+<insert image here>
+###WidgetName
+StockTicker
+###WidgetClass
+Akumina.AddIn.StockTickerWidget
+###WidgetProperties
+#####Property Name
+Stocklist
+#####Property Value
+MSFT,APPL,ATVI,AMZN,GOOG
+#####Property Type
+Text
+###WidgetViews
+<insert image here>
+####View 1
+#####View Name
+View 1
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/StockList.html
+####View 2
+#####View Name
+View 2
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/StockListChart.html
+
+##Widget Manager – Widget Instance
+<insert image here>
+###Title
+Stock Ticker 1
+###WidgetProperties
+####Stocklist – Property Value
+MSFT,AAPL,ATVI,AMZN,GOOG
+###WidgetOptions
+####View 1
+#####Display View
+Checked
+#####Selected View
+Selected
+####View 2
+#####Display View
+Checked
+#####Selected View
+Selected
+
+##Widget Manager - Widget Snippet
+<insert image here>
+
+##Widget Manager – Change the View and Property Value
+In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your StockTickerWidget to bring up the Widget Manager. Change the view to View 2. Add TSLA to the stocklist. Click Update. The new view will be showing daily charts for all of the stocks and the TSLA stock info will now appear
+<insert image here>
+<insert image here>
+
+##Adding to the Dashboard
+###How to Deploy
+1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the StockTickerWidget we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
+2. Navigate to the Dashboard.aspx page of your site. Click Customize, check StockTickerDashboard. Click Save.
+3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+4. Refresh the page. You will see your StockTickerWidget
+
+###Dashboard
+<insert image here>
+####Title
+StockTickerDashboard
+####Widget Instance
+Stock Ticker 1
+####IsEnabled
+Checked
+
+###Screenshots
+<insert image here>
+<insert image here>
+
+
+
+
