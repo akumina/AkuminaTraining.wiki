@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 In this	document we will go through examples of	using the Digital Workplace widget framework to	build a	Custom Widget.	A Custom Widget	is needed when we want to utilize data	that is not stored within a SharePoint list on your	
 Digital	Workplace site.	When building a	Custom Widget you will need to create the following elements:
@@ -8,6 +8,20 @@ Digital	Workplace site.	When building a	Custom Widget you will need to create th
 * The View Template
 
 # Hello World Widget
+##Screenshot
+>insert image here<
+##How to Deploy
+*Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+*Paste the Widget Definition within digitalworkplace.custom.js
+*Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+*In the Management Apps tab of Interchange, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (helloworld1.html). Click “Save”. Repeat for helloworld2.html.
+*In the Management Apps tab of Interchange, click on the Widget Manager app. Then click on Add Widget. Create your widget with the values in the Widget Manager – Widget Definition section. Click Save & Exit
+*In the Manage Widgets window, find HelloWorld and click its ‘View Widget Definitions’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
+*Copy the Widget Snippet of your Widget Instance.
+*Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
+*Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+*Refresh the page. You will see your Hello World Widget
+
 
 ```Javascript
 
