@@ -13,3 +13,61 @@ Within the WidgetProperties Panel there is a property called dataloadproperties.
 ```html
 {‘<PropertyName1>’:’<Value>’,’<PropertyName2>’:’<Value>’,…,‘<PropertyNameX>’:’<Value>’}
 ```
+<insert image here>
+##Callback
+When building a Customdataload callback our code will follow the form below:
+```javascript
+function CustomDataLoadCallback(listRequest, def) {
+    var me = this;	
+    var context = new SP.ClientContext();
+
+var dataProperties = JSON.parse(listRequest.dataLoadProperties.replace(/'/g, "\""));
+var customParam = dataProperties.customparam;
+
+//Retrieve any other necessary data
+
+    context.executeQueryAsync(
+		Function.createDelegate(me, function () { Successhandler(listRequest, def); }),
+		Function.createDelegate(me, function (sender, args) { Errorhandler(listRequest, def); })
+	);
+	
+}
+
+function Successhandler(listRequest, def) {
+	var result = {};
+
+	//Add data to result properties
+	//These properties will be bound to the template
+	
+	def.resolve({ response: result });
+   
+}
+
+function Errorhandler(listRequest, def) {
+	def.reject();
+}
+```
+###function CustomDataLoadCallback(listrequest, def)
+This is the callback form that the customdataload callback looks for.
+####listrequest
+The GLC properties can be accessed directly from this object. 
+####def
+This is the jquery deferred object. It is included with every customdataload callback. It is resolved or rejected based on the retrieval of data.
+
+###var dataProperties = JSON.parse(listRequest.dataLoadProperties.replace(/'/g, "\""));
+Here is where we retrieve our dataloadproperties value as an object.
+
+###context.executeQueryAsync
+Our customdataload callback requires us to fire a request that has a success and a fail case.
+
+###function Successhandler(listRequest, def)
+In our success handler we assign our data to appropriate Mustache Icons for our template. Think of this as where we would do the job of a standard GLC callback.
+####var result = {}
+The object we will bind to the template
+####def.resolve({ response: result });
+We resolve the deferred object, which sends the result object to be bound to the template.
+
+###function Errorhandler(listRequest, def)
+In our error handler we will reject our deferred object and implement proper error handling
+####def.reject();
+We reject our deferred object.
