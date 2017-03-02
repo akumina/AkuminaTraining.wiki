@@ -14,12 +14,14 @@ In this widget we will manually access a list using a Customdataloadcallback
 9. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
 10. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 11. Refresh the page. You will see your widget displaying items from Sample_AK
+
 ##List
 <insert image here>
+
 ##Customdataload Callback
 ```javascript
 function MyCustomDataCallback(listRequest, def) {
-	var me = this;
+    var me = this;
 	
     var utils = Akumina.AddIn.Utilities;
     var web;
