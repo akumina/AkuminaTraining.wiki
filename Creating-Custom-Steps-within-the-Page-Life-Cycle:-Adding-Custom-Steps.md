@@ -5,9 +5,9 @@ In our code, we can add a custom step after a core step using the format below
 ```javascript
 Akumina.Digispace.Loader.AddStepsAfter("<CoreStepName>", [{ name: "<NewStepName>", callback: <NewStepFunction> }]);
 ```
-#####<CoreStepName>
+#####CoreStepName
 Replace this with the name of the Core Step you are adding after, ie “Auto Clear Local Cache”. They are listed under the Core Steps section.
-#####<NewStepName>
+#####NewStepName
 Replace this with the name of your new step
-#####<NewStepFunction>
+#####NewStepFunction
 Replace this with the name of the function that executes your step code.
