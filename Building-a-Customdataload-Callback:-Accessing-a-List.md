@@ -102,3 +102,27 @@ function CustomDataErrorhandler(listRequest, def) {
 We will be using the ListItems.html template from the Hello World Sample
 ##Widget Manager - Widget Definition
 We are using the same view as the Hello World Sample
+##Widget Manager - Widget Instance
+<insert image here>
+###Title
+ListItems CustomData
+###WidgetProperties
+#####selectfields
+Title,Value
+#####listname
+Sample_AK
+#####callbackmethod
+MyCustomDataCallback
+#####callbacktype
+customdataload
+
+###WidgetOptions
+####ListItems
+#####Display View
+Checked
+#####Selected View
+Selected
+
+##Widget Manager - Widget Snippet
+<insert image here>
+
