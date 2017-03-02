@@ -63,3 +63,53 @@ function HelloWorldErrorhandler(listRequest, def) {
 	def.reject();
 }
 ```
+##Template
+###ListItems.html
+```html
+<div> 
+	<h2>List Items from {{ListName}}</h2>
+    {{#if Items}}
+    <table>
+        <thead>
+            <tr><th>Key</th><th>Value</th></tr>
+        </thead>
+        {{#Items}}
+            <tr><td>{{Key}}</td><td>{{Value}}</td></tr>
+        {{/Items}}
+    </table> 
+    {{else}}
+        No Items available.
+	{{/if}}
+</div>
+```
+##Widget Manager - Widget Definition
+As Customdataload callbacks run out of GLC widgets we will be editing the GenericList widget within the Widget Manager.
+<insert image here>
+We will be only ading our new view to the WidgetViews section
+<insert image here>
+###WidgetViews
+####ListItems
+#####View Name
+ListItems
+#####Relative Template Url
+/Style Library/DigitalWorkplace/Content/Templates/ListItems.html
+##Widget Manager - Widget Instance
+<insert image here>
+###Title
+HelloWorld – Customdatacallback
+###WidgetProperties
+#####callbackmethod
+MyHelloWorldDataCallback
+#####callbacktype
+customdataload
+#####dataloadproperties
+{‘first’:’Hello’,’second’:’World’}
+###WidgetOptions
+####ListItems
+#####Display View
+Checked
+#####Selected View
+Selected
+##Widget Manager - Widget Snippet
+
+
