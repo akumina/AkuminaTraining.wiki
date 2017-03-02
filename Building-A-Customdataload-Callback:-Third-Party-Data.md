@@ -64,7 +64,7 @@ function FlickrError(error, def) {
 }
 ```
 ##Template
-The template, MediaGallery-Photos.html, already exists on the site. See the Akumina – Digital Workplace – Widget Manager Overview document for Retrieving View Icons from existing widgets.
+The template, MediaGallery-Photos.html, already exists on the site. See the [Widget Manager: Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons) page on how to retrieve view icons from existing widgets.
 ##Widget Manager – Widget Definition
 As we are using the existing Media Photo Gallery template we do not need to assign a new view to the GenericList definition.
 ##Widget Manager - Widget Instance
