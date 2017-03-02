@@ -10,18 +10,21 @@ Added after Load User Language Settings
 ##Display Site Logo
 Retrieve the Site logo image and add it to the master page.
 Added after Get Loading Template
+
 **Events fired:**
 * /loader/onexecuted/
 
 ##Initializing Rail
 Retrieves Rail Items from Cache or Rail_AK list if the cache is empty.
 Added after Fetching User Properties
+
 **Events fired:**
 * /loader/onexecuted/
 
 ##Initialize Search Fields
 Bind the Search Fields within the Digital Workplace Master Page to the Site Search
 Added after Load Dashboard Widgets
+
 **Events fired:**
 * /loader/onexecuted/
 
