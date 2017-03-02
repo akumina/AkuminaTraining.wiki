@@ -8,7 +8,7 @@ In this widget we will manually access a list using a Customdataloadcallback
 3. Paste the Customdataload Callback within digitalworkplace.custom.js
 4. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 5. *Only if you have not completed the Hello World example on this site:* In the Management Apps tab of Interchange, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (ListItems.html). Click “Save”. 
-6. ***Only if you have not completed the Hello World example on this site:*** In the Management Apps tab of Interchange, click on the Widget Manager app. Then in the list of Widgets find the GenericList widget. Click Edit. Add our newly added templates to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
+6. *Only if you have not completed the Hello World example on this site:* In the Management Apps tab of Interchange, click on the Widget Manager app. Then in the list of Widgets find the GenericList widget. Click Edit. Add our newly added templates to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
 7. In the Manage Widgets window, find the GenericList widget and click its ‘View Instances’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
 8. Copy the Widget Snippet of your Widget Instance.
 9. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
