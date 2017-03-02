@@ -103,7 +103,7 @@ function CustomDataErrorhandler(listRequest, def) {
 ##Template
 We will be using the ListItems.html template from the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#template)
 ##Widget Manager - Widget Definition
-We are using the same view as the Hello World Sample
+We are using the same view as the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#widget-manager---widget-definition)
 ##Widget Manager - Widget Instance
 <insert image here>
 ###Title
