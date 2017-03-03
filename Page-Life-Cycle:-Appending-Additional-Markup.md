@@ -8,6 +8,7 @@ We will create a custom step that adds markup to the footer of a Digital Workpla
 5. Navigate to a page on your Digital Workplace site
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The custom markup will be added to the footer.
+
 ##Template
 Create a file called CustomTemplate.html and paste the following code within
 ```html
