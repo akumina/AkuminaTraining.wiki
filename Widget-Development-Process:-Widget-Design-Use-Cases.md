@@ -128,5 +128,67 @@ To answer this question, Sarah compares to output of the existing control to her
 The first requirement is met by the output. However, the last two requirements are not. The existing control only retrieves 4 stories, not 10, and the stories do not display one at a time on a carousel. The answer to this question is no. Sarah will need to create a custom **Template.** Add the new template to the RssNews control. Create a new instance of the control using the new template and grab the **Widget Snippet** from it. For details on how to use an **Existing Widget** with a custom Template, see the Akumina - Digital Workplace – Widget Manager Overview Document.
 
 
+##Use Case 4
+Praneet has been tasked with creating a Featured Event widget by his company’s HR department. After meeting with Director of HR he has gathered the following requirements:
+* The Featured Event widget needs to be on the HR department’s home page
+* Members of the HR department need to be able to add and edit events via InterChange
+* Each individual event must link to a page for each event
+* A featured event has a title and description, the description will only appear on the page though
+* A featured event has the start date and time
+* A featured event as an image, when the user clicks on the image it will send them to the page.
+* The widget will not feature past events
+
+###Does the functionality of proposed control resemble that of an existing control?
+Praneet opens up the widget manager and searches through the widget instances. He sees a widget called ‘ImportantDates’ that looks promising.
+<insert image here>
+Praneet investigates further by editing the widget instance. He notes that the widget is referring to data stored in a list called ‘ImportantDates_AK’.
+<insert image here>
+Praneet creates a new page on the site, adds a content editor, and pastes the snippet within.
+<insert image here>
+
+Praneet notes that although the widget does not identically conform to his requirements, it is displaying event dates, titles, and descriptions. This is enough for him to continue exploring using it. He concludes that this existing widget resembles the proposed widget. The answer to this question is **yes.**
+
+###Does the data model of existing control contain the required columns of the data model for the proposed control?
+
+From the requirements, Praneet can deduce that the required columns for the data model of the proposed control are the following:
+* A Text field for the Title field
+* A Date field for the Start Date field
+* A Date field for the Expires field
+* A Text field for the Description field
+* A Hyperlink field for the FriendlyUrl field
+* An Image field for the Image field
+Praneet compares these columns to those of ImportantDates_AK
+<insert image here>
+
+Praneet observes that an Image column is missing and concludes that the data model of items in ImportantDates_AK does not contain the required columns for the data model of the proposed control. The answer to this question is no.
+
+###Does the data for proposed control sit inside SharePoint?
+
+Praneet recalls the following requirement.
+* Members of the HR department need to be able to add and edit events via InterChange
+
+Since users are adding and editing content in InterChange the data is being stored in a SharePoint list. The answer to this question is **yes.** Praneet will need to build a new **Generic List Widget.** He will need to create a custom **SharePoint List,** which he will base off of the ImportantDates_AK but with additional columns. In addition, he will need to define a custom **Callback** function in digitalworkplace.custom.js, upload a custom **Template,** create a new instance of the GenericList widget using this template, and the **Widget Snippet** from this instance. For details on how to build a **Generic List Control** see the Akumina - Digital Workplace – GLC Quick Start Document.
+
+##Use Case 5
+Zoran has been tasked with creating a Stock Ticker widget by his company’s Finance Department. After a meeting with the CFO he has gathered the following requirements
+* The widget will need to display current stock prices
+* The widget will need to allow users to customize what symbols they want the stock prices for
+* The widget will need to display multiple stock prices at the same time
+* The widget will need to display the price differential
+* The widget will need to display a chart of the daily price
+
+Now that Zoran has his requirements, he starts down the Widget Design Decision Tree.
+
+###Does the functionality of proposed control resemble that of an existing control?
+Zoran searches the widget instances within the Widget Manager and he cannot find anything that is related to displaying stock prices. The answer to this question is **no.**
+
+###Does the data for proposed control sit inside SharePoint?
+Zoran recalls one of the requirements he gathered. 
+* The widget will need to display current stock prices
+
+Since the stock price has to be current, the data will need to be retrieved from a third party that is reporting stock market prices. Therefore, the data for the proposed control does not sit inside SharePoint. The answer to this question is **no**. Zoran will need to build a **Custom Widget** for this task. He will need to define a custom **Widget Definition** within digitalworkplace.custom.js, upload a custom **Template**, create a new custom widget within the Widget Manager, create a new instance of this custom widget, and the **Widget Snippet** from this instance. For details on how to build a **Custom Widget** see the Akumina - Digital Workplace – Custom Widget Document.
+
+
+
 
 
