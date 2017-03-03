@@ -160,14 +160,14 @@ From the requirements, Praneet can deduce that the required columns for the data
 Praneet compares these columns to those of ImportantDates_AK
 <insert image here>
 
-Praneet observes that an Image column is missing and concludes that the data model of items in ImportantDates_AK does not contain the required columns for the data model of the proposed control. The answer to this question is no.
+Praneet observes that an Image column is missing and concludes that the data model of items in ImportantDates_AK does not contain the required columns for the data model of the proposed control. The answer to this question is **no.**
 
 ###Does the data for proposed control sit inside SharePoint?
 
 Praneet recalls the following requirement.
 * Members of the HR department need to be able to add and edit events via InterChange
 
-Since users are adding and editing content in InterChange the data is being stored in a SharePoint list. The answer to this question is **yes.** Praneet will need to build a new **Generic List Widget.** He will need to create a custom **SharePoint List,** which he will base off of the ImportantDates_AK but with additional columns. In addition, he will need to define a custom **Callback** function in digitalworkplace.custom.js, upload a custom **Template,** create a new instance of the GenericList widget using this template, and the **Widget Snippet** from this instance. For details on how to build a **Generic List Control** see the Akumina - Digital Workplace – GLC Quick Start Document.
+Since users are adding and editing content in InterChange the data is being stored in a SharePoint list. The answer to this question is **yes.** Praneet will need to build a new **Generic List Widget.** He will need to create a custom **SharePoint List,** which he will base off of the ImportantDates_AK but with additional columns. In addition, he will need to define a custom **Callback** function in digitalworkplace.custom.js, upload a custom **Template,** create a new instance of the GenericList widget using this template, and the **Widget Snippet** from this instance. For details on how to build a **Generic List Control**, [go here](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Generic-List-Control-Widget).
 
 ##Use Case 5
 Zoran has been tasked with creating a Stock Ticker widget by his company’s Finance Department. After a meeting with the CFO he has gathered the following requirements
@@ -186,7 +186,7 @@ Zoran searches the widget instances within the Widget Manager and he cannot find
 Zoran recalls one of the requirements he gathered. 
 * The widget will need to display current stock prices
 
-Since the stock price has to be current, the data will need to be retrieved from a third party that is reporting stock market prices. Therefore, the data for the proposed control does not sit inside SharePoint. The answer to this question is **no**. Zoran will need to build a **Custom Widget** for this task. He will need to define a custom **Widget Definition** within digitalworkplace.custom.js, upload a custom **Template**, create a new custom widget within the Widget Manager, create a new instance of this custom widget, and the **Widget Snippet** from this instance. For details on how to build a **Custom Widget** see the Akumina - Digital Workplace – Custom Widget Document.
+Since the stock price has to be current, the data will need to be retrieved from a third party that is reporting stock market prices. Therefore, the data for the proposed control does not sit inside SharePoint. The answer to this question is **no**. Zoran will need to build a **Custom Widget** for this task. He will need to define a custom **Widget Definition** within digitalworkplace.custom.js, upload a custom **Template**, create a new custom widget within the Widget Manager, create a new instance of this custom widget, and the **Widget Snippet** from this instance. For details on how to build a **Custom Widget** [go here](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget).
 
 
 
