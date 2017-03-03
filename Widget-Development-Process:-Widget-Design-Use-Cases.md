@@ -125,7 +125,7 @@ To answer this question, Sarah compares to output of the existing control to her
 * Ticker should grab the top ten news stories upon retrieval
 * Ticker should display one story at a time and rotate on a timer
 
-The first requirement is met by the output. However, the last two requirements are not. The existing control only retrieves 4 stories, not 10, and the stories do not display one at a time on a carousel. The answer to this question is no. Sarah will need to create a custom **Template.** Add the new template to the RssNews control. Create a new instance of the control using the new template and grab the **Widget Snippet** from it. For details on how to use an **Existing Widget** with a custom Template, see the Akumina - Digital Workplace – Widget Manager Overview Document.
+The first requirement is met by the output. However, the last two requirements are not. The existing control only retrieves 4 stories, not 10, and the stories do not display one at a time on a carousel. The answer to this question is no. Sarah will need to create a custom **Template.** Add the new template to the RssNews control. Create a new instance of the control using the new template and grab the **Widget Snippet** from it. For details on how to use an **Existing Widget** with a custom Template, [go here](https://github.com/akumina/AkuminaTraining/wiki/Widger-Manager:-Creating-a-Custom-View-for-an-Existing-Widget).
 
 
 ##Use Case 4
