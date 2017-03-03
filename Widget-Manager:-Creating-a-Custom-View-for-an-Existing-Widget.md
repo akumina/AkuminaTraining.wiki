@@ -4,7 +4,7 @@ Sometimes Existing Widgets are close to, but do not completely meet requirements
 ##OOB Important Dates Widget
 <insert image here>
 ##How to Deploy
-1. Retrieve the View Icons from the Important Dates widget on the Home Page. See the “Retrieving View Icons” section earlier in the document. Use these icons when developing your custom template
+1. Retrieve the View Icons from the Important Dates widget on the Home Page. You can find out how to do so [here](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons). Use these icons when developing your custom template
 2. In the Management Apps tab of Interchange, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/ImportantDates” for the folder path. Click “Choose File”, navigate to your custom template (DigitalWorkspaceCustom.html). Click “Save & Exit”.
 3. In the Management Apps tab of Interchange, click on the Widget Manager app. Then find the ImportantDates widget. Click the ‘Edit’ button next to it. Add a view with the values in the Widget Manager – Widget Definition section. Click Save & Exit.
 4. In the Manage Widgets window find ImportantDates and click its ‘View Widget Definitions’ button. Then find ‘HomePage-ImportantDates’ and click its ‘Edit’ button. In the Widget Options section select your new view as shown in the Widget Manager – Widget Instance section. Click Save & Exit.
