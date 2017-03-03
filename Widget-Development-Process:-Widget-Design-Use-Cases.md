@@ -43,7 +43,7 @@ Judging from his observations of the snippet’s output in the previous question
 
 ###Does the data origin of the existing control conform to that of the proposed control?
 
-Jim notes that the existing control draws its data from the FAQ_AK list within SharePoint. Since the Sales Team wants to be able to edit FAQ entries within SharePoint he concludes that proposed control also will store its data within a single list inside of SharePoint. The answer to this question is **yes.** All Jim will need is the **Widget Snippet** of the existing FAQ widget. He gets it from the Widget Instances window that he accessed when answering the first question. For details on how to use **Existing Widgets**, see the Akumina - Digital Workplace – Widget Manager Overview Document.
+Jim notes that the existing control draws its data from the FAQ_AK list within SharePoint. Since the Sales Team wants to be able to edit FAQ entries within SharePoint he concludes that proposed control also will store its data within a single list inside of SharePoint. The answer to this question is **yes.** All Jim will need is the **Widget Snippet** of the existing FAQ widget. He gets it from the Widget Instances window that he accessed when answering the first question. For details on how to use **Existing Widgets**, see how to [Add an Existing Widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page).
 
 
 
