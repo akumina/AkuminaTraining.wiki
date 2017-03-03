@@ -48,3 +48,4 @@ function AddMyDataToUserContext() {
 ```
 ##Result
 <insert image here>
+After the site is deployed. Inspect the page and enter **Akumina.Digispace.UserContext.MyCustomProperty** into the console
