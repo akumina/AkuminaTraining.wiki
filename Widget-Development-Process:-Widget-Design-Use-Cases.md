@@ -14,9 +14,9 @@ Now that Jim has his requirements he is ready to go through the Widget Decision 
 Jim opens up the widget manager and searches through the widget instances. He notices an instance of the GenericList widget called Finance-FAQ-FAQ
 <insert image here>
 Jim investigates further by editing the app. He takes note of the fact that it refers to a list called FAQ_AK.
-<insert image here>
+![image2](https://akumina.azureedge.net/wiki/training/images/design_overview/image2.png)
 He creates a new page on the site, adds a content editor, pastes the snippet in and publishes
-<insert image here>
+![image3](https://akumina.azureedge.net/wiki/training/images/design_overview/image3.png)
 
 Jim affirms that this widget displays items comprised of questions and answers stored in a SharePoint list. This resembles the proposed control. The answer to this question is **yes.**
 
@@ -27,13 +27,13 @@ From the requirements, Jim determines that his FAQ data model has 3 required col
 * A Text field for the answer
 * A Boolean field for the Archived Item
 Jim compares these columns to the FAQ_AK list. 
-<insert image here>
+![image4](https://akumina.azureedge.net/wiki/training/images/design_overview/image4.png)
 
 The Title and Answer fields conform to his requirements for the question and answer. Jim assumes ItemOrder allows the user to reorder the items, this exceeds his requirements but doesn’t impede on what was initially requested so he is fine with it. He suspects ItemActive may work as the Archived Item field. He tests this out by modifying the item within the FAQ content app in InterChange. FAQ is configured as a slider app, so he flips ItemActive to false by hitting the On-Off switch on the item.
 
-<insert image here>
+![image5](https://akumina.azureedge.net/wiki/training/images/design_overview/image5.png)
 He clicks 'Publish' and visits his snippet he paste earlier
-<insert image here>
+![image6](https://akumina.azureedge.net/wiki/training/images/design_overview/image6.png)
 
 The question is no longer in the page, but remains in the list. The data model of the existing control does contain the required columns of the data model for the proposed control. The answer to this question is **yes.** Jim knows he can use this **Existing Widget.**
 
@@ -57,11 +57,11 @@ Now that Han has her requirements she is ready to go through the Widget Decision
 
 ###Does the functionality of the proposed control resemble that of an existing control?
 Han is viewing her company’s Digital Workplace site and notices a link on the top bar called Media Gallery. She clicks on it.
-<insert image here>
+![image7](https://akumina.azureedge.net/wiki/training/images/design_overview/image7.png)
 This navigates her to a page called MediaGalleryPhotoList.aspx. On a page there is an existing photo gallery widget.
-<insert image here>
+![image8](https://akumina.azureedge.net/wiki/training/images/design_overview/image8.png)
 Han clicks on an image and it appears as a popup.
-<insert image here>
+![image9](https://akumina.azureedge.net/wiki/training/images/design_overview/image9.png)
 
 Han affirms that this widget displays a set of images and displays them in a popup when clicked. She concludes that the functionality of this existing widget resembles that of the proposed widget. The answer to this question is **yes.**
 
@@ -70,10 +70,10 @@ From the requirements, Han determines that her Facebook Photo Gallery Data Model
 * An Image Hyperlink column called Image
 
 Han opens up the Digital Workplace Widget Manager and observes that the photo gallery widget she found is a GenericList widget instance that is pulling data from the ImageGallery_AK list.
-<insert image here>
+![image10](https://akumina.azureedge.net/wiki/training/images/design_overview/image10.png)
 
 Han decides to investigate the ImageGallery_AK list.
-<insert image here>
+![image11](https://akumina.azureedge.net/wiki/training/images/design_overview/image11.png)
 The Image column in the ImageGallery_AK list conforms to the required column in Han's data model. The answer to this question is **yes.**
 
 ###Does the output of the existing control conform to that of the proposed control?
@@ -82,8 +82,7 @@ Han recalls the requirements related to output
 * When the user clicks on an image it should be displayed in a popup
 
 She compares each requirement to the output of the existing control. Han observes that the existing control displays a set of images on the page, and the number of images to be displayed can be controlled from the Widget Manager.
-<insert image here>
-
+![image12](https://akumina.azureedge.net/wiki/training/images/design_overview/image12.png)
 The first requirement is met. Han also remembers that when she clicked on an image it was displayed in a popup. The second requirement is met. The output of the existing control conforms to the proposed control. The answer to this question is **yes.**
 
 ###Does the data origin of the existing control conform to that of the proposed control?
@@ -103,9 +102,9 @@ Now that Sarah has her requirements she is ready to go through the Widget Decisi
 ###Does the functionality of proposed control resemble that of an existing control?
 
 Sarah opens up the widget manager and searches through the widget instances. She sees a widget called ‘RssNews’ that looks promising.
-<insert image here>
+![image13](https://akumina.azureedge.net/wiki/training/images/design_overview/image13.png)
 Sarah creates a new page on the site, adds a content editor, and pastes the snippet within
-<insert image here>
+![image14](https://akumina.azureedge.net/wiki/training/images/design_overview/image14.png)
 Sarah affirms that the widget is displaying news stories that link to articles. This resembles the Proposed Control. The answer to this question is **yes.**
 
 ###Does the data model of the existing control contain the required columns of the data model for the proposed control?
@@ -115,7 +114,7 @@ From the requirements, Sarah concludes that the proposed control has 2 columns i
 
 The existing RSS news feed is a custom widget that retrieves its data from a third party. Sarah will verify the data model by inspecting the widget’s output. 
 She right clicks on the first item in the RSS Feed and sees what data is returned.
-<insert image here>
+![image15](https://akumina.azureedge.net/wiki/training/images/design_overview/image15.png)
 The item contains both a url, href=http://blogs.findlaw.com/in_house/2017/01/i-9-issues-when-hiring-foreign-workers.html, and a title, I-9 Issues When Hiring Foreign Workers. Sarah affirms that the answer to this question is **yes.** She can use an **Existing Widget.**
 
 ###Does the output of the existing control conform to that of the proposed control?
@@ -140,11 +139,11 @@ Praneet has been tasked with creating a Featured Event widget by his company’s
 
 ###Does the functionality of proposed control resemble that of an existing control?
 Praneet opens up the widget manager and searches through the widget instances. He sees a widget called ‘ImportantDates’ that looks promising.
-<insert image here>
+![image16](https://akumina.azureedge.net/wiki/training/images/design_overview/image16.png)
 Praneet investigates further by editing the widget instance. He notes that the widget is referring to data stored in a list called ‘ImportantDates_AK’.
-<insert image here>
+![image17](https://akumina.azureedge.net/wiki/training/images/design_overview/image17.png)
 Praneet creates a new page on the site, adds a content editor, and pastes the snippet within.
-<insert image here>
+![image18](https://akumina.azureedge.net/wiki/training/images/design_overview/image18.png)
 
 Praneet notes that although the widget does not identically conform to his requirements, it is displaying event dates, titles, and descriptions. This is enough for him to continue exploring using it. He concludes that this existing widget resembles the proposed widget. The answer to this question is **yes.**
 
@@ -158,7 +157,7 @@ From the requirements, Praneet can deduce that the required columns for the data
 * A Hyperlink field for the FriendlyUrl field
 * An Image field for the Image field
 Praneet compares these columns to those of ImportantDates_AK
-<insert image here>
+![image19](https://akumina.azureedge.net/wiki/training/images/design_overview/image19.png)
 
 Praneet observes that an Image column is missing and concludes that the data model of items in ImportantDates_AK does not contain the required columns for the data model of the proposed control. The answer to this question is **no.**
 
