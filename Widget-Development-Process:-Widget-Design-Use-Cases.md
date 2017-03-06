@@ -1,5 +1,5 @@
 #Widget Design Use Cases
-Consider the following use cases to help you better understand the Widget Design decision making process.
+Consider the following use cases to help you better understand the [Widget Design decision making process](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree#widget-decision-tree).
 
 ##Use Case 1
 Jim has been tasked with building a FAQ page for his company’s Sales Team. After meeting with them, the Sales Team gives Jim the following requirements
