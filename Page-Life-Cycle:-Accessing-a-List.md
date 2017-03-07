@@ -1,5 +1,7 @@
 #Accessing a List
 We will create a custom step that retrieves the first value in the Test_AK list.
+##Screenshot
+![image 11](https://akumina.azureedge.net/wiki/training/images/customdataload/image11.png)
 ##How to Deploy
 1. Create a custom SharePoint list called “Test_AK”. No additional columns are required. Add one item.
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -9,7 +11,7 @@ We will create a custom step that retrieves the first value in the Test_AK list.
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The alert should fire.
 ##List
-<insert image here>
+![image 12](https://akumina.azureedge.net/wiki/training/images/customdataload/image12.png)
 ##Code
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
@@ -63,5 +65,5 @@ function RetrieveFromList()
 }
 ```
 ##Result
-<insert image here>
+![image 13](https://akumina.azureedge.net/wiki/training/images/customdataload/image13.png)
 
