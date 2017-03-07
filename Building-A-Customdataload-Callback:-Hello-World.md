@@ -87,6 +87,7 @@ As Customdataload callbacks run out of GLC widgets we will be editing the Generi
 ![image 6](https://akumina.azureedge.net/wiki/training/images/customdataload/image6.png)
 We will be only ading our new view to the WidgetViews section
 ![image 7](https://akumina.azureedge.net/wiki/training/images/customdataload/image7.png)
+![image 9](https://akumina.azureedge.net/wiki/training/images/customdataload/image9.png)
 ###WidgetViews
 ####ListItems
 #####View Name
@@ -111,6 +112,6 @@ Checked
 #####Selected View
 Selected
 ##Widget Manager - Widget Snippet
-![image 9](https://akumina.azureedge.net/wiki/training/images/customdataload/image9.png)
+![image 10](https://akumina.azureedge.net/wiki/training/images/customdataload/image10.png)
 
 
