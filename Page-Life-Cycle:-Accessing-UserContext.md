@@ -47,5 +47,5 @@ function AddMyDataToUserContext() {
 }
 ```
 ##Result
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image2.png)
 After the site is deployed. Inspect the page and enter **Akumina.Digispace.UserContext.MyCustomProperty** into the console
