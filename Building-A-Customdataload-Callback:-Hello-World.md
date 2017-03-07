@@ -2,7 +2,7 @@
 In this widget we will display the values we set to the dataloadproperties widget property.
 
 ##Screenshot
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/customdataload/image5.png)
 
 ##How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint.
@@ -84,9 +84,9 @@ function HelloWorldErrorhandler(listRequest, def) {
 ```
 ##Widget Manager - Widget Definition
 As Customdataload callbacks run out of GLC widgets we will be editing the GenericList widget within the Widget Manager.
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/customdataload/image6.png)
 We will be only ading our new view to the WidgetViews section
-<insert image here>
+![image 7](https://akumina.azureedge.net/wiki/training/images/customdataload/image7.png)
 ###WidgetViews
 ####ListItems
 #####View Name
@@ -94,7 +94,7 @@ ListItems
 #####Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/ListItems.html
 ##Widget Manager - Widget Instance
-<insert image here>
+![image 8](https://akumina.azureedge.net/wiki/training/images/customdataload/image8.png)
 ###Title
 HelloWorld – Customdatacallback
 ###WidgetProperties
@@ -111,6 +111,6 @@ Checked
 #####Selected View
 Selected
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 9](https://akumina.azureedge.net/wiki/training/images/customdataload/image9.png)
 
 
