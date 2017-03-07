@@ -1,6 +1,6 @@
 #Custom Widget - Stock Ticker
 ##Screenshot
-<insert image here>
+![image 10](https://akumina.azureedge.net/wiki/training/images/custom_widget/image10.png)
 
 ##How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -206,7 +206,7 @@ Create a file called StockTickerChart.html and paste the following markup within
 </div>
 ```
 ##Widget Manager - Widget Definition
-<insert image here>
+![image 11](https://akumina.azureedge.net/wiki/training/images/custom_widget/image11.png)
 ###WidgetName
 StockTicker
 ###WidgetClass
@@ -219,7 +219,7 @@ MSFT,APPL,ATVI,AMZN,GOOG
 #####Property Type
 Text
 ###WidgetViews
-<insert image here>
+![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
 ####View 1
 #####View Name
 View 1
@@ -232,7 +232,7 @@ View 2
 /Style Library/DigitalWorkplace/Content/Templates/StockListChart.html
 
 ##Widget Manager – Widget Instance
-<insert image here>
+![image 13](https://akumina.azureedge.net/wiki/training/images/custom_widget/image13.png)
 ###Title
 Stock Ticker 1
 ###WidgetProperties
@@ -251,8 +251,7 @@ Checked
 Selected
 
 ##Widget Manager - Widget Snippet
-<insert image here>
-
+![image 14](https://akumina.azureedge.net/wiki/training/images/custom_widget/image14.png)
 ##Widget Manager – Change the View and Property Value
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your StockTickerWidget to bring up the Widget Manager. Change the view to View 2. Add TSLA to the stocklist. Click Update. The new view will be showing daily charts for all of the stocks and the TSLA stock info will now appear
 <insert image here>
@@ -266,7 +265,7 @@ In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on 
 4. Refresh the page. You will see your StockTickerWidget
 
 ###Dashboard
-<insert image here>
+![image 15](https://akumina.azureedge.net/wiki/training/images/custom_widget/image15.png)
 ####Title
 StockTickerDashboard
 ####Widget Instance
@@ -275,8 +274,8 @@ Stock Ticker 1
 Checked
 
 ###Screenshots
-<insert image here>
-<insert image here>
+![image 16](https://akumina.azureedge.net/wiki/training/images/custom_widget/image16.png)
+![image 17](https://akumina.azureedge.net/wiki/training/images/custom_widget/image17.png)
 
 
 
