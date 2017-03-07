@@ -2,7 +2,7 @@
 In this case we will funnel images from Flickr into our Media Image Gallery GLC. this process is much quicker than creating a custom media gallery widget for Flickr images.
 
 ##Screenshot
-<insert image here>
+![image 22](https://akumina.azureedge.net/wiki/training/images/customdataload/image22.png)
 
 ##How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint.
@@ -68,7 +68,8 @@ The template, MediaGallery-Photos.html, already exists on the site. See the [Wid
 ##Widget Manager – Widget Definition
 As we are using the existing Media Photo Gallery template we do not need to assign a new view to the GenericList definition.
 ##Widget Manager - Widget Instance
-<insert image here>
+![image 23](https://akumina.azureedge.net/wiki/training/images/customdataload/image23.png)
+![image 24](https://akumina.azureedge.net/wiki/training/images/customdataload/image24.png)
 ###Title
 MediaGallery – Customdataload – Flickr
 ###WidgetProperties
@@ -87,4 +88,4 @@ Checked
 Selected
 
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 25](https://akumina.azureedge.net/wiki/training/images/customdataload/image25.png)
