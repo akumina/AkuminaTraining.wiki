@@ -45,5 +45,5 @@ function AddCustomTemplate() {
 }
 ```
 ##Result
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image6.png)
 
