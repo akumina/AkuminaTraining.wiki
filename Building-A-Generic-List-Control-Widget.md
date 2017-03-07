@@ -6,7 +6,8 @@ In this document we will go through an example of using the Digital Workplace wi
 
 #GLC - List Items
 ##Screenshot
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/glc/image1.png)
+
 ##How to Deploy
 1. Create the Sample_AK list within your Digital Workplace site. The Sample_AK list will need an additional text field called ‘Value’
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -22,7 +23,7 @@ In this document we will go through an example of using the Digital Workplace wi
 
 ##Sample_AK
 Create a new custom list called ‘Sample_AK’. Add an additional column called ‘Value’ with the type ‘Single Line of Text’. Add the following values to the list.
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/glc/image2.png)
 
 ##Callback
 ```javascript
@@ -71,9 +72,9 @@ function ListItems(data) {
 ```
 ##Widget Manager - Widget Definition
 As this is a GLC widget we will be editing the GenericList widget within the Widget Manager.
-<insert image here>
+![image 3](https://akumina.azureedge.net/wiki/training/images/glc/image3.png)
 We will only be adding our new views to the WidgetViews section
-<insert image here>
+![image 4](https://akumina.azureedge.net/wiki/training/images/glc/image4.png)
 ###WidgetViews
 ####ListItems-Table
 #####View Name
@@ -87,8 +88,8 @@ ListItems-List
 /Style Library/DigitalWorkplace/Content/Templates/ListItems2.html
 
 ##Widget Manager - Widget Instance
-<insert image here>
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/glc/image5.png)
+![image 6](https://akumina.azureedge.net/wiki/training/images/glc/image6.png)
 ###Title
 ListItems1
 ###WidgetProperties
@@ -111,11 +112,11 @@ Checked
 Not Selected
 
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 7](https://akumina.azureedge.net/wiki/training/images/glc/image7.png)
 
 ##Widget Manager - Changing the View
-<insert image here>
-<insert image here>
+![image 8](https://akumina.azureedge.net/wiki/training/images/glc/image8.png)
+![image 9](https://akumina.azureedge.net/wiki/training/images/glc/image9.png)
 
 ##Adding to the Dashboard
 ###How to Deploy
@@ -125,7 +126,7 @@ Not Selected
 4. Refresh the page. You will see your GLC List Items Widget
 
 ###Dashboard Widget Manager
-<insert image here>
+![image 10](https://akumina.azureedge.net/wiki/training/images/glc/image10.png)
 ####Title
 ListItemsDashboard
 ####Widget Instance
@@ -134,5 +135,5 @@ ListItems1
 Checked
 
 ###Screenshots
-<insert image here>
-<insert image here>
+![image 11](https://akumina.azureedge.net/wiki/training/images/glc/image11.png)
+![image 12](https://akumina.azureedge.net/wiki/training/images/glc/image12.png)
