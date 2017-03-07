@@ -1,6 +1,6 @@
 #Accessing a List from a Different Site
 ##Screenshot
-<insert image here>
+![image 16](https://akumina.azureedge.net/wiki/training/images/customdataload/image16.png)
 ##How to Deploy
 1. In the Management Apps tab of Interchange, click on SiteCreator. Select Digital Workplace Department Site. Create your subsite with the values in the Subsite section of this document. Click ‘Deploy All’.
 2. Create the Sample_AK list within your newly created ‘Sample’ subsite. The Sample_AK list will need an additional text field called ‘Value’
@@ -16,7 +16,7 @@
 12. Refresh the page. You will see your widget displaying items from Sample_AK
 
 ##Subsite
-<insert image here>
+![image 17](https://akumina.azureedge.net/wiki/training/images/customdataload/image17.png)
 ###The Title of the site to be created
 Sample
 ###The URL of the site to be created
@@ -25,7 +25,7 @@ Sample
 Checked
 
 ##List
-<insert image here>
+![image 18](https://akumina.azureedge.net/wiki/training/images/customdataload/image18.png)
 
 ##Customdataload Callback
 ```javascript
@@ -125,7 +125,7 @@ We will be using the ListItems.html template from the [Hello World Sample](https
 We are using the same view as the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#widget-manager---widget-definition)
 
 ##Widget Manager - Widget Instance
-<insert image here>
+![image 19](https://akumina.azureedge.net/wiki/training/images/customdataload/image19.png)
 ###Title
 SampleSite – ListItems Custom
 ###WidgetProperties
@@ -148,4 +148,4 @@ Checked
 Selected
 
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 20](https://akumina.azureedge.net/wiki/training/images/customdataload/image20.png)
