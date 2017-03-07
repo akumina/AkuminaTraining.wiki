@@ -190,7 +190,7 @@ Instance 1
 Checked
 ###Screenshots
 ![image 8](https://akumina.azureedge.net/wiki/training/images/custom_widget/image8.png)
-![image 9](https://akumina.azureedge.net/wiki/training/images/custom_widget/image1.png)
+![image 9](https://akumina.azureedge.net/wiki/training/images/custom_widget/image9.png)
 
 
 
