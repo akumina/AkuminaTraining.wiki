@@ -126,6 +126,7 @@ We are using the same view as the [Hello World Sample](https://github.com/akumin
 
 ##Widget Manager - Widget Instance
 ![image 19](https://akumina.azureedge.net/wiki/training/images/customdataload/image19.png)
+![image 20](https://akumina.azureedge.net/wiki/training/images/customdataload/image20.png)
 ###Title
 SampleSite – ListItems Custom
 ###WidgetProperties
@@ -148,4 +149,4 @@ Checked
 Selected
 
 ##Widget Manager - Widget Snippet
-![image 20](https://akumina.azureedge.net/wiki/training/images/customdataload/image20.png)
+![image 21](https://akumina.azureedge.net/wiki/training/images/customdataload/image21.png)
