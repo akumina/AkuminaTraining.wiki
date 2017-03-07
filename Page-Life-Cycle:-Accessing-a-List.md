@@ -9,7 +9,7 @@ We will create a custom step that retrieves the first value in the Test_AK list.
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The alert should fire.
 ##List
-![image 5](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image5.png)
+![image 4](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image4.png)
 ##Code
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
@@ -63,5 +63,5 @@ function RetrieveFromList()
 }
 ```
 ##Result
-![image 13](https://akumina.azureedge.net/wiki/training/images/customdataload/image13.png)
+![image 5](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image5.png)
 
