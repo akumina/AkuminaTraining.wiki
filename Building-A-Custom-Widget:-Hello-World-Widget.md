@@ -9,7 +9,7 @@ In this	page we will go through examples of using the Digital Workplace widget f
 # Hello World Widget
 
 ##Screenshot
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/custom_widget/image1.png)
 
 ##How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -125,7 +125,7 @@ this.RefreshWidget resets the properties and calls this.Render
 ```
 
 ##Widget Manager - Widget Definition
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/custom_widget/image2.png)
 ###WidgetName
 HelloWorld
 ###WidgetClass
@@ -151,7 +151,7 @@ View 2
 
 ##Widget Manager - Widget Instance
 Most of the fields here will be auto generated
-<insert image here>
+![image 3](https://akumina.azureedge.net/wiki/training/images/custom_widget/image3.png)
 
 ###Title
 Instance 1
@@ -166,12 +166,12 @@ Selected
 Checked
 
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 4](https://akumina.azureedge.net/wiki/training/images/custom_widget/image4.png)
 
 ##Widget Manager - Change the View
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your HelloWorldWidget to bring up the Widget Manager. Change the View to View 2. Click Update.
-<insert image here>
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/custom_widget/image5.png)
+![image 6](https://akumina.azureedge.net/wiki/training/images/custom_widget/image6.png)
 
 ##Adding to the Dashboard
 ###How to Deploy
@@ -181,7 +181,7 @@ In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on 
 4. Refresh the page. You will see your Hello World Widget
 
 ###Dashboard Widget Manager
-<insert image here>
+![image 7](https://akumina.azureedge.net/wiki/training/images/custom_widget/image7.png)
 ####Title
 HelloWorldDashboard
 ####Widget Instance
@@ -189,8 +189,8 @@ Instance 1
 ####IsEnabled
 Checked
 ###Screenshots
-<insert image here>
-<insert image here>
+![image 8](https://akumina.azureedge.net/wiki/training/images/custom_widget/image8.png)
+![image 9](https://akumina.azureedge.net/wiki/training/images/custom_widget/image1.png)
 
 
 
