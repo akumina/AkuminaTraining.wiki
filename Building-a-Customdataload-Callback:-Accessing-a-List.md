@@ -1,7 +1,7 @@
 #Accessing a List
 In this widget we will manually access a list using a Customdataloadcallback
 ##Screenshot
-<insert image here>
+![image 11](https://akumina.azureedge.net/wiki/training/images/customdataload/image11.png)
 ##How to Deploy
 1. Create the Sample_AK list within your Digital Workplace site. The Sample_AK list will need an additional text field called ‘Value’
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -16,7 +16,7 @@ In this widget we will manually access a list using a Customdataloadcallback
 11. Refresh the page. You will see your widget displaying items from Sample_AK
 
 ##List
-<insert image here>
+![image 12](https://akumina.azureedge.net/wiki/training/images/customdataload/image12.png)
 
 ##Customdataload Callback
 ```javascript
@@ -105,7 +105,7 @@ We will be using the ListItems.html template from the [Hello World Sample](https
 ##Widget Manager - Widget Definition
 We are using the same view as the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#widget-manager---widget-definition)
 ##Widget Manager - Widget Instance
-<insert image here>
+![image 13](https://akumina.azureedge.net/wiki/training/images/customdataload/image13.png)
 ###Title
 ListItems CustomData
 ###WidgetProperties
@@ -126,5 +126,5 @@ Checked
 Selected
 
 ##Widget Manager - Widget Snippet
-<insert image here>
+![image 14](https://akumina.azureedge.net/wiki/training/images/customdataload/image14.png)
 
