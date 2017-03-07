@@ -27,4 +27,4 @@ function HelloWorld() {
 }
 ```
 ##Result
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image1.png)
