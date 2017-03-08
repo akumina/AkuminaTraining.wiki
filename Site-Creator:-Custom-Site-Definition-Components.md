@@ -75,7 +75,7 @@ public class SampleSite : SiteProvisionerSiteBase
 We’ll cover this file by sections
 
 ####public override string AssetDirectory	
-We set the AssetDirectory property here, which is used when some steps access the AssetDirectory inside of the SiteDefinitions folder. In this case, our Asset Directory is named SampleSite. Asset Directories will be discussed in depth under the SiteDefinitions section of the document.
+We set the AssetDirectory property here, which is used when some steps access the AssetDirectory inside of the SiteDefinitions folder. In this case, our Asset Directory is named SampleSite. Asset Directories will be discussed in depth [here](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#sitedefinitions-folder).
 
 ####public override string Javascript
 The Javascript property is used to load the provisioning javascript file into your deployment view. The folder path to the provisioning javascript should be set here. We will go into detail about the provisioning javascript file within the SiteDefinitions section.
