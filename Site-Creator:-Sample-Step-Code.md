@@ -137,7 +137,7 @@ namespace SiteProvisioning.SampleSite
 ```
 Once you integrate your custom site definition with the Digital Workplace Deployment App you should be able to see it in the UI
 ![image 11](https://akumina.azureedge.net/wiki/training/images/site_creator/image11.png)
-<insert image here>
+![image 12](https://akumina.azureedge.net/wiki/training/images/site_creator/image12.png)
 
 ##Sample Step Code – With User Inputs
 For this example we will reuse the SampleService.cs class from the previous example.
@@ -271,7 +271,7 @@ namespace SiteProvisioning.SampleSite
 
 ###~/SiteDefinitions/Example/ProvisionerFiles/js/example.js
 Under the SiteDefinitions folder you will need to create the following folder structure.
-<insert image here>
+![image 13](https://akumina.azureedge.net/wiki/training/images/site_creator/image13.png)
 And it will contain the example.js file
 
 ```javascript
@@ -318,4 +318,4 @@ if ((typeof SiteCreator.Example) === 'undefined') {
 };
 ```
 After we integrate our project with the Digital Workplace App, we should see our steps and user input appear when we select the Example site within the app.
-<insert image here>
+![image 14](https://akumina.azureedge.net/wiki/training/images/site_creator/image14.png)
