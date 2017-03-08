@@ -252,13 +252,13 @@ We return a SiteProvisionerStepResponse object from our Execute method. The resp
 
 ##SiteDefinitions Folder
 The Site Definitions folder contains our AssetDirectory folders. Each AssetDirectory folder contains all assets needed for the deployment of the respective site (branding files, layouts, xml files). The name of our AssetDirectory is important as we will be referring to it within all of our deployment steps when referencing these files. The Site Definitions folder may have multiple Asset Directories.
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/site_creator/image6.png)
 
 Within the AssetDirectory folder is the following framework.
 
 ###Branding
 The Branding folder contains all files that will be provisioned into the Style Library list upon deployment. The directories listed below will maintain their structure under the AssetDirectory folder within the Style Library when utilizing the OOB steps we provide with SampleSite deployer. Any files we want deployed to the Style Library should be placed within one of the listed directories.
-<insert image here>
+![image 7](https://akumina.azureedge.net/wiki/training/images/site_creator/image7.png)
 
 ####content
 Store your Mustache templates within the templates folder inside of the content directory
@@ -295,7 +295,7 @@ The Pages folder designates the pages that are deployed to the Pages Library of 
 
 ###ProvisionerFiles
 Within the ProvisionerFiles folder we will store our provisioning javascript. Having a provisioning javascript file is required for the deployment view to function.
-<insert image here>
+![image 8](https://akumina.azureedge.net/wiki/training/images/site_creator/image8.png)
 
 The base provisioning javascript is shown below. This file can be modified to enhance the UI functionality of the deployment view
 ```javascript
@@ -345,7 +345,7 @@ if ((typeof SiteCreator.SampleSite) === 'undefined') {
 
 ###UploadFiles
 The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. We can designate the library that we want our files uploaded to by the name of the subdirectory under our UploadFiles folder. In the example below, we are uploading files into the Documents, Images, Images_AK, and Site Collection Images libraries.
-<insert image here>
+![image 9](https://akumina.azureedge.net/wiki/training/images/site_creator/image9.png)
 The UploadFiles.cs step treats these subdirectories as the libraries themselves and copies the file structure underneath into the corresponding SharePoint library. For example, if we wanted to upload the Saturday.docx into the Documents library and the Tuesday.docx into a folder called Weekdays inside of the document library, we would arrange our file structure as shown below
-<insert image here>
+![image 10](https://akumina.azureedge.net/wiki/training/images/site_creator/image10.png)
 
