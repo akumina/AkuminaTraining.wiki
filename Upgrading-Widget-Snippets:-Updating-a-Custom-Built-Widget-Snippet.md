@@ -4,7 +4,7 @@ In this sample we are updating a Custom Built Widget Snippet. We will need to ad
 
 ##Retrieving the Original Snippet
 We will take the same steps as in the previous example to retrieve our original snippet from this custom Stock Ticker widget.
-<insert image here>
+![image 11](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image11.png)
 
 We end up retrieving the following snippet:
 ```html
