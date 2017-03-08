@@ -2,13 +2,16 @@
 Consider the scenario where we want to update the Featured Photos widget snippet on the Digital Workplace home page.
 
 ##Retrieving the Original Snippet
-<insert image here>
+
+![image 1](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image1.png)
 
 First, you will need to edit the page and edit the source of the Content Editor containing the FeaturedPhotos widget.
-<insert image here>
+
+![image 2](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image2.png)
 
 This will take you to the HTML Source editor. Create a text file in your local machine and paste the snippet code found here inside of it. We will use it for reference.
-<insert image here>
+
+![image 3](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image3.png)
 
 The snippet code for FeaturedPhotos widget will be as follows
 ```html
@@ -23,14 +26,19 @@ When searching for the updated snippet of an OOB widget, we will reference the o
 div class="ak-controls ak-genericlist-widget
 ```
 Since the class is **ak-genericlist-widget**, the new snippet will be an instance of the GenericList widget. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the ‘Widget Manager’ app. 
-<insert image here>
+
+![image 4](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image4.png)
 In the Manage Widgets menu, find **GenericList** and click the 'View Instances' button.
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image5.png)
+
 In the Widget Instance menu, we will search for an instance name that describes the widget. HomePage-Photos looks promising. We will investigate further by editing the instance.
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image6.png)
+
 In order to verify that the HomePage-Photos instance is indeed the widget we are looking for we will have to compare the properties in the Edit Widget Instance page to those in the original snippet
-<insert image here>
-<insert image here>
+
+![image 7](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image7.png)
+![image 8](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image8.png)
+
 Our snippet has the following properties
 ```html
 ak:listname="ImageGallery_AK"
@@ -47,7 +55,9 @@ These properties match that of the snippet (the view url matches the site relati
 
 ##Replacing the Original Snippet with the Updated
 We will return to the Widget Instance menu of the GenericList widget, find HomePage-Photos and click its ‘Copy’ button.
-<insert image here>
+![image 9](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image9.png)
+
 Return to the home page of your Digital Workplace Site. Edit the page, edit the source of the Content Editor containing the original snippet. Delete the original snippet and paste the updated one.
-<insert image here>
+
+![image 10](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image10.png)
 Click OK. Publish the page. With the new snippet, our widget will show up as before, but now it can be leveraged with the new Widget Manager.
