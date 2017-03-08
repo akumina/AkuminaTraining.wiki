@@ -17,10 +17,12 @@ Akumina.AddIn.StockTickerWidget
 
 ##Creating a new Widget
 At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the ‘Widget Manager’ app. Click ‘Add Widget’.
-<insert image here>
+
+![image 12](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image12.png)
 
 ###Widget Manager - Add Widget
-<insert image here>
+
+![image 13](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image13.png)
 We will fill in the fields within the Widget Manager using the data within the original snippet
 
 ####Widget Name
@@ -61,13 +63,17 @@ Once all the fields are completed, click ‘Save & Exit’.
 
 ##Creating the Widget Instance
 Your StockTicker Widget should now appear in the Manage Widgets menu. Click its ‘View Instances’ button
-<insert image here>
+
+![image 14](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image14.png)
 Click Add Widget Instance
-<insert image here>
+
+![image 15](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image15.png)
 Make the Title **StockTicker-1**, make sure Display View and Selected View are checked for View 1. Click Save & Exit
-<insert image here>
+
+![image 16](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image16.png)
 Copy the Widget Snippet. Navigate back to the page with your original snippet, edit the page, edit the source of the Content Editor, delete the original snippet and paste the updated snippet in its place. The Custom Widget can now be leveraged from the Widget Manager.
-<insert image here>
+
+![image 17](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image17.png)
 
 ##Multiple Instances
 If you have multiple instances of a custom widget on your site, you will add a Widget Instance for each, changing the properties as necessary.
