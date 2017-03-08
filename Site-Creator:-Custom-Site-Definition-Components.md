@@ -1,6 +1,8 @@
 #Custom Site Definition Components
 A Custom Site Definition will be contained within a C# project
+
 ![image 5](https://akumina.azureedge.net/wiki/training/images/site_creator/image5.png)
+
 There are three elements within the project that are needed for your custom site definition to work with the Digital Workplace Deployment app
 * A C# class that inherits SiteProvisionerSiteBase
 * C# classes that inherit the ISiteProvisionerStep interface (our steps)
