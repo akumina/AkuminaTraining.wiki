@@ -271,7 +271,9 @@ namespace SiteProvisioning.SampleSite
 
 ###~/SiteDefinitions/Example/ProvisionerFiles/js/example.js
 Under the SiteDefinitions folder you will need to create the following folder structure.
+
 ![image 13](https://akumina.azureedge.net/wiki/training/images/site_creator/image13.png)
+
 And it will contain the example.js file
 
 ```javascript
