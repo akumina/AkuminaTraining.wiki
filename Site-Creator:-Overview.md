@@ -1,6 +1,6 @@
 #Overview
 The Site Creator app can be found under the Management Apps tab in the InterChange App Explorer.
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/site_creator/image1.png)
 
 The Site Creator allows us to select from the different site definitions we have created to deploy the site
 <insert image here>
