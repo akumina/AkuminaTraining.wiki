@@ -61,7 +61,7 @@ We define default data within the <Data><Rows> tags. Each list item will be nest
 		<Row>
 		  <Field Name="Title">Rogers, Sherk and Maffei taps new leadership in Nashua</Field>
 		  <Field Name="AnnouncementTitle">Akumina taps new leadership in Nashua</Field>         
-		  <Field Name="Image">**{SiteUrl}**/Images_AK/Office.jpg</Field>
+		  <Field Name="Image">{SiteUrl}/Images_AK/Office.jpg</Field>
 		  <Field Name="Start_x0020_Date">8/22/2016</Field>
 		</Row>      	
 	</Rows>
