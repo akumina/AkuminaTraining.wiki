@@ -1,0 +1,2 @@
+#Overview
+Previous versions of Digital Workplace used widgets that their declared their property values explicitly within the snippet. In contrast, the current version of Digital Workplace stores widget classes and widget instances with their properties inside of SharePoint libraries. When upgrading we will have to manually convert these snippets. The following document is to be used as a guide for this purpose.
