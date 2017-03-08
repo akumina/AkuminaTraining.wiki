@@ -78,7 +78,7 @@ We’ll cover this file by sections
 We set the AssetDirectory property here, which is used when some steps access the AssetDirectory inside of the SiteDefinitions folder. In this case, our Asset Directory is named SampleSite. Asset Directories will be discussed in depth [here](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#sitedefinitions-folder).
 
 ####public override string Javascript
-The Javascript property is used to load the provisioning javascript file into your deployment view. The folder path to the provisioning javascript should be set here. We will go into detail about the provisioning javascript file within the SiteDefinitions section.
+The Javascript property is used to load the provisioning javascript file into your deployment view. The folder path to the provisioning javascript should be set here. We will go into detail [here](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#provisionerfiles).
 
 ####public override string FriendlyName
 This is the name of the site definition that will show up within the drop down menu of the Digital Workplace Deployment App view.
@@ -87,7 +87,7 @@ This is the name of the site definition that will show up within the drop down m
 This is the class name that the deployment view will refer to your site under. This class name must begin with **SiteCreator** followed by **.<UniqueClassName>**. The class name here must correspond with the class within your provisioning javascript.
 
 ####public override List<ISiteProvisionerStep> Steps
-Here is where we add our steps to the step list (so they show up in Digital Workplace Deployment App). Our step list must be of the type List<ISiteProvisionerStep>() and our entries are just instances of our classes that inherit the ISiteProvisionerStep interface. In this case we’re adding the EnsureAssetDirectoryExists step, the CheckPreReqs step, and the Sample step. We will discuss step classes under the C# classes that inherit the ISiteProvisioner Step interface section.
+Here is where we add our steps to the step list (so they show up in Digital Workplace Deployment App). Our step list must be of the type List<ISiteProvisionerStep>() and our entries are just instances of our classes that inherit the ISiteProvisionerStep interface. In this case we’re adding the EnsureAssetDirectoryExists step, the CheckPreReqs step, and the Sample step. We will discuss step classes [here](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#c-classes-that-inherit-the-isiteprovisioner-step-interface).
 
 ####public override List<SiteProvisionerSettingsField> UserSettings
 Here is where we add user inputs to the Digital Workplace App. Our input list must be of the type List<SiteProvisionerSettingsField>() and our entries are instances of the SiteProvisionerSettingsField class. In this case, we have any user inputs so we return an empty List<SiteProvisionerSettingsField>() object. We will discuss adding user input fields in the Sample Step Code – With User Inputs section.
