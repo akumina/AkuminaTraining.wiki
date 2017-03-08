@@ -136,7 +136,7 @@ namespace SiteProvisioning.SampleSite
 }
 ```
 Once you integrate your custom site definition with the Digital Workplace Deployment App you should be able to see it in the UI
-<insert image here>
+![image 11](https://akumina.azureedge.net/wiki/training/images/site_creator/image11.png)
 <insert image here>
 
 ##Sample Step Code – With User Inputs
