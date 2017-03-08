@@ -84,7 +84,7 @@ The Javascript property is used to load the provisioning javascript file into yo
 This is the name of the site definition that will show up within the drop down menu of the Digital Workplace Deployment App view.
 
 ####public override string ClassName
-This is the class name that the deployment view will refer to your site under. This class name must begin with **SiteCreator** followed by **.<UniqueClassName>**. The class name here must correspond with the class within your provisioning javascript.
+This is the class name that the deployment view will refer to your site under. This class name must begin with **SiteCreator** followed by **.UniqueClassName**. The class name here must correspond with the class within your provisioning javascript.
 
 ####public override List<ISiteProvisionerStep> Steps
 Here is where we add our steps to the step list (so they show up in Digital Workplace Deployment App). Our step list must be of the type List<ISiteProvisionerStep>() and our entries are just instances of our classes that inherit the ISiteProvisionerStep interface. In this case we’re adding the EnsureAssetDirectoryExists step, the CheckPreReqs step, and the Sample step. We will discuss step classes [here](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#c-classes-that-inherit-the-isiteprovisioner-step-interface).
