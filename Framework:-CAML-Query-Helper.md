@@ -3,24 +3,22 @@
 ##Overview
 When we create a Custom Widget Definition or a Customdataload callback, we can use the Akumina Framework to retrieve data from a list by passing a **request** object to the GetList method of an Akumina.Digispace.Data.SharePoint object. Thr format for retrieving data is as followsThe request has the following attributes
 
-###request.listName
+##Request Properties
 
-###request.selectFields
+###listName
 
-###request.isRoot
+###selectFields
 
-###request.isRoot
+###isRoot
 
-###request.rowLimit
+###rowLimit
 
-###request.queryFilter
+###queryFilter
 
-###request.orderBy
+###orderBy
 
-###request.rowLimit
+###isPagedResult
 
-###request.isPagedResult
+###PageManager
 
-###request.PageManager
-
-###request.preloadCallback
+###preloadCallback
