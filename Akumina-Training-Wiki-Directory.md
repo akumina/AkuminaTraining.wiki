@@ -17,8 +17,8 @@
 |Widget Manager| You want to add a widget to a page. | Copy and paste the snippet from the Widget Manager. See: Link to Article|
 |Widget Manager| You want to create a custom view for a widget. | Create your {{Mustache}} template and assign it to your custom widget. See: Link to Article|
 |Multilingual| You want your site to available in different languages. | Use the Akumina Multilingual framework. See: Link to Article(TBD)|
-|Search control| You want to customize how Search works on your site. | Customize the Digital Workplace Search Control. See: Link to Article(TBD)
-|Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: Link to Article(TBD)
-|Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See Link to Article(TBD)
+|Search control| You want to customize how Search works on your site. | Customize the Digital Workplace Search Control. See: Link to Article(TBD)|
+|Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: Link to Article(TBD)|
+|Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See Link to Article(TBD)|
 
 
