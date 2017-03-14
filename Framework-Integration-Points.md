@@ -22,5 +22,6 @@ Use the following table to help guide your training in the Akumina Framework.
 |Search control| You want to customize how Search works on your site. | Customize the Digital Workplace Search Control. See: Link to Article(TBD)|
 |Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: Link to Article(TBD)|
 |Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See Link to Article(TBD)|
+|Interchange App SDK| You want to create a custom Content App within InterChange. | Use the Interchange App SDK to create an app. See Link to Article(TBD)|
 
 
