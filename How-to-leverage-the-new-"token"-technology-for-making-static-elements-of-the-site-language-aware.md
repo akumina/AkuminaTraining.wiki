@@ -1,1 +1,0 @@
-[site collection url]/Style Library/DigitalWorkPlace/Content/language/
