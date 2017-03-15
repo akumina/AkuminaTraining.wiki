@@ -1,7 +1,10 @@
+# Token Files Location
 [site collection url]/Style Library/DigitalWorkPlace/Content/language/
 
 
-##Customdataload Callback
+
+# Token File Reference
+
 ```javascript
 lang = {
     common: {
