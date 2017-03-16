@@ -36,7 +36,19 @@ The ConfigurationContext has several properties related to multilingual, to assi
 | IsMultiLingualEnabled|  Whether multilingual is enabled on the site.    | true   |
 | SiteVisibleLanguages| An array of the languages that are marked as site visible.    |{<br/>direction:null<br/>fallbackLanguageId:null<br/>isActive:true<br/>isDefault:true<br/>isSiteVisible:true<br/>languageCode:"en-us"<br/>languageId:1033<br/>title:"English (U.S.)"<br/>}<br>{<br>direction:null<br>fallbackLanguageId:"1033"<br>isActive:true<br>isDefault:false<br>isSiteVisible:true<br>languageCode:"pt-pt"<br>languageId:2070<br>title:"Portuguese (Portugal)"  <br>}  |
 
+These properties can be accessed via the following calls:
 
+    Akumina.Digispace.ConfigurationContext.AreMultipleLanguagesVisible
+    true
+
+    Akumina.Digispace.ConfigurationContext.DefaultLanguage
+    Object {languageId: 1033, languageCode: "en-us", direction: null, fallbackLanguageId: null}
+
+    Akumina.Digispace.ConfigurationContext.IsMultiLingualEnabled
+    true
+
+    Akumina.Digispace.ConfigurationContext.SiteVisibleLanguages
+    [Object, Object, Object]
 
 # Required List Columns
 To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
