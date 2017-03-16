@@ -86,8 +86,8 @@ A property where you can designate the entire CAML query for your list request. 
 ### queryFilter
 The CAML query expression that we are passing to the list. We will use the Akumina CAML Query Helper to construct this.
 
-##SuccessHandler
-Within the SuccessHandler we will handle the response from the list. Usually this will pertain to iterating through list items retrieved from your query.
+## SuccessHandler
+Within the SuccessHandler we will handle the response from the list. Usually this will pertain to iterating through list items retrieved from your query. The code below provides a template for retrieving list items.
 ```javascript
 function Successhandler(response) {
     var utils = Akumina.AddIn.Utilities;
