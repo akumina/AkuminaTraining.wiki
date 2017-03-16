@@ -13,7 +13,7 @@ This execution process can be modified by a developer by preventing steps from r
 # Relationship of the Page Life Cycle, UserContext, and Widgets
 ![UserContext](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/UserContext.png)
 
-The UserContext is the funnel point and a level of abstraction between the Page life cycle and the widgets. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext such as the widgets. 
+As shown in the diagram above, the UserContext is the funnel point and a level of abstraction between the Page life cycle steps and the widgets. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext such as the widgets. 
 
 > All of the Akumina widgets are written to talk to the UserContext.
 
