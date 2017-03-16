@@ -1,54 +1,62 @@
-#OOB Digital Workplace Events
+# OOB Digital Workplace Events
 
 The following are events that are already fired within the Digital Workplace framework that you can subscribe functions to.
 
-##Loader
-###/loader/executestep/
+## Loader
+
+### /loader/executestep/
 Fires once a step within the Digispace loader is completed
 
-###/loader/onexecuted/
+### /loader/onexecuted/
 Fires when a step within the Digispace loader is executed
 
-###/loader/completed/
+### /loader/completed/
 Fires once all the steps for the loader are completed
 
-###/loader/showloading/
+### /loader/showloading/
 Fires when the loader is shown
 
-###/loader/handlesharepointbar/
+### /loader/handlesharepointbar/
 Fires during the Digispace loader core step that determines whether the sharepoint bar will be shown or hidden
 
-##Dashboard
-###/dashboardcontainer/render/
+## Dashboard
+
+### /dashboardcontainer/render/
 Fires whenever the dashboard is navigated to or updated
 
-##MM
-###/MM/Go/
+## MM
+
+### /MM/Go/
 Fires when we click on a widget in edit widget mode
 
-##Widget
-###/widget/updated/
+## Widget
+
+### /widget/updated/
 Fires after we click ‘Update’ in the WidgetManager Menu
 
-##Genericlistcontrol
-###/genericlistcontrol/loaded/
+## Genericlistcontrol
+
+### /genericlistcontrol/loaded/
 Fires after we load a Generic List Control Widget
 
-##Myteam
-###/myteam/profileclicked/
+## Myteam
+
+### /myteam/profileclicked/
 Fires after the profile is clicked within the Team Widget modal
 
-##Peoplelistsearch
-###/peoplelistsearch/searchclick/
+## Peoplelistsearch
+
+### /peoplelistsearch/searchclick/
 Fires when we click ‘Search’ within the People List Search Widget
 
-##Practiceareapeople
-###/practiceareapeople/search/
+## Practiceareapeople
+
+### /practiceareapeople/search/
 Fires when we call the Search function within the People List Widget 
 
-###/practiceareapeople/searchcompleted/
+### /practiceareapeople/searchcompleted/
 Fires when the search is completed within the People List Widget
 
-###/practiceareapeople/error/
+### /practiceareapeople/error/
 Fires when there is an error in searching within the People List Widget
 
