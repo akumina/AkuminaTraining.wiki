@@ -1,8 +1,8 @@
-#Custom Widget - Flickr Image Library
-##Screenshot
+# Custom Widget - Flickr Image Library
+## Screenshot
 <insert image here>
 
-##How to Deploy
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 2. Paste the Widget Definition within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -14,7 +14,7 @@
 9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 10. Refresh the page. You will see your Flickr Widget
 
-##Widget Definition
+## Widget Definition
 ```javascript
 if ((typeof Akumina.AddIn.FlickrWidget) === 'undefined') {
 	Akumina.AddIn.FlickrWidget = function () {
@@ -119,27 +119,27 @@ if ((typeof Akumina.AddIn.FlickrWidget) === 'undefined') {
     }
 };
 ```
-###if ((typeof Akumina.AddIn.FlickrWidget) === ‘undefined’)
+### if ((typeof Akumina.AddIn.FlickrWidget) === ‘undefined’)
 We define the Flickr widget with this line.
-###this.GetPropertyValue
+### this.GetPropertyValue
 Helper method to get properties
-###this.SetDefaultProperties
+### this.SetDefaultProperties
 We set the default values to properties if nothing is passed in for them.
-###this.Init
+### this.Init
 this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
-###this.Prerender
+### this.Prerender
 this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
-###this.Render
+### this.Render
 We make a GET call to Flickr. We pass the tags as paramaters. We’re using a Cross Domain AJAX call so we’re specifying the callback name, which is specific to site we are calling, in the jsonpCallback property. Upon successful query we call the Success function.
 **Note:** If you only want raw JSON without a function wrapper, add the parameter nojsoncallback with a value of 1 to your request. If you want to define your own callback function name, use the desired name as your jsonpcallback value.
-###this.Success
+### this.Success
 We assign the results from our GET to values to be used in our template
-###this.BindTemplate
+### this.BindTemplate
 We bind our data to our template and render
-###this.RefreshWidget
+### this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
 
-##Template
+## Template
 Create a file called FlickrGallery.html and paste the markup below within
 ```html
 <div class="interAction">
@@ -183,43 +183,43 @@ Create a file called FlickrGallery.html and paste the markup below within
 </script>
 ```
 
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 <insert image here>
-###WidgetName
+### WidgetName
 Flickr
-###WidgetClass
+### WidgetClass
 Akumina.AddIn.FlickrWidget
-###WidgetProperties
-#####Property Name
+### WidgetProperties
+##### Property Name
 tags
-#####Friendly Name
+##### Friendly Name
 tags
-#####Property Value
+##### Property Value
 cat
 Property Type
 Text
-###Widget Views
-####View 1
-#####View Name
+### Widget Views
+#### View 1
+##### View Name
 View 1
-#####Relative Template Url
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/FlickrGallery.html
 
-##Widget Manager - Widget Instance
+## Widget Manager - Widget Instance
 <insert image here>
-###Title
+### Title
 Flickr 1
-###WidgetOptions
-####View 1
-#####Display View
+### WidgetOptions
+#### View 1
+##### Display View
 Checked
-#####Selected View
+##### Selected View
 Selected
 
-##Widget Manager - Widget Snippet
+## Widget Manager - Widget Snippet
 <insert image here>
 
-##Widget Manager - Change the Property Value
+## Widget Manager - Change the Property Value
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your FlickrWidget to bring up the Widget Manager. Change the tags value to havanese. Click Update.
 <insert image here>
 <insert image here>
