@@ -1,7 +1,18 @@
+# Overview
+The token system that is included in the Multi Language feature allows a developer to localize strings in the user interface. This includes a developer to:
+* Use tokens in views, to get localized text.
+* Use JavaScript APIs that allow resolution of tokens
+
 # Token Files Location
-[site collection url]/Style Library/DigitalWorkPlace/Content/language/
+All language token files are located in the following path:
+> [site collection url]/Style Library/DigitalWorkPlace/Content/language/
 
+The filenames are in the format [ll-cc].js:
+* en-us.js
+* es-es.js
+* etc.
 
+> To add another language, just copy the en-us or es-es language file.
 
 # Token File Reference
 
