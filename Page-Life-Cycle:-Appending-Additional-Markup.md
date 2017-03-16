@@ -1,6 +1,7 @@
-#Appending Additional Markup
+# Appending Additional Markup
 We will create a custom step that adds markup to the footer of a Digital Workplace Page.
-##How to Deploy
+
+## How to Deploy
 1. In the Management Apps tab of Interchange, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (CustomTemplate.html). Click “Save”.
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 3. Paste the Code within digitalworkplace.custom.js
@@ -9,14 +10,14 @@ We will create a custom step that adds markup to the footer of a Digital Workpla
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The custom markup will be added to the footer.
 
-##Template
+## Template
 Create a file called CustomTemplate.html and paste the following code within
 ```html
 <div>
    <h1>HTML added from a Custom Step</h1>
 </div>
 ```
-##Custom Step
+## Custom Step
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
 }
@@ -44,6 +45,6 @@ function AddCustomTemplate() {
 	});
 }
 ```
-##Result
+## Result
 ![image 6](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image6.png)
 
