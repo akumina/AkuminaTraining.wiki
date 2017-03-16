@@ -1,6 +1,7 @@
-#Accessing a List
+# Accessing a List
 We will create a custom step that retrieves the first value in the Test_AK list.
-##How to Deploy
+
+## How to Deploy
 1. Create a custom SharePoint list called “Test_AK”. No additional columns are required. Add one item.
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 3. Paste the Code within digitalworkplace.custom.js
@@ -8,9 +9,11 @@ We will create a custom step that retrieves the first value in the Test_AK list.
 5. Navigate to a page on your Digital Workplace site
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The alert should fire.
-##List
+
+## List
 ![image 4](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image4.png)
-##Code
+
+## Code
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
 }
@@ -62,6 +65,6 @@ function RetrieveFromList()
 	});
 }
 ```
-##Result
+## Result
 ![image 5](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image5.png)
 
