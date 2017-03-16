@@ -15,20 +15,22 @@ The filenames are in the format _ll_-_cc_.js:
 > To add another language, just copy the en-us or es-es language file to the desired language code.
 
 # Token File Structure
-The token file has a specific structure for storing the tokens.
+The token file has a specific structure for storing the tokens. It is a JSON object, with the category name containing the individual tokens and their values. An extract is below, at the bottom of this page is a full example of the en-us.js file.
 
     lang = {
-    common: {
-        "tokennotfound": "!! TOKEN NOT FOUND !!",
-        "showmoreresults": "Show more results",
-        "close": "Close",
-        ...
-    },
-    footer: {
-        "weather": "Weather",
-        "traffic": "Traffic",
-        "news": "Industry News"
-    },
+        common: {
+            "tokennotfound": "!! TOKEN NOT FOUND !!",
+            "showmoreresults": "Show more results",
+            "close": "Close",
+            ...
+        },
+        footer: {
+            "weather": "Weather",
+            "traffic": "Traffic",
+            ...
+        },
+    ...
+    };
 
 # Javascript API
 The framework provides APIs to resolve tokens to localized text. These are located in the **Akumina.Digispace.Language** namespace. Call the GetText() method to resolve the token:
@@ -40,6 +42,9 @@ If the token does not exist, "-HC" will be appended to the end of the token name
 
     Akumina.Digispace.Language.GetText("thisdoes.notexist")
     "thisdoes.notexist-HC"
+
+# Views
+Tokens can be used in views.
 
 # Token File Reference
 
