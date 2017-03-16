@@ -24,25 +24,26 @@ Turning off an existing steps requires a developer to create a **LoaderConfigura
 
 In the example below, we prevent the VALIDATEINTERCHANGEKEY and LOADUSERLANGSETTINGS steps from running, with the intention of replacing the language setting with our own custom step (in the next example).
 
-	if ((typeof LoaderConfiguration.Custom) === 'undefined') {
+    if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 	
-		//Add shipped steps to loader
+      //Add shipped steps to loader
 	
-		LoaderConfiguration.Custom = {
-			Init: function (config) {
+      LoaderConfiguration.Custom = {
+        Init: function (config) {
 	
-	//turned off additional 
-	//hit to validate query
-	//string end point				Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
+          //turned off additional 
+          //hit to validate query
+          //string end point
+          Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
 	
-	//turning off load user
-	//language settings based
-	//on user selector
-		Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
+          //turning off load user
+          //language settings based
+          //on user selector
+          Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 	
-			}
-		}
-	}
+          }
+        }
+    }
 
 
 
