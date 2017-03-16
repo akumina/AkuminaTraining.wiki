@@ -82,7 +82,9 @@ In our example we declare a single step that will run the **Init** function of t
       }
     }
 
-**DevTrainingSteps.LoadUserLanguageFromBrowser** Is the object that we use to obtain the user's language code, and then map that to an active language on the site. The **Init** method is the entry point.
+**DevTrainingSteps.LoadUserLanguageFromBrowser** Is the object that we use as our callback, and the **Init** method is the entry point.
+
+We first obtain the user's browser language via **navigator.language**. Next, we look that language up in the list of active languages. If it is not there, we default to en-us. If the user's language is present, we then set the system to use that language.
 
     var DevTrainingSteps = DevTrainingSteps || {};
     
