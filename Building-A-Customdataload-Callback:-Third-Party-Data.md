@@ -1,10 +1,10 @@
-#Third Party Data
+# Third Party Data
 In this case we will funnel images from Flickr into our Media Image Gallery GLC. this process is much quicker than creating a custom media gallery widget for Flickr images.
 
-##Screenshot
+## Screenshot
 ![image 22](https://akumina.azureedge.net/wiki/training/images/customdataload/image22.png)
 
-##How to Deploy
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint.
 2. Paste the Customdataload Callback within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -14,7 +14,7 @@ In this case we will funnel images from Flickr into our Media Image Gallery GLC.
 7. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 8. Refresh the page. You will see your Media-Photos widget displaying Flickr images.
 
-##Customdataload Callback
+## Customdataload Callback
 ```javascript
 function CustomDataloadFlickr(listRequest, def) {
 	me = this;
@@ -63,29 +63,39 @@ function FlickrError(error, def) {
 	def.reject();
 }
 ```
-##Template
+## Template
 The template, MediaGallery-Photos.html, already exists on the site. See the [Widget Manager: Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons) page on how to retrieve view icons from existing widgets.
-##Widget Manager – Widget Definition
+
+## Widget Manager – Widget Definition
 As we are using the existing Media Photo Gallery template we do not need to assign a new view to the GenericList definition.
-##Widget Manager - Widget Instance
+
+## Widget Manager - Widget Instance
 ![image 23](https://akumina.azureedge.net/wiki/training/images/customdataload/image23.png)
 ![image 24](https://akumina.azureedge.net/wiki/training/images/customdataload/image24.png)
-###Title
+
+### Title
 MediaGallery – Customdataload – Flickr
-###WidgetProperties
-#####callbackmethod
+
+### WidgetProperties
+
+##### callbackmethod
 CustomDataloadFlickr
-#####callbacktype
+
+##### callbacktype
 customdataload
-#####dataloadproperties
+
+##### dataloadproperties
 {‘tags’:’Havanese’}
 
-###WidgetOptions
-####MediaGallery-Photos
-#####Display View
+### WidgetOptions
+
+#### MediaGallery-Photos
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Selected
 
-##Widget Manager - Widget Snippet
+## Widget Manager - Widget Snippet
 ![image 25](https://akumina.azureedge.net/wiki/training/images/customdataload/image25.png)
