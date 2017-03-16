@@ -1,8 +1,8 @@
-#Updating a Custom Built Widget Snippet
+# Updating a Custom Built Widget Snippet
 
 In this sample we are updating a Custom Built Widget Snippet. We will need to add our widget to the Widget Manager.
 
-##Retrieving the Original Snippet
+## Retrieving the Original Snippet
 We will take the same steps as in the previous example to retrieve our original snippet from this custom Stock Ticker widget.
 ![image 11](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image11.png)
 
@@ -15,17 +15,17 @@ At this point, the snippet above needs to be pasted in a text file on your local
 Akumina.AddIn.StockTickerWidget
 ```
 
-##Creating a new Widget
+## Creating a new Widget
 At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the ‘Widget Manager’ app. Click ‘Add Widget’.
 
 ![image 12](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image12.png)
 
-###Widget Manager - Add Widget
+### Widget Manager - Add Widget
 
 ![image 13](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image13.png)
 We will fill in the fields within the Widget Manager using the data within the original snippet
 
-####Widget Name
+#### Widget Name
 When we create the Widget Name we base it off of the **ak-<widgetname>-widget** class name.
 So in our case we have the following class:
 ```html
@@ -33,13 +33,13 @@ div class="ak-controls ak-stockticker-widget
 ```
 So our Widget name will be **StockTicker**
 
-####Widget Class
+#### Widget Class
 We will use the name of the widget class that we acquired from digitalworkplace.custom.js
 ```html
 Akumina.AddIn.StockTickerWidget
 ```
 
-####Widget Properties
+#### Widget Properties
 When we create properties we base them off of the **ak:<propertyname>** elements within our original snippet. We omit the **ak:displaytemplateurl** since that will be handled in the Widget Views section.
 
 We create a property called “StockList” modeled off of the **ak:stocklist** in our snippet
@@ -49,7 +49,7 @@ ak:stocklist="MSFT,AAPL"
 The property value will be MSFT,AAPL
 The property type will be Text.
 
-####Widget Views
+#### Widget Views
 We will use the View Picker to select our view. We will use the value of **ak:displaytemplateurl** within our snippet as a reference
 
 ```html
@@ -61,7 +61,7 @@ We will name this view **View 1.**
 
 Once all the fields are completed, click ‘Save & Exit’.
 
-##Creating the Widget Instance
+## Creating the Widget Instance
 Your StockTicker Widget should now appear in the Manage Widgets menu. Click its ‘View Instances’ button
 
 ![image 14](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image14.png)
@@ -75,5 +75,5 @@ Copy the Widget Snippet. Navigate back to the page with your original snippet, e
 
 ![image 17](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image17.png)
 
-##Multiple Instances
+## Multiple Instances
 If you have multiple instances of a custom widget on your site, you will add a Widget Instance for each, changing the properties as necessary.
