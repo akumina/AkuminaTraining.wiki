@@ -38,4 +38,4 @@ criteria.SelectFields = ["ID", "Title", "AkNumber"].join(",");
 ```
 
 ## Filter
-The query filter expression. All values that you would expect to find between the ```xml<Where></Where>``` tags within a query.
+The query filter expression. All values that you would expect to find between the ```xml <Where></Where>``` tags within a query.
