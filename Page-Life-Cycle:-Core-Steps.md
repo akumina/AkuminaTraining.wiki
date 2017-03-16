@@ -1,129 +1,130 @@
-#Core Steps
+# Core Steps
 The Digital Workplace Framework has the following steps built into its core. The core step names are listed in order of execution.
-##Auto Clear Local Cache
+
+## Auto Clear Local Cache
 Clears the local cache while saving the current site id and site url.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Fetching Digispace Configuration
+## Fetching Digispace Configuration
 Loads the Digispace Configuration values from the DigispaceConfigurationIDS_AK list into the current Akumina.Digispace.ConfigurationContext object. 
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Detect Multiple SiteVisible Languages
+## Detect Multiple SiteVisible Languages
 Determines whether or not the site has Multilingual enabled and sets a flag within the Akumina.Digispace.ConfigurationContext object accordingly
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Load User Language Settings
+## Load User Language Settings
 Determines the language to be used on the site from the UserContext. Loads the language specific script.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Getting Additional Markup template
+## Getting Additional Markup template
 Loads AdditionalMasterMarkup.html and appends it to the page.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Display Loader
+## Display Loader
 Checks if there are any cached steps. If not, displays the loader icon.
 
 **Events fired:**
 * /loader/showloading/
 * /loader/onexecuted/
 
-##Event Subscription
+## Event Subscription
 The /genericlistcontrol/loaded/ event is subscribed and will render widgets on the dashboard when fired.
 
 **Events fired:**
 * /loader/eventsubscription/
 * /loader/onexecuted/
 
-##Set Site Theme
+## Set Site Theme
 Appends the selected theme css to the page.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Validating Interchange Query Key
+## Validating Interchange Query Key
 Validates the Interchange Query Key.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Get Loading Template
+## Get Loading Template
 Retrieves Loading.html and saves it within the Akumina.Digispace.ConfigurationContext object
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Index Page Data
+## Index Page Data
 Reindexes the PageData_AK list
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Getting Interchange LoginURL
+## Getting Interchange LoginURL
 Retrieves the Interchange Login URL and sets it to the cache.
 
 **Events fired**
 * /loader/onexecuted/
 
-##Getting Graph Token
+## Getting Graph Token
 If Azure AD is enabled, the Graph Token is retrieved.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Fetching User Properties
+## Fetching User Properties
 If Azure AD is enabled, fetch user properties. Else, just fetch the page level permissions
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Load Widgets
+## Load Widgets
 Loads properties for widget instances from WidgetProperties_AK
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Initialize Widgets
+## Initialize Widgets
 Initializes widget instances on the page.
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Initialize Generic Controls
+## Initialize Generic Controls
 Calls init functions for OOB widgets
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Load Dashboard Widgets
+## Load Dashboard Widgets
 Loads Dashboard Widgets from DashboardWidgets_AK and initializes them
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Display Sharepoint Bar
+## Display Sharepoint Bar
 Displays or Hides SharePoint Bar depending on a flag
  
 **Events fired:**
 * /loader/handlesharepointbar/
 * /loader/onexecuted/
 
-##Debug Info
+## Debug Info
 Binds the Debug window to ctrl+up and the Widget Manager to ctrl+down
 
 **Events fired:**
 * /loader/onexecuted/
 
-##Init Tray
+## Init Tray
 Initializes Akumina Editing buttons in the bottom left corner
 
 **Events fired:**
