@@ -1,14 +1,15 @@
-#Overview
+# Overview
 In this document we will go through an example of using the Digital Workplace widget framework to build a Generic List Widget (GLC). A GLC is a widget that will utilized data that is stored within a SharePoint list on your Digital Workplace site. The Widget Definitions is already predefined within our framework so the only elements you will need to create are:
 * The SharePoint List, which stores the data
 * The Callback, which retrieves the data
 * The Template, which displays the data
 
-#GLC - List Items
-##Screenshot
+# GLC - List Items
+
+## Screenshot
 ![image 1](https://akumina.azureedge.net/wiki/training/images/glc/image1.png)
 
-##How to Deploy
+## How to Deploy
 1. Create the Sample_AK list within your Digital Workplace site. The Sample_AK list will need an additional text field called ‘Value’
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 3. Paste the Callback within digitalworkplace.custom.js
@@ -21,11 +22,11 @@ In this document we will go through an example of using the Digital Workplace wi
 10. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 11. Refresh the page. You will see your GLC List Items Widget
 
-##Sample_AK
+## Sample_AK
 Create a new custom list called ‘Sample_AK’. Add an additional column called ‘Value’ with the type ‘Single Line of Text’. Add the following values to the list.
 ![image 2](https://akumina.azureedge.net/wiki/training/images/glc/image2.png)
 
-##Callback
+## Callback
 ```javascript
 function ListItems(data) {    
     var itemList = {};
@@ -37,8 +38,9 @@ function ListItems(data) {
     return itemList;
 }
 ```
-##Templates
-###ListItems.html
+## Templates
+
+### ListItems.html
 ```html
 <div>   
     {{#if Items}}
@@ -55,7 +57,7 @@ function ListItems(data) {
 	{{/if}}
 </div>
 ```
-###ListItems2.html
+### ListItems2.html
 ```html
 {{debug}}
 <div>
@@ -70,70 +72,91 @@ function ListItems(data) {
 	{{/if}}
 </div>
 ```
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 As this is a GLC widget we will be editing the GenericList widget within the Widget Manager.
 ![image 3](https://akumina.azureedge.net/wiki/training/images/glc/image3.png)
 We will only be adding our new views to the WidgetViews section
 ![image 4](https://akumina.azureedge.net/wiki/training/images/glc/image4.png)
-###WidgetViews
-####ListItems-Table
-#####View Name
+
+### WidgetViews
+
+#### ListItems-Table
+
+##### View Name
 ListItems-Table
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/ListItems.html
-####ListItems-List
-#####View Name
+
+#### ListItems-List
+
+##### View Name
 ListItems-List
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/ListItems2.html
 
-##Widget Manager - Widget Instance
+## Widget Manager - Widget Instance
 ![image 5](https://akumina.azureedge.net/wiki/training/images/glc/image5.png)
 ![image 6](https://akumina.azureedge.net/wiki/training/images/glc/image6.png)
-###Title
+
+### Title
 ListItems1
-###WidgetProperties
-#####selectfields
+
+### WidgetProperties
+##### selectfields
 Title,Value
-#####listname
+
+##### listname
 Sample_AK
-#####callbackmethod
+
+##### callbackmethod
 ListItems
-###WidgetOptions
-####ListItems-Table
-#####Display View
+
+### WidgetOptions
+
+#### ListItems-Table
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Selected
-####ListItems-List
-#####Display View
+
+#### ListItems-List
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Not Selected
 
-##Widget Manager - Widget Snippet
+## Widget Manager - Widget Snippet
 ![image 7](https://akumina.azureedge.net/wiki/training/images/glc/image7.png)
 
-##Widget Manager - Changing the View
+## Widget Manager - Changing the View
 ![image 8](https://akumina.azureedge.net/wiki/training/images/glc/image8.png)
 ![image 9](https://akumina.azureedge.net/wiki/training/images/glc/image9.png)
 
-##Adding to the Dashboard
-###How to Deploy
+## Adding to the Dashboard
+### How to Deploy
 1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the ListItems GLC we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
 2. Navigate to the Dashboard.aspx page of your site. Click Customize, check ListItemsDashboard. Click Save.
 3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 4. Refresh the page. You will see your GLC List Items Widget
 
-###Dashboard Widget Manager
+### Dashboard Widget Manager
 ![image 10](https://akumina.azureedge.net/wiki/training/images/glc/image10.png)
-####Title
+
+#### Title
 ListItemsDashboard
-####Widget Instance
+
+#### Widget Instance
 ListItems1
-####IsEnabled
+
+#### IsEnabled
 Checked
 
-###Screenshots
+### Screenshots
 ![image 11](https://akumina.azureedge.net/wiki/training/images/glc/image11.png)
 ![image 12](https://akumina.azureedge.net/wiki/training/images/glc/image12.png)
