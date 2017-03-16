@@ -1,8 +1,10 @@
-#Accessing a List
+# Accessing a List
 In this widget we will manually access a list using a Customdataloadcallback
-##Screenshot
+
+## Screenshot
 ![image 11](https://akumina.azureedge.net/wiki/training/images/customdataload/image11.png)
-##How to Deploy
+
+## How to Deploy
 1. Create the Sample_AK list within your Digital Workplace site. The Sample_AK list will need an additional text field called ‘Value’
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 3. Paste the Customdataload Callback within digitalworkplace.custom.js
@@ -15,10 +17,10 @@ In this widget we will manually access a list using a Customdataloadcallback
 10. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 11. Refresh the page. You will see your widget displaying items from Sample_AK
 
-##List
+## List
 ![image 12](https://akumina.azureedge.net/wiki/training/images/customdataload/image12.png)
 
-##Customdataload Callback
+## Customdataload Callback
 ```javascript
 function MyCustomDataCallback(listRequest, def) {
     var me = this;
@@ -100,32 +102,44 @@ function CustomDataErrorhandler(listRequest, def) {
 	def.reject();
 }
 ```
-##Template
+## Template
 We will be using the ListItems.html template from the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#template)
-##Widget Manager - Widget Definition
+
+## Widget Manager - Widget Definition
+
 We are using the same view as the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#widget-manager---widget-definition)
-##Widget Manager - Widget Instance
+
+## Widget Manager - Widget Instance
 ![image 13](https://akumina.azureedge.net/wiki/training/images/customdataload/image13.png)
 ![image 14](https://akumina.azureedge.net/wiki/training/images/customdataload/image14.png)
-###Title
+
+### Title
 ListItems CustomData
-###WidgetProperties
-#####selectfields
+
+### WidgetProperties
+
+##### selectfields
 Title,Value
-#####listname
+
+##### listname
 Sample_AK
-#####callbackmethod
+
+##### callbackmethod
 MyCustomDataCallback
-#####callbacktype
+
+##### callbacktype
 customdataload
 
-###WidgetOptions
-####ListItems
-#####Display View
+### WidgetOptions
+
+#### ListItems
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Selected
 
-##Widget Manager - Widget Snippet
+## Widget Manager - Widget Snippet
 ![image 15](https://akumina.azureedge.net/wiki/training/images/customdataload/image15.png)
 
