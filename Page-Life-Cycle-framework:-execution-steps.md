@@ -11,7 +11,7 @@ The Page Life Cycle is a series of steps that are executed when a user navigates
 This execution process can be modified by a developer by preventing steps from running and/or adding new steps to the life cycle.
 
 # Relationship of the Page Life Cycle, UserContext, and Widgets
-TODO: insert image here.
+![UserContext](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/UserContext.png)
 
 The UserContext is the funnel point for the Page life cycle steps, as well as the widgets; there is a level of abstraction between. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext ie widgets. All of the Akumina widgets are written to talk to the UserContext and can draw upon its properties in any way.
 
