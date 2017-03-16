@@ -77,4 +77,24 @@ This yields the Query Filter expression
 ```caml
 <Where><Or><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></Or></Where>
 ```
+## OrderBy
+TBD with example from Udai
+
+# Sample CAML Query Build
+```javascript
+var exp;
+var exp2;
+var q = new Akumina.CamlQueryCriteria();
+q.ListName = "Sample_AK";
+q.SelectFields = ["F1"];
+exp = (new Akumina.PropertyExpression("Title").EqualTo("akumina"));
+exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+q.Filter = (exp.And(exp2));
+q.Filter = exp;
+var query = Akumina.CamlQueryBuilder.Build(q, 5);
+```
+This yields the query
+```caml
+<View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
+```
 
