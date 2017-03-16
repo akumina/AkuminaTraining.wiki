@@ -1,5 +1,5 @@
 # Overview
-The token system that is included in the Multi Language feature allows a developer to localize strings in the user interface. This allows a developer to get localized text by using JavaScript APIs or directly inside Widget Manager views.
+The token system that is included in the Multilingual feature allows a developer to localize strings in the user interface. This allows a developer to get localized text by using JavaScript APIs or directly inside Widget Manager views.
 
 TODO: add screenshot 
 
