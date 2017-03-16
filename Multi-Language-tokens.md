@@ -48,7 +48,9 @@ Tokens can also be used in views. The syntax is an extension of the normal token
 
     {{translate "category.token"}}
 
-We can see an example below from /Style Library/DigitalWorkPlace/Content/Templates/GenericList/HomeDepartmentNews.html. Note the line with **{{translate "genericlist.latestnews"}}**.
+We can see an example below; Note the line with **{{translate "genericlist.latestnews"}}**.
+
+> Example is from /Style Library/DigitalWorkPlace/Content/Templates/GenericList/HomeDepartmentNews.html
 
     {{#FirstItem}}
     <a href="{{Link}}" class="ak-featured-news-top">
