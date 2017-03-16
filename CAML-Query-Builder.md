@@ -57,3 +57,24 @@ This yields the Query Filter expression
 ```caml
 <Where><Eq><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Eq></Where>
 ```
+#### And
+```javascript
+exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
+exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+andExp = (exp.And(exp2));
+```
+This yields the Query Filter expression
+```caml
+<Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where>
+```
+#### Or
+```javascript
+exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
+exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+orExp = (exp.Or(exp2));
+```
+This yields the Query Filter expression
+```caml
+<Where><Or><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></Or></Where>
+```
+
