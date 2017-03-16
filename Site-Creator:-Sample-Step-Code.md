@@ -1,6 +1,7 @@
-#Sample Step Code
+# Sample Step Code
 Here are some samples
-##SampleService.cs
+
+## SampleService.cs
 We will utilize SampleService as the backend for our Sample Steps
 ```c#
 using System;
@@ -35,8 +36,9 @@ namespace SiteProvisioning.SampleSite.Services
 }
 ```
 
-##Sample Step Code - No User Inputs
-###SampleStep.cs (Step)
+## Sample Step Code - No User Inputs
+
+### SampleStep.cs (Step)
 A step that calls one method in SampleService and completes
 
 ```c#
@@ -84,7 +86,7 @@ namespace SiteProvisioning.SampleSite.Steps
     }
 }
 ```
-###Example.cs (Inherits SiteProvisionerSiteBase)
+### Example.cs (Inherits SiteProvisionerSiteBase)
 Our site deployment will consist of one step, SampleStep.cs
 ```c#
 using Akumina.SiteProvisioning.Core.Interfaces;
@@ -139,10 +141,10 @@ Once you integrate your custom site definition with the Digital Workplace Deploy
 ![image 11](https://akumina.azureedge.net/wiki/training/images/site_creator/image11.png)
 ![image 12](https://akumina.azureedge.net/wiki/training/images/site_creator/image12.png)
 
-##Sample Step Code – With User Inputs
+## Sample Step Code – With User Inputs
 For this example we will reuse the SampleService.cs class from the previous example.
 
-###SampleStepWithUserInputs.cs (Step)
+### SampleStepWithUserInputs.cs (Step)
 Our new step will utilize a “Title” field for user input
 ```c#
 using Akumina.SiteProvisioning.Common.Models;
@@ -194,7 +196,7 @@ namespace SiteProvisioning.SampleSite.Steps
 	}
 }
 ```
-###Example.cs (Inherits SiteProvisionerSiteBase)
+### Example.cs (Inherits SiteProvisionerSiteBase)
 We will reuse Example.cs from the previous sample, but with a couple modifications. We will add our SampleStepWithUserInputs class to the step list and add an entry to the SiteProvisionerSettingsField list. Changes from the previous version are highlighted.
 
 ```c#
@@ -269,7 +271,7 @@ namespace SiteProvisioning.SampleSite
 }
 ```
 
-###~/SiteDefinitions/Example/ProvisionerFiles/js/example.js
+### ~/SiteDefinitions/Example/ProvisionerFiles/js/example.js
 Under the SiteDefinitions folder you will need to create the following folder structure.
 
 ![image 13](https://akumina.azureedge.net/wiki/training/images/site_creator/image13.png)
