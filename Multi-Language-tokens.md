@@ -44,17 +44,17 @@ If the token does not exist, "-HC" will be appended to the end of the token name
     "thisdoes.notexist-HC"
 
 # Tokens in Views
-Tokens can also be used in views. The syntax is easy to use:
+Tokens can also be used in views. The syntax is an extension of the normal tokens
 
-    {{translate "_category_._token_"}}
+    {{translate "category.token"}}
 
-An example from /Style%20Library/DigitalWorkPlace/Content/Templates/GenericList/HomeDepartmentNews.html
+We can see an example below from /Style Library/DigitalWorkPlace/Content/Templates/GenericList/HomeDepartmentNews.html. Note the line with **{{translate "genericlist.latestnews"}}**.
 
     {{#FirstItem}}
     <a href="{{Link}}" class="ak-featured-news-top">
         <img src="{{Image}}" />
         <div class="ak-shade-overlay"></div>
-        <span class="ak-featured-news-tab">**{{translate "genericlist.latestnews"}}**</span>
+        <span class="ak-featured-news-tab">{{translate "genericlist.latestnews"}}</span>
         <div class="ak-featured-news-title-block">
             <span class="ak-featured-news-category">{{Department}}</span>
             <h3 class="ak-featured-news-title">{{Title}}</h3>
