@@ -1,7 +1,9 @@
-#Accessing a List from a Different Site
-##Screenshot
+# Accessing a List from a Different Site
+
+## Screenshot
 ![image 16](https://akumina.azureedge.net/wiki/training/images/customdataload/image16.png)
-##How to Deploy
+
+## How to Deploy
 1. In the Management Apps tab of Interchange, click on SiteCreator. Select Digital Workplace Department Site. Create your subsite with the values in the Subsite section of this document. Click ‘Deploy All’.
 2. Create the Sample_AK list within your newly created ‘Sample’ subsite. The Sample_AK list will need an additional text field called ‘Value’
 3. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -15,19 +17,22 @@
 11. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 12. Refresh the page. You will see your widget displaying items from Sample_AK
 
-##Subsite
+## Subsite
 ![image 17](https://akumina.azureedge.net/wiki/training/images/customdataload/image17.png)
-###The Title of the site to be created
+
+### The Title of the site to be created
 Sample
-###The URL of the site to be created
+
+### The URL of the site to be created
 Sample
-###Inherit permissions from the parent site
+
+### Inherit permissions from the parent site
 Checked
 
-##List
+## List
 ![image 18](https://akumina.azureedge.net/wiki/training/images/customdataload/image18.png)
 
-##Customdataload Callback
+## Customdataload Callback
 ```javascript
 function CustomDataloadFromSite(listRequest, def) {
 	me = this;
@@ -118,35 +123,45 @@ function SubsiteDataErrorhandler(listRequest, def) {
 	def.reject();
 }
 ```
-##Template
+## Template
 We will be using the ListItems.html template from the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#template)
 
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 We are using the same view as the [Hello World Sample](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World#widget-manager---widget-definition)
 
-##Widget Manager - Widget Instance
+## Widget Manager - Widget Instance
 ![image 19](https://akumina.azureedge.net/wiki/training/images/customdataload/image19.png)
 ![image 20](https://akumina.azureedge.net/wiki/training/images/customdataload/image20.png)
-###Title
+
+### Title
 SampleSite – ListItems Custom
-###WidgetProperties
-#####selectfields
+
+### WidgetProperties
+
+##### selectfields
 Title,Value
-#####List Name
+
+##### List Name
 Sample_AK
-#####callbackmethod
+
+##### callbackmethod
 CustomDataloadFromSite
-#####callbacktype
+
+##### callbacktype
 customdataload
-#####dataloadproperties
+
+##### dataloadproperties
 {‘site’:’Sample’}
 
-###WidgetOptions
-####ListItems
-#####Display View
+### WidgetOptions
+
+#### ListItems
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Selected
 
-##Widget Manager - Widget Snippet
+## Widget Manager - Widget Snippet
 ![image 21](https://akumina.azureedge.net/wiki/training/images/customdataload/image21.png)
