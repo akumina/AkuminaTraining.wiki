@@ -2,11 +2,10 @@
 Digital Workplace 3.4 and above
 
 # Overview
-The Multilingual framework will recognize whether the site has multilingual enabled, and will alter the query accordingly.
+The Digital Workplace framework has an awareness of whether Multilingual is enabled. It is able to recognize what language the site is in and whether the site has additional languages available, and allows the user to select the language for the site.
 
 # UserContext Properties
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
-
 
 | Property| Description|Example|
 | ------------- |---------------------|----|
@@ -27,7 +26,6 @@ These properties can be accessed via the following calls:
 
 # ConfigurationContext Properties
 The ConfigurationContext has several properties related to multilingual, to assist a developer in determining the site language(s).
-
 
 | Property|  Description|Example|
 | ------------- |---------------------| ------------|
@@ -65,7 +63,6 @@ There are 3 columns in the list (using the important dates_AK list as an example
 
 Using site creator, any list that is mapped to 
 
-These are the 3 columns that are required to any list to make it multi lingual enabled.
+These are the 3 columns that are required to any list to make it multilingual enabled.
 
-
-
+# User Interface
