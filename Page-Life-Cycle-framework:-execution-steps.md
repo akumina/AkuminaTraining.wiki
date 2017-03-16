@@ -10,11 +10,19 @@ The Page Life Cycle is a series of steps that are executed when a user navigates
 
 This execution process can be modified by a developer by preventing steps from running and/or adding new steps to the life cycle.
 
-> The UserContext can be manipulated via the page life cycle and widgets should be written to talk to UserContext
+# Relationship of the Page Life Cycle, UserContext, and Widgets
+TODO: insert image here.
+
+The UserContext is the funnel point for the Page life cycle steps, as well as the widgets; there is a level of abstraction between. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext ie widgets. All of the Akumina widgets are written to talk to the UserContext and can draw upon its properties in any way.
+
+So for example this is how we do personalization, where by we have a user specific property, obtained from Azure AD or the Profile service via a step in the page life cycle
+
+
 
 # Use cases
 There are several use case where a developer would want to use this function, for example:
 * Obtain the user's location - Contact an IP lookup service and put that information into the user context.
+* Getting user information from a 3rd party system - such as a CRM. Obtaining a CRM user id, so that other widgets can display information based upon that value.
 * Set the user's language based on their browser setting - Instead of the system default language, set the default language to the user's browser language.
 
 Our example follows the second use case, as we will be using the browser language setting in place of the user selected one.
