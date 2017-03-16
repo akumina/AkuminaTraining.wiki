@@ -2,7 +2,7 @@
 Digital Workplace 3.4 and above
 
 # Akumina.CamlQueryBuilder.Build
-The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. The CAML Query Builder object only requires to inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
+The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. The CAML Query Builder object only requires two inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
 
 ```javascript
 var criteria = new Akumina.CamlQueryCriteria();
@@ -78,7 +78,14 @@ This yields the Query Filter expression
 <Where><Or><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></Or></Where>
 ```
 ## OrderBy
-TBD with example from Udai
+The order in which we want to retrieve rows based on their fields. This is passed as an array of **Akumina.SortDirection** objects.
+```javascript
+var criteria = new Akumina.CamlQueryCriteria()
+var orderby;
+orderby.push(new Akumina.SortOrderAndDirection("Title", Akumina.SortDirection.Ascending));
+orderby.push(new Akumina.SortOrderAndDirection("AkId", Akumina.SortDirection.Descending));
+criteria.OrderBy = orderby;
+```
 
 # Sample CAML Query Build
 ```javascript
