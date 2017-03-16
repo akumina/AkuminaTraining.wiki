@@ -1,8 +1,9 @@
-#Custom Widget - Stock Ticker
-##Screenshot
+# Custom Widget - Stock Ticker
+
+## Screenshot
 ![image 10](https://akumina.azureedge.net/wiki/training/images/custom_widget/image10.png)
 
-##How to Deploy
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 2. Paste the Widget Definition within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -14,7 +15,7 @@
 9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 10. Refresh the page. You will see your Stock Ticker Widget
 
-##Widget Definition
+## Widget Definition
 ```javascript
 if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 	Akumina.AddIn.StockTickerWidget = function () {
@@ -126,26 +127,34 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 	}
 };
 ```
-###if ((typeof Akumina.AddIn.StockTickerWidget) === ‘undefined’)
+### if ((typeof Akumina.AddIn.StockTickerWidget) === ‘undefined’)
 We define the Stock Ticker widget with this line.
-###this.GetPropertyValue
+
+### this.GetPropertyValue
 Helper method to get properties
-###this.SetDefaultProperties
+
+### this.SetDefaultProperties
 We set the default values to properties if nothing is passed in for them.
-###this.Init
+
+### this.Init
 this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
-###this.Prerender
+
+### this.Prerender
 this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
-###this.Render
+
+### this.Render
 We make a GET call to google finance with our stocklist values as paramters. Upon successful query we call the Success function
-###this.Success
+
+### this.Success
 We assign the results from our GET to values to be used in our template
-###this.BindTemplate
+
+### this.BindTemplate
 We bind our data to our template and render
-###this.RefreshWidget
+
+### this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
 
-##Template
+## Template
 Create a file called StockTicker.html and paste the following markup within
 ```html
 <style>
@@ -205,75 +214,103 @@ Create a file called StockTickerChart.html and paste the following markup within
     </div>
 </div>
 ```
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 ![image 11](https://akumina.azureedge.net/wiki/training/images/custom_widget/image11.png)
-###WidgetName
+
+### WidgetName
 StockTicker
-###WidgetClass
+
+### WidgetClass
 Akumina.AddIn.StockTickerWidget
-###WidgetProperties
-#####Property Name
+
+### WidgetProperties
+
+##### Property Name
 Stocklist
-#####Property Value
+
+##### Property Value
 MSFT,APPL,ATVI,AMZN,GOOG
-#####Property Type
+
+##### Property Type
 Text
+
 ###WidgetViews
 ![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
-####View 1
-#####View Name
+
+#### View 1
+
+##### View Name
 View 1
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/StockList.html
-####View 2
-#####View Name
+
+#### View 2
+
+##### View Name
 View 2
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/StockListChart.html
 
-##Widget Manager – Widget Instance
+## Widget Manager – Widget Instance
 ![image 13](https://akumina.azureedge.net/wiki/training/images/custom_widget/image13.png)
-###Title
+
+### Title
 Stock Ticker 1
-###WidgetProperties
-####Stocklist – Property Value
+
+### WidgetProperties
+
+#### Stocklist – Property Value
 MSFT,AAPL,ATVI,AMZN,GOOG
-###WidgetOptions
-####View 1
-#####Display View
+
+### WidgetOptions
+
+#### View 1
+
+##### Display View
 Checked
-#####Selected View
-Selected
-####View 2
-#####Display View
-Checked
-#####Selected View
+
+##### Selected View
 Selected
 
-##Widget Manager - Widget Snippet
+#### View 2
+
+##### Display View
+Checked
+
+##### Selected View
+Selected
+
+## Widget Manager - Widget Snippet
 ![image 14](https://akumina.azureedge.net/wiki/training/images/custom_widget/image14.png)
-##Widget Manager – Change the View and Property Value
+
+## Widget Manager – Change the View and Property Value
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your StockTickerWidget to bring up the Widget Manager. Change the view to View 2. Add TSLA to the stocklist. Click Update. The new view will be showing daily charts for all of the stocks and the TSLA stock info will now appear
 <insert image here>
 <insert image here>
 
-##Adding to the Dashboard
-###How to Deploy
+## Adding to the Dashboard
+
+### How to Deploy
 1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the StockTickerWidget we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
 2. Navigate to the Dashboard.aspx page of your site. Click Customize, check StockTickerDashboard. Click Save.
 3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 4. Refresh the page. You will see your StockTickerWidget
 
-###Dashboard
+### Dashboard
 ![image 15](https://akumina.azureedge.net/wiki/training/images/custom_widget/image15.png)
-####Title
+
+#### Title
 StockTickerDashboard
-####Widget Instance
+
+#### Widget Instance
 Stock Ticker 1
-####IsEnabled
+
+#### IsEnabled
 Checked
 
-###Screenshots
+### Screenshots
 ![image 16](https://akumina.azureedge.net/wiki/training/images/custom_widget/image16.png)
 ![image 17](https://akumina.azureedge.net/wiki/training/images/custom_widget/image17.png)
 
