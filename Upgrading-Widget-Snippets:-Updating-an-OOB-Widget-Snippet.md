@@ -1,7 +1,7 @@
-#Updating an OOB Widget Snippet
+# Updating an OOB Widget Snippet
 Consider the scenario where we want to update the Featured Photos widget snippet on the Digital Workplace home page.
 
-##Retrieving the Original Snippet
+## Retrieving the Original Snippet
 
 ![image 1](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image1.png)
 
@@ -17,7 +17,7 @@ The snippet code for FeaturedPhotos widget will be as follows
 ```html
 <div class="ak-controls ak-genericlist-widget" id="16f4afea-d117-4c31-b2d6-fab1252007eb" ak:listname="ImageGallery_AK" ak:displaytemplateurl="/sites/3316100661InterChange/Style Library/digitalworkplace/Content/Templates/GenericList/FeaturedPhotos.html" ak:callbackmethod="ShowFeaturedPhotoItems" ak:selectfields="_ModerationStatus,Image" ak:viewxml="&lt;View&gt;&lt;Query&gt;&lt;OrderBy&gt;&lt;FieldRef Name=&#39;Created&#39; Ascending=&#39;FALSE&#39;&gt;&lt;/FieldRef&gt;&lt;/OrderBy&gt;&lt;/Query&gt;&lt;RowLimit&gt;5&lt;/RowLimit&gt;&lt;/View&gt;" xmlns:ak="http://www.w3.org/ak"><span class="ms-rteStyle-IntenseQuote"></span><br/></div>
 ```
-##Finding the Updated Snippet
+## Finding the Updated Snippet
 We will find the updated snippet associated with a Widget Instance inside of the InterChange Widget Manager. However, we will need to determine which instance is correct.
 
 When searching for the updated snippet of an OOB widget, we will reference the old snippet code for clues. First let’s look at the class of the old snippet
@@ -53,7 +53,7 @@ With the selected view url value being:
 
 These properties match that of the snippet (the view url matches the site relative portion of the displaytemplateurl). We can conclude that HomePage-Photos is the instance we are looking for.
 
-##Replacing the Original Snippet with the Updated
+## Replacing the Original Snippet with the Updated
 We will return to the Widget Instance menu of the GenericList widget, find HomePage-Photos and click its ‘Copy’ button.
 ![image 9](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image9.png)
 
