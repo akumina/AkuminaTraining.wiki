@@ -29,6 +29,10 @@ To turn off a step:
 		}
 	}
 
+
+
+# Add custom steps
+
 The New way to add custom steps, notice the RETURN of the array now ,instead of the call directly to AddStepsAfter() like in 3.3
 
 	//You can call "MoreSteps" anything you would like, as long as it is apart of the "AdditionalSteps" object
@@ -43,3 +47,14 @@ The New way to add custom steps, notice the RETURN of the array now ,instead of 
 			}        
 		}
 	}
+
+
+
+# Example: Obtain the user's location
+In this example, we use an IP lookup service to get the user's location. This information is then added to the user context so that is can be used globally.
+
+Our code to contact the IP lookup is simple:
+
+    $.get("https://ipinfo.io", function(response) {
+        console.log(response.city, response.country);
+    }, "jsonp");
