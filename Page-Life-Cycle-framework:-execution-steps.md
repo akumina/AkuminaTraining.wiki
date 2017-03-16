@@ -2,7 +2,7 @@
 Digital Workplace 3.4 and above
 
 # Overview
-The Page Life Cycle is a series of steps that are executed when a user navigates to a page. This lifecycle contains default steps that execute certain actions, such as:
+The Page Life Cycle is a series of steps that are executed when a user navigates to a page. This lifecycle contains default steps that execute certain actions, for example:
 * Load user settings and properties
 * Obtain a graph token
 * Populating html markup
