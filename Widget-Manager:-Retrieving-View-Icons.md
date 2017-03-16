@@ -1,4 +1,4 @@
-#Retrieving View Icons
+# Retrieving View Icons
 In the scenario that we want to create a custom view for an Existing Widget we will need to know the mustache icons the Existing Widget uses. Our Digital Workplace Widget Manager has a way to retrieve them.
 
 First we will need to open up the Digital Workplace Widget Manager for a specific widget by clicking the icons shown below
