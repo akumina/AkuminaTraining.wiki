@@ -1,7 +1,7 @@
 # Overview
-The token system that is included in the Multi Language feature allows a developer to localize strings in the user interface. This includes a developer to:
-* Use tokens in views, to get localized text.
-* Use JavaScript APIs that allow resolution of tokens
+The token system that is included in the Multi Language feature allows a developer to localize strings in the user interface. This allows a developer to get localized text by using JavaScript APIs or directly inside Widget Manager views.
+
+TODO: add screenshot 
 
 # Token Files Location
 All language token files are located in the following path:
