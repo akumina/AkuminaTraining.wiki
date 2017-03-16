@@ -7,12 +7,16 @@ The token system that is included in the Multi Language feature allows a develop
 All language token files are located in the following path:
 > [site collection url]/Style Library/DigitalWorkPlace/Content/language/
 
-The filenames are in the format [ll-cc].js:
+The filenames are in the format _ll_-_cc_.js:
 * en-us.js
 * es-es.js
 * etc.
 
-> To add another language, just copy the en-us or es-es language file.
+> It is not required for each site visible language to have a token file, as it will fallback to the default language.
+> To add another language, just copy the en-us or es-es language file to the desired language code.
+
+# Token File Structure
+The token file has a specific structure, is in the structure
 
 # Token File Reference
 
