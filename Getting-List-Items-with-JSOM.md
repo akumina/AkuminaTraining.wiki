@@ -10,8 +10,10 @@ var request = {};
 
 //set request properties
 
-//Create instance of
+//Create instance of Akumina.Digispace.Data.SharePoint
 var spcaller = new Akumina.Digispace.Data.SharePoint();
+
+//Call GetList
 spcaller.GetList(request).then(function (data) {
         //retrieve response from the object returned
 	var response = data.response;
@@ -52,19 +54,35 @@ request.isRoot = true;
 
 ### rowLimit
 The number of rows to retrieve. You will need to pass a number to this property.
+#### Example
+```javascript
+var request = {};
+request.rowLimit = 2;
+```
 
+### pagingEnabled
+A boolean value that specifies whether or not paging will be enabled for the widget.
+#### Example
+```javascript
+var request = {};
+request.pagingEnabled = true;
+```
 
+### additionalProperties
+A property where you can store additional properties,
+#### Example
+```javascript
+var request = {};
+request.additionalProperties = {};
+request.additionalProperties.property1 = "Cool Stuff";
+request.additionalProperties.property2 = true;
+```
+### queryFilter
+A property where you designate the CAML query filter for your list request. It is recommended you use the CAML Query Builder to construct this. or more details see the [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder#filter) article.
 
-The following properties that we pass to the list request are used to build the CAML Query. For more details see the [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) article.
-
+### viewXml
+A property where you can designate the entire CAML query for your list request. If you leave this blank a CAML query will be constructed from the other property values you submitted. It is recommended you use the CAML Query Builder to construct this. For more details see the [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) article.
 
 ### queryFilter
 The CAML query expression that we are passing to the list. We will use the Akumina CAML Query Helper to construct this.
 
-### orderBy
-
-### isPagedResult
-
-### PageManager
-
-### preloadCallback
