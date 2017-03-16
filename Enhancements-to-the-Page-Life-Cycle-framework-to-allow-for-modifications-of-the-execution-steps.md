@@ -20,7 +20,7 @@ There are several use case where a developer would want to use this function, fo
 Our example follows the second use case, as we will be using the browser language setting in place of the user selected one.
 
 # Removing a step
-Turning off an existing steps requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS**, but setting them to **false**:
+Turning off an existing steps requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in the namespace **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** by setting them to **false**, example:
 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 
@@ -55,7 +55,7 @@ To add a custom steps, we create an object in the AdditionalSteps namespace.
 > You can also create multiples, ie  AdditionalSteps.MyAdvancedSteps, AdditionalSteps.SomethingElse, it will always run  AdditionalSteps.XXYY.Init()
 
 
-In our example we declare a single step that will run the **Init** function of the object **LoadUserLanguageFromBrowser**.
+In our example we declare a single step that will run the **Init** function of the object **DevTrainingSteps.LoadUserLanguageFromBrowser**.
 
 
     if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
@@ -71,7 +71,7 @@ In our example we declare a single step that will run the **Init** function of t
             additionalSteps: [
               {
                 name: "Get Language Setting From Profile",
-                callback: LoadUserLanguageFromSPProfile.Init
+                callback: DevTrainingSteps.LoadUserLanguageFromSPProfile.Init
               }
             ]
           });
@@ -82,5 +82,83 @@ In our example we declare a single step that will run the **Init** function of t
       }
     }
 
+**DevTrainingSteps.LoadUserLanguageFromBrowser** Is the object that we use to obtain the user's language code, and then map that to an active language on the site.
+
+var DevTrainingSteps = DevTrainingSteps || {};
+
+if ((typeof DevTrainingSteps.LoadUserLanguageFromBrowser) === 'undefined') {
+    DevTrainingSteps.LoadUserLanguageFromBrowser = {
+        Init: function () {   
+			debugger;
+			var profileLanguage = navigator.language;
+            var llccLanguage = profileLanguage;
+			if (llccLanguage.indexOf("-") == -1){
+				llccLanguage = profileLanguage + "-" + profileLanguage;
+			}
+			Akumina.AddIn.Logger.WriteInfoLog('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!');
+			Akumina.AddIn.Logger.WriteInfoLog(profileLanguage);
+			var language = profileLanguage.split(",")[0];
+
+			var languageManager = new Akumina.Digispace.Data.LanguageManager();
+
+			languageManager.GetLanguages().then(function (activeLanguages) {
+				var foundActiveLanguage = false;
+				for (var i = 0; i < activeLanguages.length; i++) {
+					if (activeLanguages[i].languageCode.toLowerCase() == language.toLowerCase() ||
+						activeLanguages[i].languageCode.toLowerCase() == llccLanguage.toLowerCase()) {
+						language = activeLanguages[i];
+						foundActiveLanguage = true;
+						break;
+					}
+				}
+
+				if (!foundActiveLanguage) {
+					Akumina.AddIn.Logger.WriteInfoLog('Language not found - default to 1033 - user language was=>' + language);
+					language = { title: 'English (U.S.)', languageId: 1033, languageCode: 'en-US', direction: 'ltr', isDefault: true, isActive: true, isSiteVisible: true, fallbackLanguageId: null };
+				}
+
+				DevTrainingSteps.LoadUserLanguageFromBrowser.LoadUserLanguageFile(language);
+			},
+			function (errormsg) {
+				
+				Akumina.AddIn.Logger.WriteErrorLog('Error Loading Active Languages');
+				def.resolve();
+			});
+            
+        },
+        LoadUserLanguageFile: function (language) {
+            var userlang = { languageCode: language.languageCode, languageId: language.languageId, fallbackLanguageId: language.fallbackLanguageId };
+            Akumina.Digispace.UserContext.SetLanguage(userlang);
+
+            var url = _spPageContextInfo.siteAbsoluteUrl + '/Style Library/DigitalWorkplace/Content/Language/' + language.languageCode + '.js';
+            DevTrainingSteps.LoadUserLanguageFromBrowser.LoadScript(url).then(function () {
+                Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+            },
+            function () {
+                Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language Script - ' + url);
+            });
+        },
+        LoadScript: function (url) {
+            var def = $.Deferred();
+
+            jQuery.ajax({
+                url: url,
+                dataType: 'script',
+                async: true,
+                success: function () {
+                    Akumina.AddIn.Logger.WriteInfoLog('Loaded Language File - ' + url);
+                    def.resolve();
+                },
+                error: function (jQxhr, errorCode, errorThrown) {
+                    alert('Error Loading Language File - ' + url);
+                    Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language File - ' + url);
+                    def.resolve();
+                }
+            });
+
+            return def;
+        }
+    }
+};
 
 
