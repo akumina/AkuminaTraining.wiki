@@ -1,7 +1,7 @@
-#Custom Site Definition XML
+# Custom Site Definition XML
 We use xml files throughout our SampleSite to provide information about our site to the Digital Workplace Deployment App. Here we will go into detail about customizing them.
 
-###ContentTypes.xml
+### ContentTypes.xml
 We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. Below is a sample ContentTypes.xml
 
 ```xml
@@ -18,7 +18,7 @@ Within the ContentType tag we have multiple attributes of note. The ID attribute
 
 We nest the fields we are assigning to the content type within the FieldRefs tag. Each individual field is declared with a  Field tag and its attributes determine its properties. The ID attribute is a unique guid we assign to the field for identification. The Name attribute designates the internal name of the field. The Type designates the data type that we are assigning to the field. For more info on data types see the ListDefinitions section. The DisplayName attribute designates the name that will appear in the content type view in SharePoint. The Group attribute designates the group we are assigning the field to. The Required field designates whether or not SharePoint will require data to be entered into that field when an item is created in a list inheriting this content type. The ShowInEditForm attribute designates whether or not the field will appear when we edit list items in a list that inherits this content type. The ShowInNewForm designates whether or not the field will appear when we create new list items in a list that inherits this content type. The Fields will be stored as site columns underneath their assigned group.
 
-###Lists.xml
+### Lists.xml
 We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. Below is a sample Lists.xml file
 ```xml
 <lists>
@@ -70,7 +70,7 @@ We define default data within the <Data><Rows> tags. Each list item will be nest
 
 Note how we also use the **{SiteUrl}** token within one of our fields values above. The **{SiteUrl}** token is replaced with the SharePoint site url when we deploy our lists. We will go into our supported tokens in more detail within the Supported Tokens section.
 
-###Update.xml
+### Update.xml
 The Update.xml indicates items that need to be updated or provisioned within lists after the initial list provisioning. The Update.xml file should be stored within the ListDefinitions folder. The xml format is essentially the same as the List.xml with a couple exceptions. The Update attribute within the row tag designates if the item should be overwritten if it already exists within the list. We also will only designate data within the Update.xml, no additional lists or columns to lists can be defined in here. An example Update.xml is shown below.
 
 ```xml
@@ -92,7 +92,7 @@ The Update.xml indicates items that need to be updated or provisioned within lis
 </lists>
 ```
 
-###pages.xml
+### pages.xml
 The PageContent folder will contain the pages.xml file. The pages.xml file contains the markup that will be deployed to the pages by the AddControlsToPages.cs step. A sample pages.xml file is listed below.
 ```xml
 <pages xmlns:ak="http://www.w3.org/ak">
@@ -133,7 +133,7 @@ Additionaly, multiple Content Editor Web Parts can be placed within the same Web
 </zone>
 ```
 
-###PageLayouts – Elements.xml
+### PageLayouts – Elements.xml
 When we add new .aspx files to the PageLayouts folder, we need to customize the Elements.xml file, which informs the Digital Workplace Deployment App of what layouts to deploy. Below is a sample Elements.xml file.
 ```xml
 <pagelayouts>
@@ -156,7 +156,7 @@ After we add a new page layout to the file we need to add an associated entry to
 <pagelayout name="SampleLayout.aspx" folder="" title="Sample Page Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
 ```
 
-###Pages – Elements.xml
+### Pages – Elements.xml
 The Pages folder contains an Elements.xml file that designates that pages that are deployed to the Pages Library. An example Elements.xml file that adds 3 pages to the site is shown below:
 ```xml
 <pages>
