@@ -10,7 +10,6 @@ All language token files are located in the following path:
 The filenames are in the format _ll_-_cc_.js:
 * en-us.js
 * es-es.js
-* etc.
 
 > It is not required for each site visible language to have a token file, as it will fallback to the default language.
 > To add another language, just copy the en-us or es-es language file to the desired language code.
@@ -18,10 +17,22 @@ The filenames are in the format _ll_-_cc_.js:
 # Token File Structure
 The token file has a specific structure for storing the tokens.
 
+    lang = {
+    common: {
+        "tokennotfound": "!! TOKEN NOT FOUND !!",
+        "showmoreresults": "Show more results",
+        "close": "Close",
+        ...
+    },
+    footer: {
+        "weather": "Weather",
+        "traffic": "Traffic",
+        "news": "Industry News"
+    },
+
 # Javascript API
 The framework provides APIs to resolve tokens to localized text. These are located in the **Akumina.Digispace.Language** namespace. Call the GetText() method to resolve the token:
 
-Examples:
     Akumina.Digispace.Language.GetText("common.confirmcancel")
     "Confirm Cancel"
 
