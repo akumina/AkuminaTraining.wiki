@@ -82,83 +82,103 @@ In our example we declare a single step that will run the **Init** function of t
       }
     }
 
-**DevTrainingSteps.LoadUserLanguageFromBrowser** Is the object that we use to obtain the user's language code, and then map that to an active language on the site.
+**DevTrainingSteps.LoadUserLanguageFromBrowser** Is the object that we use to obtain the user's language code, and then map that to an active language on the site. The **Init** method is the entry point.
 
-var DevTrainingSteps = DevTrainingSteps || {};
+    var DevTrainingSteps = DevTrainingSteps || {};
+    
+    if ((typeof DevTrainingSteps.LoadUserLanguageFromBrowser) === 'undefined') {
+        DevTrainingSteps.LoadUserLanguageFromBrowser = {
+            Init: function () {   
+    			debugger;
+    			var profileLanguage = navigator.language;
+                var llccLanguage = profileLanguage;
+    			if (llccLanguage.indexOf("-") == -1){
+    				llccLanguage = profileLanguage + "-" + profileLanguage;
+    			}
+    			Akumina.AddIn.Logger.WriteInfoLog('!!!!!!!!!!!!!!!!!!!!!');
+    			Akumina.AddIn.Logger.WriteInfoLog(profileLanguage);
+    			var language = profileLanguage.split(",")[0];
+    
+    			var languageManager = new Akumina.Digispace.Data.LanguageManager();
+    
+    			languageManager.GetLanguages().then(function (activeLanguages) {
+    				var foundActiveLanguage = false;
+    				for (var i = 0; i < activeLanguages.length; i++) {
+    					if (activeLanguages[i].languageCode.toLowerCase() == language.toLowerCase() ||
+    						activeLanguages[i].languageCode.toLowerCase() == llccLanguage.toLowerCase()) {
+    						language = activeLanguages[i];
+    						foundActiveLanguage = true;
+    						break;
+    					}
+    				}
+    
+    				if (!foundActiveLanguage) {
 
-if ((typeof DevTrainingSteps.LoadUserLanguageFromBrowser) === 'undefined') {
-    DevTrainingSteps.LoadUserLanguageFromBrowser = {
-        Init: function () {   
-			debugger;
-			var profileLanguage = navigator.language;
-            var llccLanguage = profileLanguage;
-			if (llccLanguage.indexOf("-") == -1){
-				llccLanguage = profileLanguage + "-" + profileLanguage;
-			}
-			Akumina.AddIn.Logger.WriteInfoLog('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!');
-			Akumina.AddIn.Logger.WriteInfoLog(profileLanguage);
-			var language = profileLanguage.split(",")[0];
-
-			var languageManager = new Akumina.Digispace.Data.LanguageManager();
-
-			languageManager.GetLanguages().then(function (activeLanguages) {
-				var foundActiveLanguage = false;
-				for (var i = 0; i < activeLanguages.length; i++) {
-					if (activeLanguages[i].languageCode.toLowerCase() == language.toLowerCase() ||
-						activeLanguages[i].languageCode.toLowerCase() == llccLanguage.toLowerCase()) {
-						language = activeLanguages[i];
-						foundActiveLanguage = true;
-						break;
-					}
-				}
-
-				if (!foundActiveLanguage) {
-					Akumina.AddIn.Logger.WriteInfoLog('Language not found - default to 1033 - user language was=>' + language);
-					language = { title: 'English (U.S.)', languageId: 1033, languageCode: 'en-US', direction: 'ltr', isDefault: true, isActive: true, isSiteVisible: true, fallbackLanguageId: null };
-				}
-
-				DevTrainingSteps.LoadUserLanguageFromBrowser.LoadUserLanguageFile(language);
-			},
-			function (errormsg) {
-				
-				Akumina.AddIn.Logger.WriteErrorLog('Error Loading Active Languages');
-				def.resolve();
-			});
-            
-        },
-        LoadUserLanguageFile: function (language) {
-            var userlang = { languageCode: language.languageCode, languageId: language.languageId, fallbackLanguageId: language.fallbackLanguageId };
-            Akumina.Digispace.UserContext.SetLanguage(userlang);
-
-            var url = _spPageContextInfo.siteAbsoluteUrl + '/Style Library/DigitalWorkplace/Content/Language/' + language.languageCode + '.js';
-            DevTrainingSteps.LoadUserLanguageFromBrowser.LoadScript(url).then(function () {
-                Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+    				  Akumina.AddIn.Logger.WriteInfoLog('Language not found - default to 1033 - user language was=>' + language);
+    					language = { 
+    					  title: 'English (U.S.)',
+    					  languageId: 1033,
+    					  languageCode: 'en-US',
+    					  direction: 'ltr',
+    					  isDefault: true,
+    					  isActive: true,
+    					  isSiteVisible: true,
+    					  fallbackLanguageId: null
+    					};
+    				}
+    
+    				DevTrainingSteps.LoadUserLanguageFromBrowser.LoadUserLanguageFile(language);
+    				
+    			},
+    			function (errormsg) {
+    				Akumina.AddIn.Logger.WriteErrorLog('Error Loading Active Languages');
+    				def.resolve();
+    			});
+                
             },
-            function () {
-                Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language Script - ' + url);
-            });
-        },
-        LoadScript: function (url) {
-            var def = $.Deferred();
-
-            jQuery.ajax({
-                url: url,
-                dataType: 'script',
-                async: true,
-                success: function () {
-                    Akumina.AddIn.Logger.WriteInfoLog('Loaded Language File - ' + url);
-                    def.resolve();
+            // This loads the language file for the given language
+            LoadUserLanguageFile: function (language) {
+    				
+                var userlang = { 
+                  languageCode: language.languageCode,
+                  languageId: language.languageId,
+                  fallbackLanguageId: language.fallbackLanguageId
+                };
+                
+                Akumina.Digispace.UserContext.SetLanguage(userlang);
+    
+                var url = _spPageContextInfo.siteAbsoluteUrl + '/Style Library/DigitalWorkplace/Content/Language/' + language.languageCode + '.js';
+                
+                DevTrainingSteps.LoadUserLanguageFromBrowser.LoadScript(url).then(function () {
+                
+                    Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+                
                 },
-                error: function (jQxhr, errorCode, errorThrown) {
-                    alert('Error Loading Language File - ' + url);
-                    Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language File - ' + url);
-                    def.resolve();
-                }
-            });
-
-            return def;
+                
+                function () {
+                    Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language Script - ' + url);
+                });
+            },
+            // This loads the language file via ajax
+            LoadScript: function (url) {
+                var def = $.Deferred();
+    
+                jQuery.ajax({
+                    url: url,
+                    dataType: 'script',
+                    async: true,
+                    success: function () {
+                        Akumina.AddIn.Logger.WriteInfoLog('Loaded Language File - ' + url);
+                        def.resolve();
+                    },
+                    error: function (jQxhr, errorCode, errorThrown) {
+                        alert('Error Loading Language File - ' + url);
+                        Akumina.AddIn.Logger.WriteErrorLog('Error Loading Language File - ' + url);
+                        def.resolve();
+                    }
+                });
+    
+                return def;
+            }
         }
-    }
-};
-
-
+    };
