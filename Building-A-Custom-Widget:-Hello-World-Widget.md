@@ -8,10 +8,10 @@ In this	page we will go through examples of using the Digital Workplace widget f
 
 # Hello World Widget
 
-##Screenshot
+## Screenshot
 ![image 1](https://akumina.azureedge.net/wiki/training/images/custom_widget/image1.png)
 
-##How to Deploy
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 2. Paste the Widget Definition within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -23,7 +23,7 @@ In this	page we will go through examples of using the Digital Workplace widget f
 9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 10. Refresh the page. You will see your Hello World Widget
 
-##Widget Definition
+## Widget Definition
 ```Javascript
 
 if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
@@ -87,108 +87,132 @@ if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
 }
 
 ```
-###if ((typeofAkumina.AddIn.HelloWorldWidget) === 'undefined')
+### if ((typeofAkumina.AddIn.HelloWorldWidget) === 'undefined')
 We define the widget name with this line. Naming will follow the convention of **Akumina.AddIn**.<WidgetName>
 
-###this.GetPropertyValue
+### this.GetPropertyValue
 Helper method to get properties
 
-###this.SetDefaultProperties
+### this.SetDefaultProperties
 We set the default values to properties if nothing is passed in for them.
 
-###this.Init
+### this.Init
 this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
 
-###this.Prerender
+### this.Prerender
 this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
 
-###this.Render
+### this.Render
 this.Render gets the data and the template
 
-###this.RefreshWidget
+### this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
 
-##Templates
+## Templates
 
-####helloworld1.html
+#### helloworld1.html
 ```html
 <div class="interAction">
   <h1 style="color:green;">View 1!!! - This is the coolest view: {{Test}}</h1>
 </div>
 ```
 
-####helloworld2.html
+#### helloworld2.html
 ```html
 <div class="interAction">
    <h1 style="color:red;">View 2: This is the view 2! {{Test}}</h1>
 </div>
 ```
 
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 ![image 2](https://akumina.azureedge.net/wiki/training/images/custom_widget/image2.png)
-###WidgetName
+
+### WidgetName
 HelloWorld
-###WidgetClass
+
+### WidgetClass
 Akumina.AddIn.HelloWorldWidget
-###WidgetProperties
-#####Property Name
+
+### WidgetProperties
+
+##### Property Name
 Test
-#####Property Value
+
+##### Property Value
 default
-#####Property Type
+
+##### Property Type
 Text
-###WidgetViews
+
+### WidgetViews
+
 ####View 1
-#####View Name
+
+##### View Name
 View 1
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/helloworld1.html
-####View 2
-#####View Name
+
+#### View 2
+
+##### View Name
 View 2
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/helloworld2.html
 
-##Widget Manager - Widget Instance
+## Widget Manager - Widget Instance
 Most of the fields here will be auto generated
 ![image 3](https://akumina.azureedge.net/wiki/training/images/custom_widget/image3.png)
 
-###Title
+### Title
 Instance 1
-###WidgetOptions
-####View 1
-#####Display View
-Checked
-#####Selected View
-Selected
-####View 2
-#####Display View
+
+### WidgetOptions
+
+#### View 1
+
+##### Display View
 Checked
 
-##Widget Manager - Widget Snippet
+##### Selected View
+Selected
+
+#### View 2
+
+##### Display View
+Checked
+
+## Widget Manager - Widget Snippet
 ![image 4](https://akumina.azureedge.net/wiki/training/images/custom_widget/image4.png)
 
-##Widget Manager - Change the View
+## Widget Manager - Change the View
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your HelloWorldWidget to bring up the Widget Manager. Change the View to View 2. Click Update.
 ![image 5](https://akumina.azureedge.net/wiki/training/images/custom_widget/image5.png)
 ![image 6](https://akumina.azureedge.net/wiki/training/images/custom_widget/image6.png)
 
-##Adding to the Dashboard
-###How to Deploy
+## Adding to the Dashboard
+
+### How to Deploy
 1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then click Add New. Add the instance of the HelloWorldWidget we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
 2. Navigate to the Dashboard.aspx page of your site. Click Customize, check HelloWorldDashboard. Click Save
 3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 4. Refresh the page. You will see your Hello World Widget
 
-###Dashboard Widget Manager
+### Dashboard Widget Manager
 ![image 7](https://akumina.azureedge.net/wiki/training/images/custom_widget/image7.png)
-####Title
+
+#### Title
 HelloWorldDashboard
-####Widget Instance
+
+#### Widget Instance
 Instance 1
-####IsEnabled
+
+#### IsEnabled
 Checked
-###Screenshots
+
+### Screenshots
 ![image 8](https://akumina.azureedge.net/wiki/training/images/custom_widget/image8.png)
 ![image 9](https://akumina.azureedge.net/wiki/training/images/custom_widget/image9.png)
 
