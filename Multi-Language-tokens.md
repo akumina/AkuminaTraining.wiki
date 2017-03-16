@@ -11,7 +11,7 @@ The filenames are in the format _ll_-_cc_.js:
 * en-us.js
 * es-es.js
 
-> It is not required for each site visible language to have a token file, as it will fallback to the default language.
+> IMPORTANT: Each site visible language must have its own token file
 > To add another language, just copy the en-us or es-es language file to the desired language code.
 
 # Token File Structure
