@@ -12,18 +12,11 @@ To make content apps multilingual enabled within interchange, the list that thos
 
 There are 3 columns in the list (using the important dates_AK list as an example) required for multi lingual.
 
-| FieldName        | Type           | Properties  | Description|
-| ------------- |:-------------:| -----:|-----:|
-| col 3 is      | right-aligned | $1600 | $1600 |
-| col 2 is      | centered      |   $12 | $12 |
-| zebra stripes | are neat      |    $1 | $12 |
-
-AkId - this is the column that links the column together
-Number - Automatic - Default value 1
-AkLanguageCode - 
-Single line of text - max is Default value
-AkLanguageId - 
-Number - Default value 1
+| FieldName     | Type                | Properties  | Description|
+| ------------- |---------------------| ------------|------------|
+| AkId          | Number              | Default: 1         | This is the column that links the items together from a multilingual standpoint. All language versions will have the same AkId. |
+| AkLanguageCode| Single line of text | Max: Default value | The _ll_-_cc_ code for the language of the item, example en-us or fr-fr. |
+| AkLanguageId  | Number              | Default: 1         | The language id code for the language of the item, example 1033 for English (US) or 1034 for Spanish (ES)  |
 
 Using site creator, any list that is mapped to 
 
