@@ -185,34 +185,49 @@ Create a file called FlickrGallery.html and paste the markup below within
 
 ## Widget Manager - Widget Definition
 <insert image here>
+
 ### WidgetName
 Flickr
+
 ### WidgetClass
 Akumina.AddIn.FlickrWidget
+
 ### WidgetProperties
+
 ##### Property Name
 tags
+
 ##### Friendly Name
 tags
+
 ##### Property Value
 cat
 Property Type
 Text
+
 ### Widget Views
+
 #### View 1
+
 ##### View Name
 View 1
+
 ##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/FlickrGallery.html
 
 ## Widget Manager - Widget Instance
 <insert image here>
+
 ### Title
 Flickr 1
+
 ### WidgetOptions
+
 #### View 1
+
 ##### Display View
 Checked
+
 ##### Selected View
 Selected
 
