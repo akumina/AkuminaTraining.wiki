@@ -20,7 +20,7 @@ As shown in the diagram above, the UserContext is the funnel point and a level o
 So for example this is how we do personalization, where  we have a user specific property, obtained from Azure AD or the Profile service via a step in the page life cycle. This property can then be used to filter articles shown to the user, so that they see only items relevant to their department. In another example, we use the user's city to display personalized weather.
 
 # Use cases
-There are several use case where a developer would want to use this function, for example:
+There are several use cases where a developer would want to use this function, for example:
 * Obtain the user's location - Contact an IP lookup service and put that information into the user context.
 * Getting user information from a 3rd party system - such as a CRM. Obtaining a CRM user id, so that other widgets can display information based upon that value.
 * Set the user's language based on their browser setting - Instead of the system default language, set the default language to the user's browser language.
