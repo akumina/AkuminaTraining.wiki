@@ -16,7 +16,19 @@ The filenames are in the format _ll_-_cc_.js:
 > To add another language, just copy the en-us or es-es language file to the desired language code.
 
 # Token File Structure
-The token file has a specific structure, is in the structure
+The token file has a specific structure for storing the tokens.
+
+# Javascript API
+The framework provides APIs to resolve tokens to localized text. These are located in the **Akumina.Digispace.Language** namespace. Call the GetText() method to resolve the token:
+
+Examples:
+    Akumina.Digispace.Language.GetText("common.confirmcancel")
+    "Confirm Cancel"
+
+If the token does not exist, "-HC" will be appended to the end of the token name, allowing you to easily spot unlocalized tokens.
+
+    Akumina.Digispace.Language.GetText("thisdoes.notexist")
+    "thisdoes.notexist-HC"
 
 # Token File Reference
 
