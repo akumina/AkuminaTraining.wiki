@@ -5,7 +5,9 @@ The Page Life Cycle is a series of steps that are executed when a user navigates
 * Populating html markup
 * Provide “Loading…” feedback to the user
 
-This execution process can be modified by a developer by adding new steps or preventing steps from running.
+This execution process can be modified by a developer by preventing steps from running and/or adding new steps to the life cycle.
+
+> The UserContext can be manipulated via the page life cycle and widgets should be written to talk to UserContext
 
 # Use cases
 There are several use case where a developer would want to use this function, for example:
