@@ -13,11 +13,11 @@ This execution process can be modified by a developer by preventing steps from r
 # Relationship of the Page Life Cycle, UserContext, and Widgets
 ![UserContext](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/UserContext.png)
 
-The UserContext is the funnel point for the Page life cycle steps, as well as the widgets; there is a level of abstraction between. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext ie widgets. All of the Akumina widgets are written to talk to the UserContext and can draw upon its properties in any way.
+The UserContext is the funnel point and a level of abstraction between the Page life cycle and the widgets. The steps in the page life cycle can manipulate the UserContext by adding in additional properties or changing default properties such as language. This manipulation ensures that those changes are available to all other callers of the UserContext such as the widgets. 
 
-So for example this is how we do personalization, where by we have a user specific property, obtained from Azure AD or the Profile service via a step in the page life cycle
+> All of the Akumina widgets are written to talk to the UserContext.
 
-
+So for example this is how we do personalization, where  we have a user specific property, obtained from Azure AD or the Profile service via a step in the page life cycle. This property can then be used to filter articles shown to the user, so that they see only items relevant to their department. In another example, we use the user's city to display personalized weather.
 
 # Use cases
 There are several use case where a developer would want to use this function, for example:
