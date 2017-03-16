@@ -1,7 +1,7 @@
 # Applies to
 Digital Workplace 3.4 and above
 
-# Overview
+# Akumina.CamlQueryBuilder.Build
 The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. The CAML Query Builder object only requires to inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
 
 ```javascript
@@ -16,3 +16,26 @@ var rowLimit = 1;
 var camlQuery = Akumina.CamlQueryBuilder.Build(criteria, rowLimit);
 
 ```
+# Akumina.CamlQueryCriteria
+The CAML Query Criteria object contains all properties needed for the CAML Query Builder to construct your query. These properties are explored below
+
+## ListName
+The name of the list you are querying. This is passed as a string
+### Example
+```javascript
+var criteria = new Akumina.CamlQueryCriteria();
+
+criteria.ListName = "Sample_AK";
+```
+
+## SelectFields
+The fields we are retrieving from the list. This is passed as a continuous string with values separated by commas
+### Example
+```javascript
+var criteria = new Akumina.CamlQueryCriteria()
+
+criteria.SelectFields = ["ID", "Title", "AkNumber"].join(",");
+```
+
+## Filter
+The query filter expression. All values that you would expect to find between the ```xml<Where></Where>``` tags within a query.
