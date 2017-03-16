@@ -43,8 +43,27 @@ If the token does not exist, "-HC" will be appended to the end of the token name
     Akumina.Digispace.Language.GetText("thisdoes.notexist")
     "thisdoes.notexist-HC"
 
-# Views
-Tokens can be used in views.
+# Tokens in Views
+Tokens can also be used in views. The syntax is easy to use:
+
+    {{translate "_category_._token_"}}
+
+An example from /Style%20Library/DigitalWorkPlace/Content/Templates/GenericList/HomeDepartmentNews.html
+
+    {{#FirstItem}}
+    <a href="{{Link}}" class="ak-featured-news-top">
+        <img src="{{Image}}" />
+        <div class="ak-shade-overlay"></div>
+        <span class="ak-featured-news-tab">**{{translate "genericlist.latestnews"}}**</span>
+        <div class="ak-featured-news-title-block">
+            <span class="ak-featured-news-category">{{Department}}</span>
+            <h3 class="ak-featured-news-title">{{Title}}</h3>
+        </div>
+    </a>
+    {{/FirstItem}}
+
+
+TODO: Add screenshot
 
 # Token File Reference
 
