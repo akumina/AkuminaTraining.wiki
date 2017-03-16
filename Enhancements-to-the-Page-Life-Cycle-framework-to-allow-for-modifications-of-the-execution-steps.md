@@ -89,12 +89,15 @@ In our example we declare a single step that will run the **Init** function of t
     if ((typeof DevTrainingSteps.LoadUserLanguageFromBrowser) === 'undefined') {
         DevTrainingSteps.LoadUserLanguageFromBrowser = {
             Init: function () {   
-    			debugger;
+    			// obtain the language from the user browser
     			var profileLanguage = navigator.language;
+
+    			// generate ll-cc language
                 var llccLanguage = profileLanguage;
     			if (llccLanguage.indexOf("-") == -1){
     				llccLanguage = profileLanguage + "-" + profileLanguage;
     			}
+    			
     			Akumina.AddIn.Logger.WriteInfoLog('!!!!!!!!!!!!!!!!!!!!!');
     			Akumina.AddIn.Logger.WriteInfoLog(profileLanguage);
     			var language = profileLanguage.split(",")[0];
