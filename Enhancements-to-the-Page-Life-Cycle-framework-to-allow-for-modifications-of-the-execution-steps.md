@@ -1,3 +1,5 @@
+> Applies to 3.4 and above
+
 # Overview
 The Page Life Cycle is a series of steps that are executed when a user navigates to a page. This lifecycle contains default steps that execute certain actions, such as:
 * Load user settings and properties
@@ -14,19 +16,27 @@ There are several use case where a developer would want to use this function, fo
 * Obtain the user's location - Contact an IP lookup service and put that information into the user context.
 * Set the user's language based on their browser setting - Instead of the system default language, set the default language to the user's browser language.
 
+
 # Removing a step
-To turn off a step:
+Turning off an existing steps requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS**, but setting them to **false**:
+
+> Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
+
+In the example below, we prevent the VALIDATEINTERCHANGEKEY and LOADUSERLANGSETTINGS steps from running, with the intention of replacing the language setting with our own custom step (in the next example).
 
 	if ((typeof LoaderConfiguration.Custom) === 'undefined') {
+	
 		//Add shipped steps to loader
+	
 		LoaderConfiguration.Custom = {
 			Init: function (config) {
 	//had to use loader completed - this is due to the div existing in another addtionalmarkup html usually use 'eventsubscription'
 				Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
-	//turned off additional hit to validate query string end point
-				Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
+	//turned off additional hit to validate query string end point				Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
+	
 	//turning off load user language settings based on user selector
 		Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
+	
 			}
 		}
 	}
@@ -52,11 +62,3 @@ The New way to add custom steps, notice the RETURN of the array now ,instead of 
 
 
 
-# Example: Obtain the user's location
-In this example, we use an IP lookup service to get the user's location. This information is then added to the user context so that is can be used globally.
-
-Our code to contact the IP lookup is simple:
-
-    $.get("https://ipinfo.io", function(response) {
-        console.log(response.city, response.country);
-    }, "jsonp");
