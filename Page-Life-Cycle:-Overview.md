@@ -1,4 +1,4 @@
-#Overview
+# Overview
 The **Page Life Cycle** is a series of steps that are executed when a user navigates to a page. Steps call a function that can do anything from getting data, populating markup, provide “Loading…” feedback to the user, and updating the User and Configuration Contexts. Step functions have the following structure:
 ```javascript
 function MyCustomStep() {
@@ -9,9 +9,10 @@ function MyCustomStep() {
 
 }
 ```
-##Context Objects
+## Context Objects
 Steps within the page life cycle can retrieve and update information within the Akumina.Digispace.ConfigurationContext and Akumina.Digispace.UserContext objects.
-###Akumina.Digispace.ConfigurationContext
+
+### Akumina.Digispace.ConfigurationContext
 The Akumina.Digispace.ConfigurationContext is an object that stores information about the current Digital Workplace Site. The following properties are available to retrieve from OOB.
 * Settings
 * TemplateFolderName
@@ -34,7 +35,7 @@ The Akumina.Digispace.ConfigurationContext is an object that stores information 
 * SearchPageExclusionList
 * IsMultiLingualEnabled
 
-###Akumina.Digispace.UserContext
+### Akumina.Digispace.UserContext
 The Akumina.Digispace.UserContext is an object that stores information about the current User. The following properties are available to retrieve from OOB:
 * userSharePointGroups
 * userGroups
