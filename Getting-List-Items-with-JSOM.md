@@ -121,3 +121,5 @@ function Successhandler(response) {
 	//return or resolve items
 };
 ```
+## ErrorHandler
+Error handling will be placed within our ErrorHandler function.
