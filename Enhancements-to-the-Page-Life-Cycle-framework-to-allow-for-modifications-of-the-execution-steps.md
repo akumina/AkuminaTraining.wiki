@@ -1,11 +1,11 @@
 # Overview
-The Digital Workplace page lifecycle executes every time a page is loaded. This lifecycle contains default steps that execute certain actions, such as:
+The Page Life Cycle is a series of steps that are executed when a user navigates to a page. This lifecycle contains default steps that execute certain actions, such as:
 * Load user settings and properties
 * Obtain a graph token
+* Populating html markup
+* Provide “Loading…” feedback to the user
 
-TODO: add others.
-
-This execution process can be modified by a developer.
+This execution process can be modified by a developer by adding new steps or preventing steps from running.
 
 # Use cases
 There are several use case where a developer would want to use this function, for example:
