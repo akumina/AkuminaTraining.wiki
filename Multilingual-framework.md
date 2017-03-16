@@ -2,8 +2,32 @@
 Digital Workplace 3.4 and above
 
 # Overview
-The Multilingual framework will recognize that 
-
-
-# Required 
 The Multilingual framework will recognize whether the site has multilingual enabled, and will alter the query accordingly.
+
+
+# Required List Columns
+To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
+
+> This is important information because if you need to make any manual updates to any lists that you have created for multilingual, this is the process that can be used.
+
+There are 3 columns in the list (using the important dates_AK list as an example) required for multi lingual.
+
+| FieldName        | Type           | Properties  | Description|
+| ------------- |:-------------:| -----:|-----:|
+| col 3 is      | right-aligned | $1600 | $1600 |
+| col 2 is      | centered      |   $12 | $12 |
+| zebra stripes | are neat      |    $1 | $12 |
+
+AkId - this is the column that links the column together
+Number - Automatic - Default value 1
+AkLanguageCode - 
+Single line of text - max is Default value
+AkLanguageId - 
+Number - Default value 1
+
+Using site creator, any list that is mapped to 
+
+These are the 3 columns that are required to any list to make it multi lingual enabled.
+
+
+
