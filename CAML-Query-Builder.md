@@ -29,12 +29,12 @@ criteria.ListName = "Sample_AK";
 ```
 
 ## SelectFields
-The fields we are retrieving from the list. This is passed as a continuous string with values separated by commas
+The fields we are retrieving from the list. This is as a string array.
 ### Example
 ```javascript
 var criteria = new Akumina.CamlQueryCriteria()
 
-criteria.SelectFields = ["ID", "Title", "AkNumber"].join(",");
+criteria.SelectFields = ["ID", "Title", "AkNumber"];
 ```
 
 ## Filter
