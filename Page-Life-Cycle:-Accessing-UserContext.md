@@ -1,13 +1,15 @@
-#Accessing UserContext
+# Accessing UserContext
 We will create a custom step that retrieves the login name of the user as well as a custom step that stores data in a custom property within the UserContext. We will chain these steps.
-##How to Deploy
+
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint 
 2. Paste the Code within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 4. Navigate to a page on your Digital Workplace site
 5. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 6. Refresh the page. The alert should fire. Inspect the page and enter Akumina.Digispace.UserContext.MyCustomProperty into the console to view your property
-##Code
+
+## Code
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
 }
@@ -46,7 +48,7 @@ function AddMyDataToUserContext() {
 
 }
 ```
-##Result
+## Result
 ![image 2](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image2.png)
 
 After the site is deployed. Inspect the page and enter **Akumina.Digispace.UserContext.MyCustomProperty** into the console
