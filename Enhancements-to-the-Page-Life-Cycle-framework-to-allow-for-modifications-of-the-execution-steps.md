@@ -1,10 +1,19 @@
 # Overview
+The Digital Workplace page lifecycle executes every time a page is loaded. This lifecycle contains default steps that execute certain actions, such as:
+* Load user settings and properties
+* Obtain a graph token
+
+TODO: add others.
+
+This execution process can be modified by a developer.
 
 # Use cases
+There are several use case where a developer would want to use this function, for example:
+* Obtain the user's location - Contact an IP lookup service and put that information into the user context.
+* Set the user's language based on their browser setting - Instead of the system default language, set the default language to the user's browser language.
 
-# Code
-
-Turning on and off steps:
+# Removing a step
+To turn off a step:
 
 	if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 		//Add shipped steps to loader
@@ -20,7 +29,7 @@ Turning on and off steps:
 		}
 	}
 
-	The New way to add custom steps, notice the RETURN of the array now ,instead of the call directly to AddStepsAfter() like in 3.3
+The New way to add custom steps, notice the RETURN of the array now ,instead of the call directly to AddStepsAfter() like in 3.3
 
 	//You can call "MoreSteps" anything you would like, as long as it is apart of the "AdditionalSteps" object
 	//You can also create multiples, ie  AdditionalSteps.MyAdvancedSteps, AdditionalSteps.SomethingElse, it will always run  AdditionalSteps.XXYY.Init()
