@@ -38,4 +38,14 @@ criteria.SelectFields = ["ID", "Title", "AkNumber"].join(",");
 ```
 
 ## Filter
-The query filter expression. All values that you would expect to find between the ```<Where></Where>``` tags within a query.
+The query filter expression. All values that you would expect to find between the ```<Where></Where>``` tags within a query. The Filter is constructed through the use of the **Akumina.PropertyExpression** object
+### Akumina.PropertyExpression
+The Akumina.PropertyExpression object creates an expression based a column name within the list.
+#### Example 1
+```javascript
+var exp = new Akumina.PropertyExpression("Title").Contains("akumina");
+```
+This yields the Query Filter expression
+```caml
+<Where><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains></Where>
+```
