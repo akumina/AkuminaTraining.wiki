@@ -1,4 +1,4 @@
-#Core Step Classes
+# Core Step Classes
 We include the following classes that implement the ISiteProvisionerStep interface within the Akumina.SiteProvisioning.CoreSteps.dll
 * AddApps.cs – Adds Apps to Interchange.
 * AddContentFilesToStyleLibrary.cs – Adds the contents of Branding/Content to AssetDirectory/Content inside of the Style Library
