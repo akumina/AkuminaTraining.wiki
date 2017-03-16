@@ -1,10 +1,10 @@
-#Hello World Custom Output
+# Hello World Custom Output
 In this widget we will display the values we set to the dataloadproperties widget property.
 
-##Screenshot
+## Screenshot
 ![image 5](https://akumina.azureedge.net/wiki/training/images/customdataload/image5.png)
 
-##How to Deploy
+## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint.
 2. Paste the Customdataload Callback within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -15,7 +15,7 @@ In this widget we will display the values we set to the dataloadproperties widge
 8. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 9. Refresh the page. You will see your Hello World widget.
 
-##Customdataload Callback
+## Customdataload Callback
 ```javascript
 function MyHelloWorldDataCallback(listRequest, def) {
 	var me = this;
@@ -63,8 +63,9 @@ function HelloWorldErrorhandler(listRequest, def) {
 	def.reject();
 }
 ```
-##Template
-###ListItems.html
+## Template
+
+### ListItems.html
 ```html
 <div> 
 	<h2>List Items from {{ListName}}</h2>
@@ -82,36 +83,51 @@ function HelloWorldErrorhandler(listRequest, def) {
 	{{/if}}
 </div>
 ```
-##Widget Manager - Widget Definition
+## Widget Manager - Widget Definition
 As Customdataload callbacks run out of GLC widgets we will be editing the GenericList widget within the Widget Manager.
 ![image 6](https://akumina.azureedge.net/wiki/training/images/customdataload/image6.png)
 We will be only ading our new view to the WidgetViews section
 ![image 7](https://akumina.azureedge.net/wiki/training/images/customdataload/image7.png)
 ![image 9](https://akumina.azureedge.net/wiki/training/images/customdataload/image9.png)
-###WidgetViews
-####ListItems
-#####View Name
+
+### WidgetViews
+
+#### ListItems
+
+##### View Name
 ListItems
-#####Relative Template Url
+
+##### Relative Template Url
 /Style Library/DigitalWorkplace/Content/Templates/ListItems.html
-##Widget Manager - Widget Instance
+
+## Widget Manager - Widget Instance
 ![image 8](https://akumina.azureedge.net/wiki/training/images/customdataload/image8.png)
-###Title
+
+### Title
 HelloWorld – Customdatacallback
-###WidgetProperties
-#####callbackmethod
+
+### WidgetProperties
+
+##### callbackmethod
 MyHelloWorldDataCallback
-#####callbacktype
+
+##### callbacktype
 customdataload
-#####dataloadproperties
+
+##### dataloadproperties
 {‘first’:’Hello’,’second’:’World’}
-###WidgetOptions
-####ListItems
-#####Display View
+
+### WidgetOptions
+
+#### ListItems
+
+##### Display View
 Checked
-#####Selected View
+
+##### Selected View
 Selected
-##Widget Manager - Widget Snippet
+
+## Widget Manager - Widget Snippet
 ![image 10](https://akumina.azureedge.net/wiki/training/images/customdataload/image10.png)
 
 
