@@ -8,11 +8,11 @@ The Multilingual framework will recognize whether the site has multilingual enab
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
 
 
-| Property| Type                | Description|
-| ------------- |---------------------| ------------|
-| FallbackLanguageId | Number              | The id code for the fallback language of the user.  |
-| LanguageCode| String              | The _ll_-_cc_ code for the language of the user, example en-us or fr-fr. |
-| LanguageId| Single line of text | The id code for the language of the user, example 1033 for English (US) or 1034 for Spanish (ES). |
+| Property| Description|
+| ------------- |---------------------|
+| FallbackLanguageId | The id code for the fallback language of the user.  |
+| LanguageCode| The _ll_-_cc_ code for the language of the user, example en-us or fr-fr. |
+| LanguageId| The id code for the language of the user, example 1033 for English (US) or 1034 for Spanish (ES). |
 
 These properties can be accessed via the following calls:
 
