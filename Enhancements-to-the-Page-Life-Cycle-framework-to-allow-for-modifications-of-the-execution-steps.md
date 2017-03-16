@@ -30,11 +30,14 @@ In the example below, we prevent the VALIDATEINTERCHANGEKEY and LOADUSERLANGSETT
 	
 		LoaderConfiguration.Custom = {
 			Init: function (config) {
-	//had to use loader completed - this is due to the div existing in another addtionalmarkup html usually use 'eventsubscription'
-				Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
-	//turned off additional hit to validate query string end point				Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
 	
-	//turning off load user language settings based on user selector
+	//turned off additional 
+	//hit to validate query
+	//string end point				Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
+	
+	//turning off load user
+	//language settings based
+	//on user selector
 		Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 	
 			}
