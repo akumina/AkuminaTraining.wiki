@@ -14,7 +14,7 @@ function retrieveListItems() {
 	
 	//Construct the entire query through Caml Query Builder
 	var q = new Akumina.CamlQueryCriteria();
-	q.SelectFields = ["Title","Body"];
+	q.SelectFields = ["Title","Body", "Id"];
 	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 	q.Filter = (exp);
 	var query = Akumina.CamlQueryBuilder.Build(q, 5);
