@@ -2,7 +2,7 @@
 Digital Workplace 3.4 and above
 
 # Overview
-The Digital Workplace framework has an awareness of whether Multilingual is enabled. It is able to recognize what language the site is in and whether the site has additional languages available, and allows the user to select the language for the site.
+The Digital Workplace framework has an awareness of whether Multilingual is enabled. It is able to recognize what language the site is in and whether the site has additional languages available, and allows the user to select the language for the site, which tailors the experience to the site.
 
 # UserContext Properties
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
