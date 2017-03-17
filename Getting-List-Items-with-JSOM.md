@@ -25,7 +25,7 @@ spcaller.GetList(request).then(function (data) {
 ```
  
 ## Request Properties
-
+When calling a list
 ### listName
 The name of the list from which we want to retrieve data. This is passed as a string.
 
