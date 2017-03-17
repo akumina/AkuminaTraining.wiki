@@ -57,7 +57,53 @@ function onQueryFailed(sender, args) {
 	alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
 }
 ```
- 
+
+##Example 2
+We assign properties to the request object and let the GetList function build our query
+```javascript
+function retrieveListItems() {
+    
+	var request = {};
+	request.listName = "CompanyNews_AK";	
+	request.selectFields = ["Title","Body","Id"].join(",");;
+	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
+	request.queryFilter = (exp);
+	
+	//Create instance of Akumina.Digispace.Data.SharePoint
+	var spcaller = new Akumina.Digispace.Data.SharePoint();
+
+	//Call GetList
+	spcaller.GetList(request).then(function (data) {
+			//retrieve response from the object returned
+		var response = data.response;
+			//pass reponse data to Success Handler
+		onQuerySucceeded(response);
+	}, function (error) {
+		onQueryFailed(error.sender, error.args);
+	})                
+}
+    
+function onQuerySucceeded(response) {
+
+	var listItemInfo = '';
+
+	var listItemEnumerator = response.listItems.getEnumerator();
+		
+	while (listItemEnumerator.moveNext()) {
+		var oListItem = listItemEnumerator.get_current();
+		listItemInfo += '\nID: ' + oListItem.get_id() + 
+			'\nTitle: ' + oListItem.get_item('Title') + 
+			'\nBody: ' + oListItem.get_item('Body');
+	}
+
+	alert(listItemInfo.toString());
+}
+
+function onQueryFailed(sender, args) {
+
+	alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
+}
+```
 ## Request Properties
 When calling a list
 ### listName
