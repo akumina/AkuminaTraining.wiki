@@ -84,7 +84,7 @@ The query filter expression. All values that you would expect to find between th
 var request = {};
 request.queryFilter = new Akumina.PropertyExpression("Title").Contains("akumina");
 ```
-For more details see the [Akumina.PropertyExpression Section]
+For more details see the [Akumina.PropertyExpression Section](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM#akuminapropertyexpression)
 
 
 
