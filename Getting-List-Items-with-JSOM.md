@@ -80,6 +80,7 @@ request.additionalProperties.property2 = true;
 ### queryFilter
 The query filter expression. All values that you would expect to find between the ```<Where></Where>``` tags within a query. The Filter is constructed through the use of the **Akumina.PropertyExpression** object.
 #### Example
+```javascript
 var request = {};
 request.queryFilter = new Akumina.PropertyExpression("Title").Contains("akumina");
 ```
