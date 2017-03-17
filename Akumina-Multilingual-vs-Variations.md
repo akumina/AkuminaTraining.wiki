@@ -1,13 +1,26 @@
 # Multilingual overview
 The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. As we will see it is meant to address some of the major shortcomings of the Variations feature.
 
-InterChange has taken a very unique approach to the support of multilingual. As you can see here, i have language 1 and language 2, English and in this case Spanish
-The difference with InterChange is there is one front end site, and one site collection that supports both of these languages. So I do not have to have a different dedicated site for each language I want to support nor do I have to, within SharePoint, have a different site collection for each language that I want to support.
-With just one frontend site, and one site collection, it makes the management and tracking of all the information, data , lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content
-
 # SharePoint Variations overview
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
-SharePoint's multi language feature is called Variations; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
+SharePoint's multi language feature is called Variations and it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
+
+# Managed content approach
+![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
+
+InterChange has taken a very unique approach to the support of multilingual. As you can see here, we have language 1 and language 2, English and in this case Spanish. The difference is there is one front end site, and one site collection that supports both of these languages. So we do not have to have a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
+With just one front end site, and one site collection, it makes the management and tracking of all the information, data, lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content.
+
+# Static content approach
+![Token Files](https://akumina.azureedge.net/wiki/training/images/multilingual/TokenFiles.png)
+
+For static content in the site, the content that you will not be editing within the app manager. In the left rail of our site, we have a number of different fucntions called out, each of which has its own label, my events or my colleage etc. What we would like to have happen, is when we change from English to Spanish, I would not only like the managed content to change, but we would like the labels to change as well to the appropriate labels in the Spanish language.
+
+The way we accomplish this is through the use of tokens. Each language has an associated token file that is part of the system. In the token file is the definition for each one of the items, or labels, that exist in the site, whether they be 
+
+https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens
+
+Each one of those are defines in the token file, s 
 
 # Digital Workplace Multilingual vs Variations
 The table is a comparison of the Multilingual feature and SharePoint Variations.
