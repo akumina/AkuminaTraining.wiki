@@ -6,19 +6,6 @@ The CAML Query Builder is an addition to the Akumina Framework that provides an 
 
 The CAML Query Builder object only requires two inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
 
-```javascript
-var criteria = new Akumina.CamlQueryCriteria();
-
-//assign values to criteria properties
-
-//change the rowLimit for however many rows you want retrieved
-var rowLimit = 1;
-
-//camlQuery will be your build query
-var camlQuery = Akumina.CamlQueryBuilder.Build(criteria, rowLimit);
-
-```
-
 # Example 1:
 In our first example, we query on an item by AkId as well as which matches a title.
 
@@ -40,8 +27,9 @@ This yields the query
 # Example 2: Query by date
 TBD
 
-# Example 4: End to end using SharePoint JSOM
+# Example 3: Query by Taxonomy Tag
 
+# Example 4: End to end using SharePoint JSOM
     function retrieveListItems() {
     
         var q = new Akumina.CamlQueryCriteria();
