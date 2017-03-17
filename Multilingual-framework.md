@@ -75,5 +75,5 @@ Using the generic list widget is the same as in non multilingual; the control kn
 When building a custom widget, there are APIs that are available that can be used to fetch data from SharePoint in a language aware manner.
 
 We have 2 methods for this
-* CAML Builder via JSOM
-* Get List - see ([]https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
+* CAML Builder via JSOM (https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
+* Get List - see (https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
