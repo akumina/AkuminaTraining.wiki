@@ -2,6 +2,7 @@
 The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. As we will see it is meant to address some of the major shortcomings of the Variations feature.
 
 # Variations overview
+![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
 Variations is the way SharePoint implements multi lingual; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
 # Digital Workplace Multilingual vs Variations
@@ -10,7 +11,7 @@ The table is a comparison of the Multilingual feature and SharePoint Variations.
 |Digital Workplace|Variations|
 |------|------|
 |The multilingual feature can be used on any type of site.| Variations can be used only on sites that are created by using one of the Publishing site templates, or on sites for which the SharePoint Server Publishing Infrastructure feature was activated.|
-|A single page can display multiple languages| A page is only for a single language, the language of the site.|
+|A single page can display multiple languages| A page is only for a single language, the language of the site. _N_ number of languages would require _N_ number of pages in _N_ number of sites.|
 |A site can have any number of languages in it. Each site can have a different number of languages| A site has a single language associated with it.|
 |Content syncing is omni directional. Content can be created in any language then translated to any other(s). There is no restriction on source and target.|**Content syncing is unidirectional.** The variations feature syncs content from a source variation site to one or more target variation sites. You cannot use the variations feature to sync content from a target variation site back to a source variation site. Also, target variation sites cannot sync content to other target variation sites.|
 |No limit to the number of languages supported.|SharePoint Server 2013 supports up to 209 variation labels. SharePoint Online supports up to 50 variation labels.|
