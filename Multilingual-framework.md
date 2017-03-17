@@ -49,7 +49,7 @@ These properties can be accessed via the following calls:
     [Object, Object, Object]
 
 # Language Neutral List
-TODO:Add image.
+![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_LanguageNeutralList.png)
 
 By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
 
