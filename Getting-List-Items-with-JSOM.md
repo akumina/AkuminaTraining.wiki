@@ -58,7 +58,7 @@ function onQueryFailed(sender, args) {
 }
 ```
 
-##Example 2
+# Example 2
 We assign properties to the request object and let the GetList function build our query
 ```javascript
 function retrieveListItems() {
