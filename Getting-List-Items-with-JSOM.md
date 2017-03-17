@@ -18,7 +18,8 @@ function retrieveListItems() {
 	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 	q.Filter = (exp);
 	var query = Akumina.CamlQueryBuilder.Build(q, 5);
-
+        
+        //Assign query to viewXml
 	request.viewXml = query;
 	
 	//Create instance of Akumina.Digispace.Data.SharePoint
