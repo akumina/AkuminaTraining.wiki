@@ -78,12 +78,55 @@ request.additionalProperties.property1 = "Cool Stuff";
 request.additionalProperties.property2 = true;
 ```
 ### queryFilter
-A property where you designate the CAML query filter for your list request. It is recommended you use the CAML Query Builder to construct this. or more details see the [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder#filter) article.
+The query filter expression. All values that you would expect to find between the ```<Where></Where>``` tags within a query. The Filter is constructed through the use of the **Akumina.PropertyExpression** object.
+#### Example
+var request = {};
+request.queryFilter = new Akumina.PropertyExpression("Title").Contains("akumina");
+```
+For more details see the [Akumina.PropertyExpression Section]
+
+
 
 ### viewXml
 A property where you can designate the entire CAML query for your list request. If you leave this blank a CAML query will be constructed from the other property values you submitted. It is recommended you use the CAML Query Builder to construct this. For more details see the [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) article.
 
-### queryFilter
-The CAML query expression that we are passing to the list. We will use the Akumina CAML Query Helper to construct this.
-
 ## Sample
+
+## Akumina.PropertyExpression
+The Akumina.PropertyExpression object creates an caml query expression based a column name within the list. Expressions can be generated through the following examples
+### Contains
+```javascript
+var exp = new Akumina.PropertyExpression("Title").Contains("akumina");
+```
+This yields the Query Filter expression
+```caml
+<Where><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains></Where>
+```
+### EqualTo
+```javascript
+var exp = new Akumina.PropertyExpression("Title").EqualTo("akumina");
+```
+This yields the Query Filter expression
+```caml
+<Where><Eq><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Eq></Where>
+```
+### And
+```javascript
+exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
+exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+andExp = (exp.And(exp2));
+```
+This yields the Query Filter expression
+```caml
+<Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where>
+```
+### Or
+```javascript
+exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
+exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+orExp = (exp.Or(exp2));
+```
+This yields the Query Filter expression
+```caml
+<Where><Or><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></Or></Where>
+```
