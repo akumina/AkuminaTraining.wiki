@@ -69,5 +69,11 @@ These properties can be accessed via the following calls:
     [Object, Object, Object]
 
 # Generic List Widget
+Using the generic list widget is the same as in non multilingual; the control knows whether or not it should be in language aware mode.
 
 # Custom Widget
+When building a custom widget, there are APIs that are available that can be used to fetch data from SharePoint in a language aware manner.
+
+We have 2 methods for this
+* CAML Builder via JSOM
+* Get List - see ([]https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
