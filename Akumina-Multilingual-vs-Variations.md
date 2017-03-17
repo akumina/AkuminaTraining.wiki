@@ -8,7 +8,8 @@ SharePoint's multi language feature is called Variations and it makes content av
 # Managed content approach
 ![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
 
-InterChange has taken a very unique approach to the support of multilingual. As you can see here, we have language 1 and language 2, English and in this case Spanish. The difference is there is one front end site, and one site collection that supports both of these languages. So we do not have to have a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
+InterChange has taken a very unique approach to the support of multilingual. As you can see in the image, we have language 1 and language 2, English and Spanish. The difference vs variations is there is one front end site, and one site collection, that supports both of these languages. We do not need a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
+
 With just one front end site, and one site collection, it makes the management and tracking of all the information, data, lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content.
 
 # Static content approach
@@ -16,11 +17,9 @@ With just one front end site, and one site collection, it makes the management a
 
 For static content in the site, the content that you will not be editing within the app manager. In the left rail of our site, we have a number of different fucntions called out, each of which has its own label, my events or my colleage etc. What we would like to have happen, is when we change from English to Spanish, I would not only like the managed content to change, but we would like the labels to change as well to the appropriate labels in the Spanish language.
 
-The way we accomplish this is through the use of tokens. Each language has an associated token file that is part of the system. In the token file is the definition for each one of the items, or labels, that exist in the site, whether they be 
+The way we accomplish this is through the use of tokens. Each language has an associated token file that is part of the system. In the token file is the definition for each one of the items, or labels, that exist within the site, whether they be the labels of the rail items, or some of the messages that are shown to users, or properties that show up in the widget manager - each one is defined in the token file.
 
-https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens
-
-Each one of those are defines in the token file, s 
+[Multilingual tokens](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
 
 # Digital Workplace Multilingual vs Variations
 The table is a comparison of the Multilingual feature and SharePoint Variations.
