@@ -1,7 +1,9 @@
 # Multilingual overview
 The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. As we will see it is meant to address some of the major shortcomings of the Variations feature.
 
-# Variations overview
+The approach that Akumina follows is that we use one 
+
+# SharePoint Variations overview
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
 Variations is the way SharePoint implements multi lingual; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
