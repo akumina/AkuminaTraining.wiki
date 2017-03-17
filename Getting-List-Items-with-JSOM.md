@@ -5,6 +5,7 @@ Digital Workplace 3.4 and above
 When we create a Custom Widget Definition or a Customdataload callback, we can use the Akumina Framework to retrieve data from a list by passing a **request** object to the GetList method of an Akumina.Digispace.Data.SharePoint object. 
 
 # Example 1
+We completely build our query with the [Akumina.CamlQueryBuilder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) and pass it to the **viewXml** property of our request object.
 ```javascript
 function retrieveListItems() {
     
