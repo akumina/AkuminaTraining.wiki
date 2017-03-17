@@ -6,8 +6,8 @@ Variations is the way SharePoint implements multi lingual; it makes content avai
 
 # Digital Workplace Multilingual vs Variations
 
-|Digital Workplace| Variations|
-|---|---|
+|Digital Workplace|Variations|
+|------|------|
 |The multilingual feature can be used on any type of site.| Variations can be used only on sites that are created by using one of the Publishing site templates, or on sites for which the SharePoint Server Publishing Infrastructure feature was activated.|
 |A single page can display multiple languages| A page is only for a single language, the language of the site.|
 |A site can have any number of languages in it. Each site can have a different number of languages| A site has a single language associated with it.|
