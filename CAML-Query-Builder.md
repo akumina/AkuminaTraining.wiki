@@ -31,7 +31,8 @@ TBD
 
 # Example 4: End to end using SharePoint JSOM
 Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a SharePoint JSOM function accessing a list. The original example can be found at https://msdn.microsoft.com/en-us/library/office/hh185007(v=office.14).aspx
-    function retrieveListItems() {
+```javascript 
+ function retrieveListItems() {
     
         var q = new Akumina.CamlQueryCriteria();
         q.ListName = "CompanyNews_AK";
@@ -82,7 +83,7 @@ Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a S
         alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
     }
 
-
+```
 
 # Akumina.CamlQueryCriteria
 The CAML Query Criteria object contains all properties needed for the CAML Query Builder to construct your query. These properties are explored below
