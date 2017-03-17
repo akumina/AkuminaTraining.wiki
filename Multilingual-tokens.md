@@ -1,7 +1,7 @@
 # Overview
 The token system that is included in the Multilingual feature allows a developer to localize strings in the user interface. This allows a developer to get localized text by using JavaScript APIs or directly inside Widget Manager views.
 
-TODO: add screenshot 
+![Token Files](https://akumina.azureedge.net/wiki/training/images/multilingual/TokenFiles.png)
 
 # Token Files Location
 All language token files are located in the following path:
