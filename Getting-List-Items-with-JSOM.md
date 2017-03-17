@@ -12,11 +12,11 @@ function retrieveListItems() {
 		request.listName = "CompanyNews_AK";
 		
 		//Construct the entire query through Caml Query Builder
-        var q = new Akumina.CamlQueryCriteria();
-        q.SelectFields = ["Title","Body"];
-        var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
-        q.Filter = (exp);
-        var query = Akumina.CamlQueryBuilder.Build(q, 5);
+                var q = new Akumina.CamlQueryCriteria();
+                q.SelectFields = ["Title","Body"];
+                var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
+                q.Filter = (exp);
+                var query = Akumina.CamlQueryBuilder.Build(q, 5);
 
 		request.viewXml = query;
 		
