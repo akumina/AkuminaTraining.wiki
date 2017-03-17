@@ -2,7 +2,9 @@
 Digital Workplace 3.4 and above
 
 # Overview
-When we create a Custom Widget Definition or a Customdataload callback, we can use the Akumina Framework to retrieve data from a list by passing a **request** object to the GetList method of an Akumina.Digispace.Data.SharePoint object. 
+The GetList method of the Akumina.Digispace.Data.SharePoint object is an addition to the Akumina Framework that provides an easier and cleaner way for developers to retrieve data from lists within SharePoint JSOM. This results in list retrieval code that is easier to write, understand, and modify than its standard JSOM counterpart.
+
+The GetList method requires a **request** object to be passed to it. It constructs a query and retrieves items from a list based off of the request object's properties.
 
 # Example 1
 We completely build our query with the [Akumina.CamlQueryBuilder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) and pass it to the **viewXml** property of our request object.
