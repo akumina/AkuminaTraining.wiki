@@ -4,9 +4,6 @@ Digital Workplace 3.4 and above
 # Overview
 The Digital Workplace framework has an awareness of whether Multilingual is enabled. It is able to recognize what language the site is in and whether the site has additional languages available, and allows the user to select the language for the site, which tailors the experience to the site.
 
-# Lists
-![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
-
 # Required List Columns
 > This is ONLY if the list is enabled for multilingual and not on the Language Neutral List.
 
