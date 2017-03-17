@@ -68,4 +68,6 @@ These properties can be accessed via the following calls:
     Akumina.Digispace.ConfigurationContext.SiteVisibleLanguages
     [Object, Object, Object]
 
-# User Interface
+# Generic List Widget
+
+# Custom Widget
