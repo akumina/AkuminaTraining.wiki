@@ -7,11 +7,11 @@ The Digital Workplace framework has an awareness of whether Multilingual is enab
 # UserContext Properties
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
 
-| Property| Description|Example|
-| ------------- |---------------------|----|
-| FallbackLanguageId | The id code for the fallback language of the user.  | 1033|
-| LanguageCode| The _ll_-_cc_ code for the language of the user |en-us|
-| LanguageId| The id code for the language of the user |1033|
+| Property| Description|
+| ------------- |---------------------|
+| FallbackLanguageId | The id code for the fallback language of the user.  | 
+| LanguageCode| The _ll_-_cc_ code for the language of the user |
+| LanguageId| The id code for the language of the user |
 
 These properties can be accessed via the following calls:
 
@@ -27,12 +27,12 @@ These properties can be accessed via the following calls:
 # ConfigurationContext Properties
 The ConfigurationContext has several properties related to multilingual, to assist a developer in determining the site language(s).
 
-| Property|  Description|Example|
-| ------------- |---------------------| ------------|
-| AreMultipleLanguagesVisible| Whether multiple languages are visible on the site (ie more than one is site visible).  | true   |
-| DefaultLanguage| The default language of the current site. |direction:null<br/>fallbackLanguageId:null<br/>languageCode:"en-us"<br/>languageId: 1033    |
-| IsMultiLingualEnabled|  Whether multilingual is enabled on the site.    | true   |
-| SiteVisibleLanguages| An array of the languages that are marked as site visible.    |{<br/>direction:null<br/>fallbackLanguageId:null<br/>isActive:true<br/>isDefault:true<br/>isSiteVisible:true<br/>languageCode:"en-us"<br/>languageId:1033<br/>title:"English (U.S.)"<br/>}<br>{<br>direction:null<br>fallbackLanguageId:"1033"<br>isActive:true<br>isDefault:false<br>isSiteVisible:true<br>languageCode:"pt-pt"<br>languageId:2070<br>title:"Portuguese (Portugal)"  <br>}  |
+| Property|  Description|
+| ------------- |---------------------|
+| AreMultipleLanguagesVisible| Whether multiple languages are visible on the site (ie more than one is site visible).  | 
+| DefaultLanguage| The default language of the current site. |
+| IsMultiLingualEnabled|  Whether multilingual is enabled on the site.    | 
+| SiteVisibleLanguages| An array of the languages that are marked as site visible.    |
 
 These properties can be accessed via the following calls:
 
@@ -48,7 +48,15 @@ These properties can be accessed via the following calls:
     Akumina.Digispace.ConfigurationContext.SiteVisibleLanguages
     [Object, Object, Object]
 
+# Language Neutral List
+TODO:Add image.
+
+By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
+
+
 # Required List Columns
+> This is ONLY if the list is enabled for multilingual and not on the Language Neutral List.
+
 To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
 
 > This is important information because if you need to make any manual updates to any lists that you have created for multilingual, this is the process that can be used.
