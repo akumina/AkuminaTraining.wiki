@@ -204,7 +204,7 @@ var exp = new Akumina.PropertyExpression("Title").Contains("akumina");
 var exp2 = new Akumina.PropertyExpression("AkNum").EqualTo(10);
 request.queryFilter = exp.Or(exp2);
 ```
-For more details see the [Akumina.PropertyExpression Section](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM#akuminapropertyexpression)
+For more details see the [Akumina.PropertyExpression Section](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder#akuminapropertyexpression)
 
 
 
