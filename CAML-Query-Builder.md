@@ -40,7 +40,7 @@ This yields the query
 # Example 2: Query by date
 TBD
 
-# Example 4: Query using SharePoint JSOM
+# Example 4: End to end using SharePoint JSOM
 
     function retrieveListItems() {
     
@@ -54,6 +54,7 @@ TBD
         var query = Akumina.CamlQueryBuilder.Build(q, 5);
 
         var clientContext = new SP.ClientContext();
+        // set the listname
         var oList = clientContext.get_web().get_lists().getByTitle(q.ListName);
             
         var camlQuery = new SP.CamlQuery();
