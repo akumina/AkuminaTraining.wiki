@@ -30,6 +30,7 @@ TBD
 # Example 3: Query by Taxonomy Tag
 
 # Example 4: End to end using SharePoint JSOM
+Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a SharePoint JSOM function accessing a list. The original example can be found at https://msdn.microsoft.com/en-us/library/office/hh185007(v=office.14).aspx
     function retrieveListItems() {
     
         var q = new Akumina.CamlQueryCriteria();
