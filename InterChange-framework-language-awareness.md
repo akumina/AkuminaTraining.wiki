@@ -71,6 +71,8 @@ These properties can be accessed via the following calls:
 # Generic List Widget
 Using the generic list widget is the same as in non multilingual; the control knows whether or not it should be in language aware mode.
 
+> See the Language Neutral List section for how to exclude a list from being considered multilingual.
+
 # Custom Widget
 When building a custom widget, there are APIs that are available that can be used to fetch data from SharePoint in a language aware manner.
 
