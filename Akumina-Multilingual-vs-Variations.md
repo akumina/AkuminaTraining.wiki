@@ -5,6 +5,7 @@ The Multilingual feature offers a quantum leap over the current way SharePoint i
 Variations is the way SharePoint implements multi lingual; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
 # Digital Workplace Multilingual vs Variations
+The table is a comparison of the Multilingual feature and SharePoint Variations.
 
 |Digital Workplace|Variations|
 |------|------|
