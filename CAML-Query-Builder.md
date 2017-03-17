@@ -24,17 +24,17 @@ In our first example, we query on an item by AkId as well as which matches a tit
 
 ```javascript
 var q = new Akumina.CamlQueryCriteria();
-q.ListName = "Sample_AK";
-q.SelectFields = ["F1"];
-var exp = (new Akumina.PropertyExpression("Title").EqualTo("akumina"));
-var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+q.ListName = "CompanyNews_AK";
+q.SelectFields = ["Title","Summary"];
+var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
+var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(1);
 q.Filter = (exp.And(exp2));
 q.Filter = exp;
 var query = Akumina.CamlQueryBuilder.Build(q, 5);
 ```
 This yields the query
 ```caml
-<View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
+<View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><Eq><FieldRef Name="Title"/><Value Type="Text">Featured In the News_Company Awards</Value></Eq></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
 ```
 
 # Akumina.CamlQueryCriteria
