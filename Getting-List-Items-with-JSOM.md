@@ -11,7 +11,7 @@ function retrieveListItems() {
     
 	var request = {};
 	request.listName = "CompanyNews_AK";
-	
+	request.isRoot = true;
 	//Construct the entire query through Caml Query Builder
 	var q = new Akumina.CamlQueryCriteria();
 	q.SelectFields = ["Title","Body", "Id"];
@@ -65,6 +65,7 @@ function retrieveListItems() {
     
 	var request = {};
 	request.listName = "CompanyNews_AK";	
+        request.isRoot = true;
 	request.selectFields = ["Title","Body","Id"].join(",");;
 	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 	request.queryFilter = (exp);
@@ -145,7 +146,21 @@ A boolean value that specifies whether or not the list is on the root site colle
 var request = {};
 request.isRoot = true;
 ```
+### isHosted
+A boolean value that specifies whether or not the list is on a Hosted web
+#### Example
+```javascript
+var request = {};
+request.isHosted = true;
+```
 
+### hostUrl
+The url of the hosting web. This will be passed as a string
+#### Example
+```javascript
+var request = {};
+request.isHosted = "https://sampledev.sharepoint.com/";
+```
 ### rowLimit
 The number of rows to retrieve. You will need to pass a number to this property.
 #### Example
