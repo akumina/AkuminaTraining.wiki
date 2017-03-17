@@ -4,6 +4,34 @@ Digital Workplace 3.4 and above
 # Overview
 The Digital Workplace framework has an awareness of whether Multilingual is enabled. It is able to recognize what language the site is in and whether the site has additional languages available, and allows the user to select the language for the site, which tailors the experience to the site.
 
+# Lists
+![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
+
+# Required List Columns
+> This is ONLY if the list is enabled for multilingual and not on the Language Neutral List.
+
+To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
+
+> This is important information because if you need to make any manual updates to any lists that you have created for multilingual, this is the process that can be used.
+
+There are 3 columns in the list (using the important dates_AK list as an example) required for multi lingual.
+
+| FieldName     | Type                | Properties  | Description|
+| ------------- |---------------------| ------------|------------|
+| AkId          | Number              | Default: 1         | This is the column that links the items together from a multilingual standpoint. All language versions will have the same AkId. |
+| AkLanguageCode| Single line of text | Max: Default value | The _ll_-_cc_ code for the language of the item, example en-us or fr-fr. |
+| AkLanguageId  | Number              | Default: 1         | The language id code for the language of the item, example 1033 for English (US) or 1034 for Spanish (ES)  |
+
+Using site creator, any list that is mapped to 
+
+These are the 3 columns that are required to any list to make it multilingual enabled.
+
+# Language Neutral List
+![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_LanguageNeutralList.png)
+
+By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
+
+
 # UserContext Properties
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
 
@@ -48,29 +76,9 @@ These properties can be accessed via the following calls:
     Akumina.Digispace.ConfigurationContext.SiteVisibleLanguages
     [Object, Object, Object]
 
-# Language Neutral List
-![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_LanguageNeutralList.png)
-
-By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
 
 
-# Required List Columns
-> This is ONLY if the list is enabled for multilingual and not on the Language Neutral List.
 
-To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
 
-> This is important information because if you need to make any manual updates to any lists that you have created for multilingual, this is the process that can be used.
-
-There are 3 columns in the list (using the important dates_AK list as an example) required for multi lingual.
-
-| FieldName     | Type                | Properties  | Description|
-| ------------- |---------------------| ------------|------------|
-| AkId          | Number              | Default: 1         | This is the column that links the items together from a multilingual standpoint. All language versions will have the same AkId. |
-| AkLanguageCode| Single line of text | Max: Default value | The _ll_-_cc_ code for the language of the item, example en-us or fr-fr. |
-| AkLanguageId  | Number              | Default: 1         | The language id code for the language of the item, example 1033 for English (US) or 1034 for Spanish (ES)  |
-
-Using site creator, any list that is mapped to 
-
-These are the 3 columns that are required to any list to make it multilingual enabled.
 
 # User Interface
