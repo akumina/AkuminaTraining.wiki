@@ -2,7 +2,9 @@
 Digital Workplace 3.4 and above
 
 # Akumina.CamlQueryBuilder.Build
-The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. The CAML Query Builder object only requires two inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
+The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. This frees up the developer from having to write XML by hand, or Googling CAML syntax to get a valid CAML query.
+
+The CAML Query Builder object only requires two inputs, an **Akumina.CamlQueryCriteria** object, which contains the properties that will be used in the query, and the **rowLimit**, which is simply the number of rows that will be returned from the list. A proper call to the CAML Query Builder will follow the format below
 
 ```javascript
 var criteria = new Akumina.CamlQueryCriteria();
@@ -16,6 +18,25 @@ var rowLimit = 1;
 var camlQuery = Akumina.CamlQueryBuilder.Build(criteria, rowLimit);
 
 ```
+
+# Example 1:
+In our first example, we query on an item by AkId as well as which matches a title.
+
+```javascript
+var q = new Akumina.CamlQueryCriteria();
+q.ListName = "Sample_AK";
+q.SelectFields = ["F1"];
+var exp = (new Akumina.PropertyExpression("Title").EqualTo("akumina"));
+var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
+q.Filter = (exp.And(exp2));
+q.Filter = exp;
+var query = Akumina.CamlQueryBuilder.Build(q, 5);
+```
+This yields the query
+```caml
+<View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
+```
+
 # Akumina.CamlQueryCriteria
 The CAML Query Criteria object contains all properties needed for the CAML Query Builder to construct your query. These properties are explored below
 
@@ -85,23 +106,5 @@ var orderby;
 orderby.push(new Akumina.SortOrderAndDirection("Title", Akumina.SortDirection.Ascending));
 orderby.push(new Akumina.SortOrderAndDirection("AkId", Akumina.SortDirection.Descending));
 criteria.OrderBy = orderby;
-```
-
-# Sample CAML Query Build
-```javascript
-var exp;
-var exp2;
-var q = new Akumina.CamlQueryCriteria();
-q.ListName = "Sample_AK";
-q.SelectFields = ["F1"];
-exp = (new Akumina.PropertyExpression("Title").EqualTo("akumina"));
-exp2 = new Akumina.PropertyExpression("AkId").EqualTo(12);
-q.Filter = (exp.And(exp2));
-q.Filter = exp;
-var query = Akumina.CamlQueryBuilder.Build(q, 5);
-```
-This yields the query
-```caml
-<View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><And><Contains><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Contains><Eq><FieldRef Name="AkId"/><Value Type="Text">12</Value></Eq></And></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
 ```
 
