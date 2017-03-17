@@ -1,11 +1,13 @@
 # Multilingual overview
 The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. As we will see it is meant to address some of the major shortcomings of the Variations feature.
 
-The approach that Akumina follows is that we use one 
+InterChange has taken a very unique approach to the support of multilingual. As you can see here, i have language 1 and language 2, English and in this case Spanish
+The difference with InterChange is there is one front end site, and one site collection that supports both of these languages. So I do not have to have a different dedicated site for each language I want to support nor do I have to, within SharePoint, have a different site collection for each language that I want to support.
+With just one frontend site, and one site collection, it makes the management and tracking of all the information, data , lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content
 
 # SharePoint Variations overview
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
-Variations is the way SharePoint implements multi lingual; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
+SharePoint's multi language feature is called Variations; it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
 # Digital Workplace Multilingual vs Variations
 The table is a comparison of the Multilingual feature and SharePoint Variations.
