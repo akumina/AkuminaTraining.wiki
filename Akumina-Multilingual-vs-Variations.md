@@ -3,7 +3,7 @@ The Multilingual feature offers a quantum leap over the current way SharePoint i
 
 # SharePoint Variations overview
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
-SharePoint's multi language feature is called Variations and it makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
+SharePoint's multi language feature, called Variations, makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
 # Managed content approach
 ![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
