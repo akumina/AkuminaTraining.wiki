@@ -27,9 +27,8 @@ This yields the query
 # Example 2: Query by date
 TBD
 
-# Example 3: Query by Taxonomy Tag
 
-# Example 4: End to end using SharePoint JSOM
+# Example 3: End to end using SharePoint JSOM
 Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a SharePoint JSOM function accessing a list. The original example can be found at https://msdn.microsoft.com/en-us/library/office/hh185007(v=office.14).aspx
 ```javascript 
  function retrieveListItems() {
@@ -126,6 +125,18 @@ This yields the Query Filter expression
 ```caml
 <Where><Eq><FieldRef Name="Title"/><Value Type="Text">akumina</Value></Eq></Where>
 ```
+
+#### NotEqualTo
+TBD
+#### GreaterThan
+TBD
+#### GreaterThanOrEqualTo
+TBD
+#### LessThan
+TBD
+#### LessThanOrEqualTo
+TBD
+
 #### And
 ```javascript
 exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
