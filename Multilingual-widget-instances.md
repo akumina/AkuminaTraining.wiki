@@ -1,3 +1,7 @@
+# Overview
+
+# Creating a Language Specific Widget Instance
+
 ![image 1](https://akumina.azureedge.net/wiki/training/images/multilingual/widgetinstance1.png)
 ![image 2](https://akumina.azureedge.net/wiki/training/images/multilingual/widgetinstance2.png)
 ![image 3](https://akumina.azureedge.net/wiki/training/images/multilingual/widgetinstance3.png)
