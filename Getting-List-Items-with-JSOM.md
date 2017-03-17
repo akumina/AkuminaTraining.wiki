@@ -67,6 +67,15 @@ A boolean value that specifies whether or not paging will be enabled for the wid
 var request = {};
 request.pagingEnabled = true;
 ```
+### orderBy
+The order in which we want to retrieve rows based on their fields. This is passed as an array of **Akumina.SortDirection** objects.
+```javascript
+var request = {}
+var orderby;
+orderby.push(new Akumina.SortOrderAndDirection("Title", Akumina.SortDirection.Ascending));
+orderby.push(new Akumina.SortOrderAndDirection("AkId", Akumina.SortDirection.Descending));
+request.orderby = orderby;
+```
 
 ### additionalProperties
 A property where you can store additional properties,
