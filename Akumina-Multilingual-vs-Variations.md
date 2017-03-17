@@ -15,11 +15,9 @@ With just one front end site, and one site collection, it makes the management a
 # Static content approach
 ![Token Files](https://akumina.azureedge.net/wiki/training/images/multilingual/TokenFiles.png)
 
-For static content in the site, the content that you will not be editing within the app manager. In the left rail of our site, we have a number of different fucntions called out, each of which has its own label, my events or my colleage etc. What we would like to have happen, is when we change from English to Spanish, I would not only like the managed content to change, but we would like the labels to change as well to the appropriate labels in the Spanish language.
+In the left rail of our site, we have a number of different functions called out, each of which has its own label, my events or my colleague etc. What we would like to have happen, is when we change from English to Spanish, I would not only like the managed content to change, but we would like the labels to change as well to the appropriate labels in the Spanish language.
 
 The way we accomplish this is through the use of tokens. Each language has an associated token file that is part of the system. In the token file is the definition for each one of the items, or labels, that exist within the site, whether they be the labels of the rail items, or some of the messages that are shown to users, or properties that show up in the widget manager - each one is defined in the token file.
-
-[Multilingual tokens](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
 
 # Digital Workplace Multilingual vs Variations
 The table is a comparison of the Multilingual feature and SharePoint Variations.
