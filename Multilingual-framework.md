@@ -22,15 +22,10 @@ There are 3 columns in the list (using the important dates_AK list as an example
 | AkLanguageCode| Single line of text | Max: Default value | The _ll_-_cc_ code for the language of the item, example en-us or fr-fr. |
 | AkLanguageId  | Number              | Default: 1         | The language id code for the language of the item, example 1033 for English (US) or 1034 for Spanish (ES)  |
 
-Using site creator, any list that is mapped to 
-
-These are the 3 columns that are required to any list to make it multilingual enabled.
-
 # Language Neutral List
 ![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_LanguageNeutralList.png)
 
 By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
-
 
 # UserContext Properties
 The UserContext object has several properties related to multilingual, to assist a developer in determining the language of the user.
@@ -75,10 +70,5 @@ These properties can be accessed via the following calls:
 
     Akumina.Digispace.ConfigurationContext.SiteVisibleLanguages
     [Object, Object, Object]
-
-
-
-
-
 
 # User Interface
