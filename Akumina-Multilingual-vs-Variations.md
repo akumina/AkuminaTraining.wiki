@@ -32,6 +32,7 @@ The way we accomplish this is through the use of tokens. Each language has an as
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
 SharePoint's multi language feature, called Variations, makes content available to specific audiences on different sites by syncing content from a source variation site to each target variation site. When users visit the root site, they are redirected to the appropriate variation site, based on the language setting of their web browser. 
 
+In addition:
 * Variations can be used only on sites that are created by using one of the Publishing site templates, or on sites for which the SharePoint Server Publishing Infrastructure feature was activated. 
 * A page is only for a single language, the language of the site. _N_ number of languages would require _N_ number of pages in _N_ number of sites.
 * A site has a single language associated with it.
