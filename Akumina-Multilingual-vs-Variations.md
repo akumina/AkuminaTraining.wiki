@@ -1,5 +1,5 @@
 # Multilingual overview
-The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. As we will see it is meant to address some of the major shortcomings of the Variations feature.
+The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. It is meant to address some of the major shortcomings of the Variations feature.
 
 # Managed content approach
 ![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
