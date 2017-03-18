@@ -19,14 +19,14 @@ The way we accomplish this is through the use of tokens. Each language has an as
 * The multilingual feature can be used on any type of site.
 * A single page can display multiple languages
 * A site can have any number of languages in it. Each site can have a different number of languages
-* Content syncing is omni directional. Content can be created in any language then translated to any other(s). There is no restriction on source and target.
+* Content syncing is omni directional. Content can be translated from any source language, to any target language.
 * No limit to the number of languages supported.
 * Multi language sites can exit at any level in the hierarchy.
 * No limit on language sources
-* Content can be translated from any source language, to any target language
 
 # Digital Workplace Multilingual Considerations
 * There is overhead involved in managing the tokens for translatable strings.
+* Machine Translation and XLIFF import/export coming soon
 
 # SharePoint Variations overview
 ![SharePoint Variations](https://i-technet.sec.s-msft.com/dynimg/IC642641.gif)<br/>
