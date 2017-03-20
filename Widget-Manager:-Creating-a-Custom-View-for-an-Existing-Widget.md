@@ -68,4 +68,4 @@ Custom-ImportantDates
 ![image 18](https://akumina.azureedge.net/wiki/training/images/widget_manager/image18.png)
 
 ## Result
-![image 19](https://akumina.azureedge.net/wiki/training/images/widget_manager/image19.png)
+![image 20](https://akumina.azureedge.net/wiki/training/images/widget_manager/image20.png)
