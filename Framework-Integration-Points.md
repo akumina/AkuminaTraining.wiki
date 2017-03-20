@@ -18,7 +18,7 @@ Use the following table to help guide your training in the Akumina Framework.
 |Widget Development| You want to create a new widget for your site. | Decide on the best approach. See: [Widget Development Process: Widget Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)|
 |Widget Manager| You want to add a widget to a page. | Copy and paste the snippet from the Widget Manager. See: [Widget Manager: Adding an Existing Widget to a Page](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)|
 |Widget Manager| You want to create a custom view for a widget. | Create your {{Mustache}} template and assign it to your custom widget. See: [Widget Manager: Creating a Custom View for an Existing Widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Creating-a-Custom-View-for-an-Existing-Widget)|
-|Multilingual| You want your site to available in different languages. | Use Multilingual Tokens in your Views. See: Link to Article(TBD)|
+|Multilingual| You want your site to available in different languages. | Use Multilingual Tokens in your Views. [See Multilingual tokens](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)|
 |Search control| You want to customize how Search works on your site. | Customize the Digital Workplace Search Control. See: Link to Article(TBD)|
 |Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: Link to Article(TBD)|
 |Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See Link to Article(TBD)|
