@@ -4,7 +4,7 @@
 Sometimes Existing Widgets are close to, but do not completely meet requirements. In the case that the Widget’s output doesn’t quite match up with requirements we can create a custom template for the widget. Custom template can change the style of the output or hide elements of the OOB data model that we do not want to display. In the following example we will create a custom template for the Important Dates widget on the Digital Workplace homepage that will display the Events in columns and hide the event description.
 
 ## OOB Important Dates Widget
-<insert image here>
+![image 15](https://akumina.azureedge.net/wiki/training/images/widget_manager/image15.png)
 
 ## How to Deploy
 1. Retrieve the View Icons from the Important Dates widget on the Home Page. You can find out how to do so [here](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons). Use these icons when developing your custom template
@@ -51,7 +51,7 @@ Create an html file called DigitalWorkspaceCustom.html and paste the following w
 </div>
 ```
 ## Widget Manager - Widget Definition
-<insert image here>
+![image 16](https://akumina.azureedge.net/wiki/training/images/widget_manager/image16.png)
 
 ### WidgetViews
 
@@ -62,10 +62,10 @@ Custom-ImportantDates
 /Style Library/DigitalWorkplace/Content/Templates/ImportantDates/DigitalWorkspaceCustom.html
 
 ## Widget Manager - Widget Instance
-<insert image here>
+![image 17](https://akumina.azureedge.net/wiki/training/images/widget_manager/image17.png)
 
 ## Changing your Widget View
-<insert image here>
+![image 18](https://akumina.azureedge.net/wiki/training/images/widget_manager/image18.png)
 
 ## Result
-<insert image here>
+![image 19](https://akumina.azureedge.net/wiki/training/images/widget_manager/image19.png)
