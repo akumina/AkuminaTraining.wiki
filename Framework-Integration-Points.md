@@ -1,4 +1,3 @@
-# Framework Integration Points
 Use the following table to help guide your training in the Akumina Framework.
 
 |**Name**      |**Example**     |**Description**      |
