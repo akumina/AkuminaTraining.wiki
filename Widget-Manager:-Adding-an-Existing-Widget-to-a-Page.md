@@ -3,19 +3,19 @@ The following is a walkthrough on adding an existing widget to a page in Digital
 
 ### Existing Widgets
 You can find all existing widgets within the Widget Manager – Manage Widgets View. Click View Instances to see the snippets for each widget.
-<insert image here>
+[image 5](https://akumina.azureedge.net/wiki/training/images/widget_manager/image5.png)
 
 ### Widget Snippets
 In the Widget Manager - Manage Widget Instance View. Copy the widget snippet of the desired instance
-<insert image here>
+[image 6](https://akumina.azureedge.net/wiki/training/images/widget_manager/image6.png)
 
 ### Edit the Webpage
 You will need to navigate to the page you want to add the widget to. Once there you will have to edit the page. Click on a Content Editor WebPart within the page (if there isn’t one, you can click on the WebPart Zone > Add A WebPart and once you see your web part options you can find the CE under Media and Content > Content Editor). Click Edit Source
-<insert image here>
-<insert image here>
+[image 7](https://akumina.azureedge.net/wiki/training/images/widget_manager/image7.png)
+[image 8](https://akumina.azureedge.net/wiki/training/images/widget_manager/image8.png)
 Paste your snippet within the HTML Source Modal that pops up. Click OK
-<insert image here>
+[image 9](https://akumina.azureedge.net/wiki/training/images/widget_manager/image9.png)
 Publish the Page
-<insert image here>
+[image 10](https://akumina.azureedge.net/wiki/training/images/widget_manager/image10.png)
 Your webpart will now show up.
-<insert image here>
+[image 11](https://akumina.azureedge.net/wiki/training/images/widget_manager/image11.png)
