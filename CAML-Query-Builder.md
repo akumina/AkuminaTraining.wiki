@@ -169,8 +169,16 @@ criteria.OrderBy = orderby;
 
 ## LanguageId
 The id of the content langugage to be retrieved from the list. This is a numeric value and can be retrieved from the UserContext.
+### Numeric
 ```javascript
 var criteria = new Akumina.CamlQueryCriteria()
+//language code (Croatian)
+criteria.LanguageId = 1050;
+```
+### UserContext
+```javascript
+var criteria = new Akumina.CamlQueryCriteria()
+//language code from UserContext
 criteria.LanguageId = Akumina.Digispace.UserContext.LanguageId;
 ```
 
