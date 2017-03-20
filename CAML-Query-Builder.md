@@ -167,3 +167,10 @@ orderby.push(new Akumina.SortOrderAndDirection("AkId", Akumina.SortDirection.Des
 criteria.OrderBy = orderby;
 ```
 
+## LanguageId
+The id of the content langugage to be retrieved from the list. This is a numeric value and can be retrieved from the UserContext.
+```javascript
+var criteria = new Akumina.CamlQueryCriteria()
+criteria.LanguageId = Akumina.Digispace.UserContext.LanguageId;
+```
+
