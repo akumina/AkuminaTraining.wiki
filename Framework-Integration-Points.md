@@ -23,6 +23,6 @@ Use the following table to help guide your training in the Akumina Framework.
 |Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: Link to Article(TBD)|
 |Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See Link to Article(TBD)|
 |Interchange App SDK| You want to create a custom Content App within InterChange. | Use the Interchange App SDK to create an app. See Link to Article(TBD)|
-|CAML Query Helper| You want to create a custom query to retrieve list items for your widget. | Use the JSOM API helper Akumina.Digispace.Data.Sharepoint.GetList. See Link to Article(TBD)|
+|CAML Query Helper| You want to create a custom query to retrieve list items for your widget. | Use the JSOM API helper Akumina.Digispace.Data.Sharepoint.GetList. [See CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)|
 
 
