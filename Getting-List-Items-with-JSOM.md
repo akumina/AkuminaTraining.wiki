@@ -188,6 +188,21 @@ orderby.push(new Akumina.SortOrderAndDirection("AkId", Akumina.SortDirection.Des
 request.orderby = orderby;
 ```
 
+## languageId
+The id of the content langugage to be retrieved from the list. This is a numeric value and can be retrieved from the UserContext.
+### Numeric
+```javascript
+var request = {};
+//language code (Croatian)
+request.languageId = 1050;
+```
+### UserContext
+```javascript
+var request = {};
+//language code from UserContext
+request.languageId = Akumina.Digispace.UserContext.LanguageId;
+```
+
 ### additionalProperties
 A property where you can store additional properties,
 #### Example
