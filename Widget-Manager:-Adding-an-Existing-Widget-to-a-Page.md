@@ -12,10 +12,10 @@ In the Widget Manager - Manage Widget Instance View. Copy the widget snippet of 
 ### Edit the Webpage
 You will need to navigate to the page you want to add the widget to. Once there you will have to edit the page. Click on a Content Editor WebPart within the page (if there isn’t one, you can click on the WebPart Zone > Add A WebPart and once you see your web part options you can find the CE under Media and Content > Content Editor). Click Edit Source
 ![image 7](https://akumina.azureedge.net/wiki/training/images/widget_manager/image7.png)
-![image 8](https://akumina.azureedge.net/wiki/training/images/widget_manager/image8.png)
 Paste your snippet within the HTML Source Modal that pops up. Click OK
-![image 9](https://akumina.azureedge.net/wiki/training/images/widget_manager/image9.png)
+![image 8](https://akumina.azureedge.net/wiki/training/images/widget_manager/image8.png)
 Publish the Page
-![image 10](https://akumina.azureedge.net/wiki/training/images/widget_manager/image10.png)
+![image 9](https://akumina.azureedge.net/wiki/training/images/widget_manager/image9.png)
 Your webpart will now show up.
-![image 11](https://akumina.azureedge.net/wiki/training/images/widget_manager/image11.png)
+![image 10](https://akumina.azureedge.net/wiki/training/images/widget_manager/image10.png)
+
