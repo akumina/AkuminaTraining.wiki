@@ -38,25 +38,30 @@ function retrieveListItems() {
 	})                
 }
     
-function onQuerySucceeded(response) {
+function onQuerySucceeded(sender, args) {
 
-	var listItemInfo = '';
+	var data = {};
+	data.Items = [];
 
-	var listItemEnumerator = response.listItems.getEnumerator();
+	var listItemEnumerator = collListItem.getEnumerator();
 		
 	while (listItemEnumerator.moveNext()) {
 		var oListItem = listItemEnumerator.get_current();
-		listItemInfo += '\nID: ' + oListItem.get_id() + 
-			'\nTitle: ' + oListItem.get_item('Title') + 
-			'\nBody: ' + oListItem.get_item('Body');
+		var listItemInfo =
+		{
+			"ID": oListItem.get_id(),
+			"Title": oListItem.get_item('Title'),
+			"Body": oListItem.get_item('Body')
+		};
+		data.Items.push(listItemInfo);
 	}
 
-	alert(listItemInfo.toString());
+	console.log(data);
 }
 
 function onQueryFailed(sender, args) {
 
-	alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
+	console.log('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
 }
 ```
 
@@ -86,25 +91,30 @@ function retrieveListItems() {
 	})                
 }
     
-function onQuerySucceeded(response) {
+function onQuerySucceeded(sender, args) {
 
-	var listItemInfo = '';
+	var data = {};
+	data.Items = [];
 
-	var listItemEnumerator = response.listItems.getEnumerator();
+	var listItemEnumerator = collListItem.getEnumerator();
 		
 	while (listItemEnumerator.moveNext()) {
 		var oListItem = listItemEnumerator.get_current();
-		listItemInfo += '\nID: ' + oListItem.get_id() + 
-			'\nTitle: ' + oListItem.get_item('Title') + 
-			'\nBody: ' + oListItem.get_item('Body');
+		var listItemInfo =
+		{
+			"ID": oListItem.get_id(),
+			"Title": oListItem.get_item('Title'),
+			"Body": oListItem.get_item('Body')
+		};
+		data.Items.push(listItemInfo);
 	}
 
-	alert(listItemInfo.toString());
+	console.log(data);
 }
 
 function onQueryFailed(sender, args) {
 
-	alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
+	console.log('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
 }
 ```
 ## Request Properties
