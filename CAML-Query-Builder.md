@@ -31,57 +31,61 @@ TBD
 # Example 3: End to end using SharePoint JSOM
 Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a SharePoint JSOM function accessing a list. The original example can be found at https://msdn.microsoft.com/en-us/library/office/hh185007(v=office.14).aspx
 ```javascript 
- function retrieveListItems() {
+function retrieveListItems() {
     
-        var q = new Akumina.CamlQueryCriteria();
-        q.ListName = "CompanyNews_AK";
-        q.SelectFields = ["Title","Body"];
-        var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
-        var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(1);
-        q.Filter = (exp.And(exp2));
-        q.Filter = exp;
-        var query = Akumina.CamlQueryBuilder.Build(q, 5);
+	var q = new Akumina.CamlQueryCriteria();
+	q.ListName = "CompanyNews_AK";
+	q.SelectFields = ["Title","Body"];
+	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
+	var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(1);
+	q.Filter = (exp.And(exp2));
+	q.Filter = exp;
+	var query = Akumina.CamlQueryBuilder.Build(q, 5);
 
-        var clientContext = new SP.ClientContext();
-        // set the listname
-        var oList = clientContext.get_web().get_lists().getByTitle(q.ListName);
-            
-        var camlQuery = new SP.CamlQuery();
-    
-        // Set the viewXML to the built CAML
-        camlQuery.set_viewXml(query);
-        this.collListItem = oList.getItems(camlQuery);
-            
-        clientContext.load(collListItem);
-            
-        clientContext.executeQueryAsync(
-          Function.createDelegate(this, this.onQuerySucceeded),
-          Function.createDelegate(this, this.onQueryFailed)
-        );        
-            
-    }
-    
-    function onQuerySucceeded(sender, args) {
-    
-        var listItemInfo = '';
-    
-        var listItemEnumerator = collListItem.getEnumerator();
-            
-        while (listItemEnumerator.moveNext()) {
-            var oListItem = listItemEnumerator.get_current();
-            listItemInfo += '\nID: ' + oListItem.get_id() + 
-                '\nTitle: ' + oListItem.get_item('Title') + 
-                '\nBody: ' + oListItem.get_item('Body');
-        }
-    
-        alert(listItemInfo.toString());
-    }
-    
-    function onQueryFailed(sender, args) {
-    
-        alert('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
-    }
+	var clientContext = new SP.ClientContext();
+	// set the listname
+	var oList = clientContext.get_web().get_lists().getByTitle(q.ListName);
+		
+	var camlQuery = new SP.CamlQuery();
 
+	// Set the viewXML to the built CAML
+	camlQuery.set_viewXml(query);
+	this.collListItem = oList.getItems(camlQuery);
+		
+	clientContext.load(collListItem);
+		
+	clientContext.executeQueryAsync(
+	  Function.createDelegate(this, this.onQuerySucceeded),
+	  Function.createDelegate(this, this.onQueryFailed)
+	);        
+		
+}
+
+function onQuerySucceeded(sender, args) {
+
+	var listItemInfo = {};
+
+	var listItemEnumerator = collListItem.getEnumerator();
+		
+	while (listItemEnumerator.moveNext()) {
+		var oListItem = listItemEnumerator.get_current();         
+		listItemInfo =
+		{
+			"ID": oListItem.get_id(),
+			"Title": oListItem.get_item('Title'),
+			"Body": oListItem.get_item('Body')
+		};
+	}
+
+	console.log("ListItem ID: " + listItemInfo.ID);
+	console.log("ListItem Title: " + listItemInfo.Title);
+	console.log("ListItem Body: " + listItemInfo.Body);
+}
+
+function onQueryFailed(sender, args) {
+
+	console.log('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
+}
 ```
 
 # Akumina.CamlQueryCriteria
