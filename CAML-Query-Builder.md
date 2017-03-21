@@ -63,23 +63,23 @@ function retrieveListItems() {
 
 function onQuerySucceeded(sender, args) {
 
-	var listItemInfo = {};
+	var data = {};
+	data.Items = [];
 
 	var listItemEnumerator = collListItem.getEnumerator();
 		
 	while (listItemEnumerator.moveNext()) {
-		var oListItem = listItemEnumerator.get_current();         
-		listItemInfo =
+		var oListItem = listItemEnumerator.get_current();
+		var listItemInfo =
 		{
 			"ID": oListItem.get_id(),
 			"Title": oListItem.get_item('Title'),
 			"Body": oListItem.get_item('Body')
 		};
+		data.Items.push(listItemInfo);
 	}
 
-	console.log("ListItem ID: " + listItemInfo.ID);
-	console.log("ListItem Title: " + listItemInfo.Title);
-	console.log("ListItem Body: " + listItemInfo.Body);
+	console.log(data);
 }
 
 function onQueryFailed(sender, args) {
