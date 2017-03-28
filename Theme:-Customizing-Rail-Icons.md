@@ -1,0 +1,32 @@
+## Applies to
+Digital Workplace 3.3.0.0 and up
+
+## Overview
+The Digital Workplace Rail uses font awesome icons. The full selection of font awesome icons can be found here. We can change the icon being used by editing list items of Rail_AK within InterChange. The font awesome icons that are available for use out of the box are specified within our theme css file. It is a simple matter to add new ones
+
+## Walkthrough
+In the following example we will add an item that is not out of the box to orange.css as change the My Colleagues Rail Item to it.
+<insert image here>
+
+First, navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
+<insert image here>
+
+Next, open orange.css in an editor and add the following code block.
+```css
+.fa-hand-spock-o:before {
+  content: "";
+}
+```
+Drag and drop the updated orange.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
+Within InterChange, navigate to your Rail_AK content app (if this is not on your content apps tab, add it via the Settings Gear > Content Apps). 
+<insert image here>
+
+Edit the item called MY COLLEAGUES
+<insert image here>
+
+Change the value of Icon to **fa fa-hand-spock-o**. Click publish.
+<insert image here>
+
+Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+Refresh the page. You will see your new rail icon.
+<insert image here>
