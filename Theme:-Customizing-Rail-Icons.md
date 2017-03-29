@@ -6,9 +6,11 @@ The Digital Workplace Rail uses font awesome icons. The full selection of font a
 
 ## Walkthrough
 In the following example we will add an item that is not out of the box to orange.css as change the My Colleagues Rail Item to it.
+
 ![rail 1](https://akumina.azureedge.net/wiki/training/images/theme/rail1.png)
 
 First, navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
+
 ![rail 2](https://akumina.azureedge.net/wiki/training/images/theme/rail2.png)
 
 Next, open orange.css in an editor and add the following code block.
