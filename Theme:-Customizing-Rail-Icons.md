@@ -9,7 +9,11 @@ In the following example we will add an item that is not out of the box to orang
 
 ![rail 1](https://akumina.azureedge.net/wiki/training/images/theme/rail1.png)
 
-First, navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
+First, we need to determine what theme file the site is using. We will need to navigate to the DigispaceConfigurationIDS_AK list and find the Value of the **Theme** row. In this case the **Theme** value is **orange** so we will need to modify the **orange.css** file.
+![color 2](https://akumina.azureedge.net/wiki/training/images/theme/color2.png)
+
+
+Next, navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
 
 ![rail 2](https://akumina.azureedge.net/wiki/training/images/theme/rail2.png)
 
