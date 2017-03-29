@@ -8,13 +8,13 @@ The Digital Workplace framework is includes a number of theme css files, which d
 In the following example we will modify the theme of a Digital Workplace Site.
 
 Our current site has a theme that casts most objects in a shade of orange. However, we want to change the top header to black.
-<insert image here>
+![color 1](https://akumina.azureedge.net/wiki/training/images/theme/color1.png)
 
 First, we need to determine what theme file the site is using. We will need to navigate to the DigispaceConfigurationIDS_AK list and find the Value of the **Theme** row. In this case the **Theme** value is **orange** so we will need to modify the **orange.css** file.
-<insert image here>
+![color 2](https://akumina.azureedge.net/wiki/training/images/theme/color2.png)
 
 Next, we will navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
-<insert image here>
+![color 3](https://akumina.azureedge.net/wiki/training/images/theme/color3.png)
 
 Next, open orange.css in an editor and replace the .ak-header block with the following
 ```css
@@ -24,4 +24,4 @@ Next, open orange.css in an editor and replace the .ak-header block with the fol
 }
 ```
 Drag and drop the updated orange.css into Style Library/DigitalWorkplace/CSS/themes. Publish it. Navigate back to your home page and press CTRL + F5. Your customized theme will show.
-<insert image here>
+![color 4](https://akumina.azureedge.net/wiki/training/images/theme/color4.png)
