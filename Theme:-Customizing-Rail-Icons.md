@@ -17,13 +17,18 @@ Next, navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.
 
 ![rail 2](https://akumina.azureedge.net/wiki/training/images/theme/rail2.png)
 
-Next, open orange.css in an editor and add the following code block.
+Next, open orange.css in an editor and add the following code block. Save the file as **custom.css**
 ```css
 .fa-hand-spock-o:before {
   content: "";
 }
 ```
-Drag and drop the updated orange.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
+Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
+
+### Updating Digital Workplace Configuration Settings
+Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
+![custom 1](https://akumina.azureedge.net/wiki/training/images/theme/custom1.png)
+
 Within InterChange, navigate to your Rail_AK content app (if this is not on your content apps tab, add it via the Settings Gear > Content Apps). 
 ![rail 3](https://akumina.azureedge.net/wiki/training/images/theme/rail3.png)
 
