@@ -16,12 +16,18 @@ First, we need to determine what theme file the site is using. We will need to n
 Next, we will navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
 ![color 3](https://akumina.azureedge.net/wiki/training/images/theme/color3.png)
 
-Next, open orange.css in an editor and replace the .ak-header block with the following
+Next, open orange.css in an editor and replace the .ak-header block with the following. Then save your file as **custom.css**. Any custom theme changes must be placed in the custom.css file.
 ```css
 .ak-header {
   background: #000000;
   position: relative;
 }
 ```
-Drag and drop the updated orange.css into Style Library/DigitalWorkplace/CSS/themes. Publish it. Navigate back to your home page and press CTRL + F5. Your customized theme will show.
+Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
+
+*** Updating Digital Workplace Configuration Settings
+Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
+<insert image here>
+
+Navigate back to your home page and press CTRL + F5. Your customized theme will show.
 ![color 4](https://akumina.azureedge.net/wiki/training/images/theme/color4.png)
