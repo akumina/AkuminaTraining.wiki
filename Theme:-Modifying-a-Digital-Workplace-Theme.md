@@ -27,7 +27,7 @@ Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish
 
 ### Updating Digital Workplace Configuration Settings
 Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
-<insert image here>
+![custom 1](https://akumina.azureedge.net/wiki/training/images/theme/custom1.png)
 
 Navigate back to your home page and press CTRL + F5. Your customized theme will show.
 ![color 4](https://akumina.azureedge.net/wiki/training/images/theme/color4.png)
