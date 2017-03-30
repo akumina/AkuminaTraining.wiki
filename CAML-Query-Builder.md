@@ -131,16 +131,45 @@ This yields the Query Filter expression
 ```
 
 #### NotEqualTo
-TBD
-#### GreaterThan
-TBD
-#### GreaterThanOrEqualTo
-TBD
-#### LessThan
-TBD
-#### LessThanOrEqualTo
-TBD
+```javascript
+var exp = new Akumina.PropertyExpression("AkId").NotEqualTo(1);
+```
+This yields the Query Filter expression
+```caml
+<Where><Neq><FieldRef Name="AkId"/><Value Type="Text">1</Value></Neq></Where>
+```
 
+#### GreaterThan
+```javascript
+var exp = new Akumina.PropertyExpression("AkId").GreaterThan(1);
+```
+```caml
+<Where><Gt><FieldRef Name="AkId"/><Value Type="Text">1</Value></Gt></Where>
+```
+
+#### GreaterThanOrEqualTo
+```javascript
+var exp = new Akumina.PropertyExpression("AkId").GreaterThanOrEqualTo(1);
+```
+```caml
+<Where><Geq><FieldRef Name="AkId"/><Value Type="Text">1</Value></Geq></Where>
+```
+
+#### LessThan
+```javascript
+var exp = new Akumina.PropertyExpression("AkId").LessThan(1);
+```
+```caml
+<Where><Lt><FieldRef Name="AkId"/><Value Type="Text">1</Value></Lt></Where>
+```
+
+#### LessThanOrEqualTo
+```javascript
+var exp = new Akumina.PropertyExpression("AkId").LessThanOrEqualTo(1);
+```
+```caml
+<Where><Leq><FieldRef Name="AkId"/><Value Type="Text">1</Value></Leq></Where>
+```
 #### And
 ```javascript
 exp = (new Akumina.PropertyExpression("Title").Contains("akumina"));
