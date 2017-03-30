@@ -25,7 +25,7 @@ Next, open orange.css in an editor and replace the .ak-header block with the fol
 ```
 Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
 
-*** Updating Digital Workplace Configuration Settings
+### Updating Digital Workplace Configuration Settings
 Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
 <insert image here>
 
