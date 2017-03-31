@@ -146,3 +146,6 @@ namespace CustomPeopleFetcher
 ### Initialize(Dictionary<string, string> fetcherOptions)
 
 ### Read(System.Xml.XmlDocument xmlDoc)
+
+## Walkthrough
+TBD
