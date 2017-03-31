@@ -56,9 +56,9 @@ namespace CustomPeopleFetcher
 
             try
             {
-                //TraceEvents.Log.Error("\nRetrieving Users");
                 Storage.Delete();
 
+                //Storing an xml file within our hosted files. Alternative approach would be to retrieve from a web url
                 var requestUrl = Path.Combine(HostingEnvironment.ApplicationPhysicalPath, "SiteDefinitions", "export.xml");
 
                 System.Net.WebRequest request = System.Net.WebRequest.Create(requestUrl);
@@ -87,7 +87,6 @@ namespace CustomPeopleFetcher
                 result.Message = string.Format("\nError getting Users. {0} {1}", e.Message,
                     e.InnerException != null ? e.InnerException.Message : "");
 
-                //TraceEvents.Log.Error(result.Message);
             }
             finally
             {
