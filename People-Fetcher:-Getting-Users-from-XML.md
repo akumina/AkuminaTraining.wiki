@@ -138,3 +138,11 @@ namespace CustomPeopleFetcher
     }
 }
 ```
+
+### IPeopleDirectoryUserFetcher
+
+### FetchUsers()
+
+### Initialize(Dictionary<string, string> fetcherOptions)
+
+### Read(System.Xml.XmlDocument xmlDoc)
