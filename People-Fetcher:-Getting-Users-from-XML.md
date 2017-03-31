@@ -140,12 +140,20 @@ namespace CustomPeopleFetcher
 ```
 
 ### IPeopleDirectoryUserFetcher
+Extending the IPeopleDirectoryUserFetcher interface is required for the custom data source to interact with the People Directory Sync. It requires the following methods
+```c#
+        void Initialize(Dictionary<string, string> fetcherOptions);
+        PeopleDirectoryFetchResult FetchUsers();
+```
 
 ### FetchUsers()
+Here we fetch users from our custom data source and add them to a **List<PeopleDirectoryUser>** list object.
 
 ### Initialize(Dictionary<string, string> fetcherOptions)
+Any additional options for the User Synchronization are set here.
 
 ### Read(System.Xml.XmlDocument xmlDoc)
+As this current example is retrieving user data from an xml file, we've created the **Read** helper method to parse the xml information and return it within a **List<PeopleDirectoryUser>** list object.
 
 ## Walkthrough
 TBD
