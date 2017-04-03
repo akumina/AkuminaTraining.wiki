@@ -171,11 +171,13 @@ Open your Hosted Interchange files, either in File Explorer if you are locally h
 <insert image here>
 
 ### Creating a temp folder
-Open your Hosted Interchange files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure.
+Within the root of your Hosted Interchange files create a folder called **temp**
+<insert image here>
 
 ### Altering your interchange.settings.config
-
+Locate your interchange.settings.config file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```xml <appSettings></appSettings>``` tags.
 
 ```xml
 <add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
 ```
+Change the value attribute to point to the temp file you just created.
