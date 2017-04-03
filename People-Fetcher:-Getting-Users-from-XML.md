@@ -3,7 +3,7 @@ Digital Workplace 3.4.0.0 and above
 
 ## Overview
 Akumina Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. Akumina Interchange has the powerful People Directory Sync app, an Interchange Management App which enables an administrator to determine the set of Users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
-<insert image here>
+![image 0](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image0.png)
 
 
 ## Defining Users in XML
@@ -160,20 +160,20 @@ We will use the code snippets reviewed above to sync the John Doe user to our Di
 
 ### Creating your Users XML file
 Copy and paste the xml snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/_edit#defining-users-in-xml) into an xml document. Save it as **export.xml**. Open your Hosted Interchange files. Copy your export.xml file and paste it inside of the SiteDefinitions folder within your Hosted Interchange files.
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image2.png)
 
 ### Creating your Custom People Fetcher dll
 Create a new blank solution called **CustomPeopleFetcher** within Visual Studio. Within your new solution, add a new C# Class Library project called **CustomPeopleFetcher**. Within the project add a new C# class called **CustomPeopleFetcher.cs** and paste the c# code snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/_edit#retrieving-users-from-a-custom-data-source). Ensure your project has the references highlighted below.
-<insert image here>
+![image 3](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image3.png)
 
 Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\CustomPeopleFetcher\CustomPeopleFetcher\bin\Debug**. You will see your **CustomPeopleFetcher.dll** file.
 
 Open your Hosted Interchange files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure. Within your Hosted Interchange files, navigate to the bin folder. Paste your CustomPeopleFetcher.dll within.
-<insert image here>
+![image 4](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image4.png)
 
 ### Creating a temp folder
 Within the root of your Hosted Interchange files create a folder called **temp**
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image5.png)
 
 ### Altering your interchange.settings.config
 Locate your interchange.settings.config file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
@@ -185,8 +185,8 @@ Change the value attribute to point to the temp file you just created.
 
 ### Synchronizing your Custom User Definition
 Within Interchange, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
 
 ### Result
 Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Digital Workplace Site. Refresh the Cache and the page. You should see the profile for you custom user **John Doe**.
-<insert image here>
+![image 7](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image7.png)
