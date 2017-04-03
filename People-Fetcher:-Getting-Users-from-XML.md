@@ -2,8 +2,9 @@
 Digital Workplace 3.4.0.0 and above
 
 ## Overview
-Akumina Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. Out of the Box, Akumina Interchange has the powerful People Directory Sync app, which can synchronize users from SharePoint and Azure Active Directory to a site. 
+Akumina Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. Akumina Interchange has the powerful People Directory Sync app, an Interchange Management App which enables an administrator to determine the set of Users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
 <insert image here>
+
 
 ## Defining Users in XML
 Users can also be defined within xml and synchronized to a Digital Workplace Site. Below is a sample user xml definition.
@@ -181,3 +182,11 @@ Locate your interchange.settings.config file within the root of your Hosted Inte
 <add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
 ```
 Change the value attribute to point to the temp file you just created.
+
+### Synchronizing your Custom User Definition
+Within Interchange, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
+<insert image here>
+
+### Result
+Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Digital Workplace Site. Refresh the Cache and the page. You should see the profile for you custom user **John Doe**.
+<insert image here>
