@@ -155,4 +155,27 @@ Any additional options for the User Synchronization are set here.
 As this current example is retrieving user data from an xml file, we've created the **Read** helper method to parse the xml information and return it within a **List<PeopleDirectoryUser>** list object.
 
 ## Walkthrough
-TBD
+We will use the code snippets reviewed above to sync the John Doe user to our Digital Workplace People Directory control. The following example will be done with a locally hosted instance of Interchange. The same steps can be followed for Azure Hosted Interchange by accessing your files through an FTP manager.
+
+### Creating your Users XML file
+Copy and paste the xml snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/_edit#defining-users-in-xml) into an xml document. Save it as **export.xml**. Open your Hosted Interchange files. Copy your export.xml file and paste it inside of the SiteDefinitions folder within your Hosted Interchange files.
+<insert image here>
+
+### Creating your Custom People Fetcher dll
+Create a new blank solution called **CustomPeopleFetcher** within Visual Studio. Within your new solution, add a new C# Class Library project called **CustomPeopleFetcher**. Within the project add a new C# class called **CustomPeopleFetcher.cs** and paste the c# code snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/_edit#retrieving-users-from-a-custom-data-source). Ensure your project has the references highlighted below.
+<insert image here>
+
+Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\CustomPeopleFetcher\CustomPeopleFetcher\bin\Debug**. You will see your **CustomPeopleFetcher.dll** file.
+
+Open your Hosted Interchange files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure. Within your Hosted Interchange files, navigate to the bin folder. Paste your CustomPeopleFetcher.dll within.
+<insert image here>
+
+### Creating a temp folder
+Open your Hosted Interchange files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure.
+
+### Altering your interchange.settings.config
+
+
+```xml
+<add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
+```
