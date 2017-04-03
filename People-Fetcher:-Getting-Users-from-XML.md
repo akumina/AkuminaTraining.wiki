@@ -186,7 +186,8 @@ Change the value attribute to point to the temp file you just created.
 ### Synchronizing your Custom User Definition
 Within Interchange, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
 ![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
+![image 7](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image7.png)
 
 ### Result
 Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Digital Workplace Site. Refresh the Cache and the page. You should see the profile for you custom user **John Doe**.
-![image 7](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image7.png)
+![image 8](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image8.png)
