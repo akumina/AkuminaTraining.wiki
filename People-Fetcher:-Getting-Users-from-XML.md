@@ -175,7 +175,7 @@ Within the root of your Hosted Interchange files create a folder called **temp**
 <insert image here>
 
 ### Altering your interchange.settings.config
-Locate your interchange.settings.config file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```xml <appSettings></appSettings>``` tags.
+Locate your interchange.settings.config file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
 
 ```xml
 <add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
