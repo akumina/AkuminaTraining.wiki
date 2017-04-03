@@ -176,12 +176,12 @@ Within the root of your Hosted Interchange files create a folder called **temp**
 ![image 5](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image5.png)
 
 ### Altering your interchange.settings.config
-Locate your interchange.settings.config file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
+Locate your **interchange.settings.config** file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
 
 ```xml
 <add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
 ```
-Change the value attribute to point to the temp file you just created.
+Change the **value** attribute to point to the temp file you just created.
 
 ### Synchronizing your Custom User Definition
 Within Interchange, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
