@@ -111,15 +111,21 @@ Retrieves the **InheritPermissions** user input and sets the owners group on the
 
 ## SiteDefinitions Folder
 <insert image here>
+
 The assets needed for the deployment of subsites are a subset of those needed for [root sites](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#sitedefinitions-folder)
+
 ### ContentEditor
 The ContentEditor folder contains the ContentEditor.xml file, we need this for deploying our widgets. **Do not edit or delete this file**.
+
 ### ListDefinitions
 The ListDefinitions folder contains information that the Site Creator App uses to create lists on the subsite. This information is stored in an xml file called [Lists.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#listsxml). 
+
 ### PageContent
 The PageContent folder contains information that the Site Creator App will use to add content to the pages we create. This information is stored within an xml file called [pages.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagesxml).
+
 ### Pages
 The Pages folder designates the pages that are deployed to the Pages Library of our subsite. This information is stored within an xml file called [Elements.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagelayouts--elementsxml). Our pages will need to reference layouts that are deployed on the root site.
+
 ### ProvisionerFiles
 Within the ProvisionerFiles folder we will store our provisioning javascript. Having a provisioning javascript file is required for the deployment view to function. The provisioning javascript for a subsite is shown below. This file can be modified to enhance the UI functionality of the deployment view
 
@@ -333,5 +339,6 @@ if ((typeof SiteCreator.SampleSubSite) === 'undefined') {
     }
 };
 ```
+
 ### UploadFiles
 The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. See [UploadFiles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#uploadfiles) for more details.
