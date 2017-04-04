@@ -105,6 +105,6 @@ The Permissions of the subsite, this is a required boolean field for subsite dep
 ### Steps specific to Subsite Definitions
 The following steps are required for Subsite Definitions
 #### CreateSiteFromUserSettings
-Retrieves the **Title** and **URL** user inputs and creates a site. This step is included with our ***SiteProvisioning.SampleSite*** project and can be modified for additional inputs.
+Retrieves the **Title** and **URL** user inputs and creates a site. This step is included with our *SiteProvisioning.SampleSite* project and can be modified for additional inputs.
 #### SetSecurityOnSite
-Retrieves the **InheritPermissions** user input and sets the owners group on the newly created site. This is within the ***Akumina.SiteProvision.CoreSteps dll***
+Retrieves the **InheritPermissions** user input and sets the owners group on the newly created site. This is within the *Akumina.SiteProvision.CoreSteps dll*
