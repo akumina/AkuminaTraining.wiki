@@ -182,3 +182,94 @@ These are not all of the references; we just called out the Akumina and Sharepoi
 	<HintPath>..\packages\Akumina\Akumina.Logging.dll</HintPath>
 </Reference>
 ```
+#### Sharepoint References
+```csproj
+<Reference Include="Microsoft.SharePoint.Client, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.DocumentManagement, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.DocumentManagement.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.Publishing, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.Publishing.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.Runtime, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.Runtime.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.Search, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.Search.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.Search.Applications, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.Search.Applications.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.Taxonomy, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.Taxonomy.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.UserProfiles, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.UserProfiles.dll</HintPath>
+</Reference>
+<Reference Include="Microsoft.SharePoint.Client.WorkflowServices, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+	<SpecificVersion>False</SpecificVersion>
+	<HintPath>..\packages\Akumina\Microsoft.SharePoint.Client.WorkflowServices.dll</HintPath>
+</Reference>
+```
+### Dependency Injection with Unity
+The following services are injected by the Harness – the implementations reside in the Akumina.InterChange.Services.dll
+```c#
+IUnityContainer container = new UnityContainer();
+container.RegisterType<IUserService, UserService>();
+container.RegisterType<IContentTypeService, ContentTypeService>();
+container.RegisterType<ISecurityService, SecurityService>();
+container.RegisterType<IAppService, AppService>();
+container.RegisterType<ICollaborationService, CollaborationService>();
+container.RegisterType<IAppRepository, AppSpRepository>();
+container.RegisterType<IWorkflowService, Workflow4Service>();
+container.RegisterType<IConfigurationService, HarnessConfigurationService>();
+container.RegisterType<ILoginService, LoginService>();
+container.RegisterType<IContentAppService, ContentAppService>();
+container.RegisterType<IDecisionService, DecisionService>();
+container.RegisterType<IActionService, ActionService>();
+ObjectFactory.Container = container;
+```
+
+### Global.asax
+The harness includes a default Global.asax implementation that handles routing and dependency injection. When creating your new app, or using the existing ‘Starter Apps’ you can inherit from the ‘GlobalApplication’ class from the Harness.
+```c#
+using Akumina.InterChange.SDK.ContentAppHarness.Web;
+namespace YourContentApp
+{
+	public class MvcApplication : GlobalApplication
+	{
+		protected override void Application_Start()
+		{
+			base.Application_Start();
+		}
+		protected override void Application_Error()
+		{
+			Exception exception = Server.GetLastError();
+			base.Application_Error();
+		}
+	}
+}
+```
+### Routing
+This is the out of the box routing provided by the Harness, you can add your own in the Global.asax Application_Start event, be sure to use the DataTokens and register the routes under your Area. The GetCurrentAppConfiguration() call will read the name of your class that inherits ‘IContentApp’ – see samples above.
+```c#
+AppConfiguration currentApp = ObjectFactory.Get<IConfigurationService>().GetCurrentAppConfiguration();
+if (currentApp != null)
+{
+	RouteTable.Routes.MapRoute("AddSave", currentApp.Type + "/{id}/Add/Save", new { controller = "Add", action = "Save" }).DataTokens.Add("area", currentApp.Type);
+	RouteTable.Routes.MapRoute("View", currentApp.Type + "/{id}/{controller}/{itemid}", new { controller = "View", action = "Index" }).DataTokens.Add("area", currentApp.Type);
+	RouteTable.Routes.MapRoute("Add", currentApp.Type + "/{id}/Add", new { controller = "Add", action = "Index" }).DataTokens.Add("area", currentApp.Type);
+	RouteTable.Routes.MapRoute("Edit", currentApp.Type + "/{id}/{controller}/{itemid}/{action}", new { controller = "Edit", action = "Index" }).DataTokens.Add("area", currentApp.Type);
+	RouteTable.Routes.MapRoute("Default", currentApp.Type + "/{id}", new { controller = "Home", action = "Index" }).DataTokens.Add("area", currentApp.Type);
+}
+```
