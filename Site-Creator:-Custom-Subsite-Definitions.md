@@ -110,7 +110,7 @@ Retrieves the **Title** and **URL** user inputs and creates a site. This step is
 Retrieves the **InheritPermissions** user input and sets the owners group on the newly created site. This is within the *Akumina.SiteProvision.CoreSteps dll*
 
 ## SiteDefinitions Folder
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/subsite/image2.png)
 
 The assets needed for the deployment of subsites are a subset of those needed for [root sites](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#sitedefinitions-folder)
 
