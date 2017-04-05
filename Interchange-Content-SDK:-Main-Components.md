@@ -5,7 +5,7 @@ Digital Workplace 3.3.0.0 and later
 ## The SDK Harness
 This provides a mini-MVC application that provides the authentication and debugging environment to build your application. It contains the default functionality required by InterChange.
 You can access the login page by navigating to /Login
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image1.png)
 
 ## Areas (MVC Concept)
 When using the Content App SDK, your Content App essentially is an ‘Area’ inside of an MVC application. Both the Harness and InterChange interact with your Content App through this technology. [To read more about Areas, visit the following MSDN link](https://msdn.microsoft.com/en-us/library/ee671793(v=vs.100).aspx).
@@ -85,7 +85,7 @@ UserSettings.Add(new CustomSettingsField() { Name = "SDK FIELD 1", HelpText = "S
 UserSettings.Add(new CustomSettingsField() { Name = "SDK FIELD 2", HelpText = "SDK HELP TEXT 2", Value = "SDK HARNESS 2" });
 UserSettings.Add(new CustomSettingsField() { Name = "SDK FIELD 3", HelpText = "SDK HELP TEXT 3", Value = "SDK HARNESS 3" });
 ```
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image2.png)
 
 ### Navigation
 Navigation is a Generic List of Links that will show in the Left hand navigation pane. This exposes a way for you to provide navigation around your application. InterChange and the Harness will automatically bind this data.
@@ -278,12 +278,12 @@ if (currentApp != null)
 ViewBag.ShowListingHeaderOptions = true;
 ```
 Enables the following button
-<insert image here>
+![image 3](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image3.png)
 ```c#
 ViewBag.ShowItemHeaderOptions = true;
 ```
 Enables the following buttons
-<insert image here>
+![image 4](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image4.png)
 You can bind to the Add New button using the following
 ```javascript
 $(document).ready(function () {
