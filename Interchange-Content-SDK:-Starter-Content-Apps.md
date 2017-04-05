@@ -26,3 +26,29 @@ Namespace of class inheriting from IContentApp should match your Controllers
 8. If you have server access, verify your Area folder shows up under webroot\Areas
 9. Verify that your DLL has been extracted into webroot\target directory
 
+<insert image here>
+<insert image here>
+<insert image here>
+
+### Extraction Details
+#### Temp path configuration
+In the file interchange.settings.config
+Default Value: C:\temp
+```xml
+<add key="akumina:tempuploadpath " value="C:\adifferentpathhere " />
+```
+
+#### Directories affected during Extraction
+1. Temp path directory (**C:\temp**)
+2. Webroot\Areas
+3. Webroot\target
+4. Webroot\target\temp (this is the shadow directory for \target, files will get deleted and re-copied here during app startup)
+
+## Enabling/Disabling your Content App
+1. Log into Interchange
+2. Click on Admin Tab
+3. Choose **Contet App Type Registration**
+4. You should see your new Content App Type in the list with a checkbox next to it
+5. Simply check the box to enable the app and click on **Save** or **Save & Exit**
+
+<insert image here>
