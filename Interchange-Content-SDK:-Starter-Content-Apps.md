@@ -4,13 +4,16 @@ Digital Workplace 3.3.0.0 and later
 # Starter Content Apps
 ## Simple Content App
 The Simple Content App is a very basic 1-Controller, 1-View ‘Hello World’ style app that shows you the basics for creating your first Content App.
-<insert image here>
-<insert image here>
+![image 5](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image5.png)
+
+![image 6](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image6.png)
 
 ## Standard Content App
 The Standard Content App is most likely the default use for many of your Content Apps. It provides Listing, Editing, Adding and Updating List Items. It allows you to completely change the UI around editing a List / List Item.
-<insert image here>
-<insert image here>
+
+![image 7](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image7.png)
+
+![image 8](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image8.png)
 
 # Adding You Content App to Interchange
 ## Content App Packaging
@@ -26,9 +29,11 @@ Namespace of class inheriting from IContentApp should match your Controllers
 8. If you have server access, verify your Area folder shows up under webroot\Areas
 9. Verify that your DLL has been extracted into webroot\target directory
 
-<insert image here>
-<insert image here>
-<insert image here>
+![image 9](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image9.png)
+
+![image 10](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image10.png)
+
+![image 11](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image11.png)
 
 ### Extraction Details
 #### Temp path configuration
@@ -51,4 +56,4 @@ Default Value: C:\temp
 4. You should see your new Content App Type in the list with a checkbox next to it
 5. Simply check the box to enable the app and click on **Save** or **Save & Exit**
 
-<insert image here>
+![image 12](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image12.png)
