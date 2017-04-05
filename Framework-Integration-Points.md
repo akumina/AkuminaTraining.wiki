@@ -21,5 +21,6 @@ Use the following table to help guide your training in the Akumina Framework.
 |Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: [Modifying a Digital Workplace Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)|
 |Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See: [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)|
 |CAML Query Helper| You want to create a custom query to retrieve list items for your widget. | Use the JSOM API helper Akumina.Digispace.Data.Sharepoint.GetList. [See CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)|
+|Interchange SDK| You want to create a custom content app for Interchange. | Use the Interchange SDK  See: [Interchange SDK Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Starter-Content-Apps)|
 
 
