@@ -1,16 +1,16 @@
 ## Applies to 
 Digital Workplace 3.3.0.0
 
-## Main Components of the SDK
-### The SDK Harness
+# Main Components of the SDK
+## The SDK Harness
 This provides a mini-MVC application that provides the authentication and debugging environment to build your application. It contains the default functionality required by InterChange.
 You can access the login page by navigating to /Login
 <insert image here>
 
-### Areas (MVC Concept)
+## Areas (MVC Concept)
 When using the Content App SDK, your Content App essentially is an ‘Area’ inside of an MVC application. Both the Harness and InterChange interact with your Content App through this technology. [To read more about Areas, visit the following MSDN link](https://msdn.microsoft.com/en-us/library/ee671793(v=vs.100).aspx).
 
-### IContentApp Interface
+## IContentApp Interface
 This interface is the main interface used by InterChange in order to register your Content App for use. It also exposes functionality from the Harness to abstract crucial functionality from the core framework.
 ```c#
 namespace Akumina.Interchange.Core.Interfaces
@@ -273,3 +273,43 @@ if (currentApp != null)
 	RouteTable.Routes.MapRoute("Default", currentApp.Type + "/{id}", new { controller = "Home", action = "Index" }).DataTokens.Add("area", currentApp.Type);
 }
 ```
+### ViewBag
+```c#
+ViewBag.ShowListingHeaderOptions = true;
+```
+Enables the following button
+<insert image here>
+```c#
+ViewBag.ShowItemHeaderOptions = true;
+```
+Enables the following buttons
+<insert image here>
+You can bind to the Add New button using the following
+```javascript
+$(document).ready(function () {
+	$(".ak-btn-save").click(function (event) {
+		var action = $(event.target).text();
+		$("#action").val(action);
+		$("#formSave").submit();
+		event.preventDefault();
+	});
+	
+	$(".ak-btn-publish").click(function (event) {
+		var action = $(event.target).text();
+		$("#action").val(action);
+		$("#formSave").submit();
+		event.preventDefault();
+	});
+});
+```
+### Sample Service Code (using the IContentAppService)
+Here is an example of using ContentApp property when Inherting from IContentAppController
+```c#
+//get 1st page of items, 20 items per page
+CamlQueryResponse<List<Item>> response = ContentApp.Service.GetList(new Paging() { PageIndex = 1, PageSize = 20 });
+//get current user
+MappingUser map = ContentApp.Service.GetCurrentUser();
+//convert response using ConverterSrervice
+ViewBag.Items = new ConverterService().ConvertListingItems(response.RelevantResults);
+```
+
