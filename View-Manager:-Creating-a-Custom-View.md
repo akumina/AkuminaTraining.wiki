@@ -8,10 +8,10 @@ A View an html file that is the front end of the [Akumina Widget Framework](http
 The View Manager App within Interchange allows users to easily manage and edit the markup of existing views. Views in the View Manager are available to be utilized by widgets.
 
 To access the View Manager App we can find it within the Management Apps tab in Interchange.
-[image 1](https://akumina.azureedge.net/wiki/training/images/view_manager/image1.png)
+![image 1](https://akumina.azureedge.net/wiki/training/images/view_manager/image1.png)
 
 To edit a view is as simple as navigating to the its location within the folder tree in the left pane.
-[image 2](https://akumina.azureedge.net/wiki/training/images/view_manager/image2.png)
+![image 2](https://akumina.azureedge.net/wiki/training/images/view_manager/image2.png)
 
 
 It is a simple matter to upload a new custom view to the View Manager.
@@ -30,15 +30,15 @@ Save the file as **MyFirstView.html**
 ## View Manager
 ### Uploading your View
 Navigate to the View Manager App. Click **+ Add New**
-[image 3](https://akumina.azureedge.net/wiki/training/images/view_manager/image3.png)
+![image 3](https://akumina.azureedge.net/wiki/training/images/view_manager/image3.png)
 Click **Choose File**. Navigate to **MyFirstView.html** and click **Open**
-[image 4](https://akumina.azureedge.net/wiki/training/images/view_manager/image4.png)
+![image 4](https://akumina.azureedge.net/wiki/training/images/view_manager/image4.png)
 In the left pane, click on the folder you want your view to be saved to. We will save it to **DigitalWorkplace/Content/Templates/**
-[image 5](https://akumina.azureedge.net/wiki/training/images/view_manager/image5.png)
+![image 5](https://akumina.azureedge.net/wiki/training/images/view_manager/image5.png)
 Click **Save**
-[image 6](https://akumina.azureedge.net/wiki/training/images/view_manager/image6.png)
+![image 6](https://akumina.azureedge.net/wiki/training/images/view_manager/image6.png)
 ### Selecting your View
 In the left pane of the View Manager, navigate down the folder tree to **DigitalWorkplace/Content/Templates/**. Select **MyFirstView.html**. The html of our custom view will now appear in the **Edit** Panel and the direct link to it will appear in the **Template Path** panel.
-[image 7](https://akumina.azureedge.net/wiki/training/images/view_manager/image7.png)
+![image 7](https://akumina.azureedge.net/wiki/training/images/view_manager/image7.png)
 Your view is now editable within the View Manager and accessible to Akumina Widgets.
 
