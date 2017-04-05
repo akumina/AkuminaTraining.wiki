@@ -1,5 +1,5 @@
 ## Applies to 
-Digital Workplace 3.3.0.0
+Digital Workplace 3.3.0.0 and later
 
 # Main Components of the SDK
 ## The SDK Harness
