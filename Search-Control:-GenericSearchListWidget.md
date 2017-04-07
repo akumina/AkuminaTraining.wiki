@@ -92,10 +92,10 @@ TBD - Review GenerSearchListWidget
 ```
 
 ## Widget Manager - Widget Definition
-As this is a GLC widget we will be editing the GenericList widget within the Widget Manager.
-![image 3](https://akumina.azureedge.net/wiki/training/images/glc/image3.png)
-We will only be adding our new views to the WidgetViews section
-![image 4](https://akumina.azureedge.net/wiki/training/images/glc/image4.png)
+As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager
+<insert image here>
+We will only be adding our new view to the WidgetViews section
+<insert image here
 
 ### WidgetViews
 
