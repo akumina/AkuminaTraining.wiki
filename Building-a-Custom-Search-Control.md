@@ -17,92 +17,12 @@ In this	page we will go through examples of using the Digital Workplace widget f
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 2. Step 2, rest TBD
 
-## Widget Definition
+## Widget Definition - Needed? GenericSearchListWidget Def already exists
 ```Javascript
 
-if ((typeof Akumina.AddIn.HelloWorldWidget) === 'undefined') {
-    Akumina.AddIn.HelloWorldWidget = function () {
-        var _cur = this;
-        this.GetPropertyValue = function (requestIn, key, defaultValue) {
-            var propertyValue = "";
-            for (var prop in requestIn) {
-                if (key.toLowerCase() == prop.toLowerCase()) {
-                    propertyValue = requestIn[prop];
-                    break;
-                }
-            }
-            return (propertyValue == undefined || propertyValue.toString().trim() == "") ? defaultValue : propertyValue;
-        };
-        this.SetDefaultsProperties = function (requestIn) {
-            var requestOut = requestIn
-            requestOut.SenderId = _cur.GetPropertyValue(requestIn, "id", "");
-            requestOut.DisplayTemplateUrl = _cur.GetPropertyValue(requestIn,
-            "displaytemplateurl", "");
-            requestOut.Test = _cur.GetPropertyValue(requestIn, "test", "");
-            return requestOut;
-        };
-        //"Init" is the main function called from the framework, everything else is specific to this widget
-        this.Init = function (HelloWorldRequest) {
-            _cur.HelloWorldRequest = _cur.SetDefaultsProperties(HelloWorldRequest);
-            _cur.HelloWorldRequest.EditMode = Akumina.AddIn.Utilities.getEditMode();
-            //Widget Framework
-            var widgetName = "HelloWorld";
-            Akumina.Digispace.WidgetPropertyViews.AddViewForProperty(widgetName,"DisplayTemplateUrl", "TemplatePicker");
-           
-           _cur.Prerender();
-        };
-        this.Prerender = function () {
-            var targetDiv = this.HelloWorldRequest.SenderId;
-            $("#" + targetDiv).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
-            //subscribe to loader completed event, this is fired at the end of the DWP page lifecycle
-            Akumina.Digispace.AppPart.Eventing.Subscribe('/loader/completed/', _cur.Render);
-            //subscribe to refresh event, called by Widget Manager on DWP
-            Akumina.Digispace.AppPart.Eventing.Subscribe('/widget/updated/', _cur.RefreshWidget);
-        };
-        this.Render = function () {
-            var data = {}
-            data.Test = _cur.HelloWorldRequest.Test;
-            if (!_cur.HelloWorldRequest.EditMode) {
-                _cur.BindTemplate(_cur.HelloWorldRequest.DisplayTemplateUrl, data, _cur.HelloWorldRequest.SenderId);
-            }
-        };
-        this.RefreshWidget = function (newProps) {
-            if (newProps["id"] == _cur.HelloWorldRequest.SenderId) {
-                _cur.HelloWorldRequest = _cur.SetDefaultsProperties(newProps);
-                _cur.Render();
-            }
-        };
-        this.BindTemplate = function (templateUri, data, targetDiv) {
-            new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
-                $("#" + targetDiv).html(html);
-            });
-        };
-    }
-}
-
 ```
-### if ((typeofAkumina.AddIn.HelloWorldWidget) === 'undefined')
-We define the widget name with this line. Naming will follow the convention of **Akumina.AddIn**.<WidgetName>
 
-### this.GetPropertyValue
-Helper method to get properties
-
-### this.SetDefaultProperties
-We set the default values to properties if nothing is passed in for them.
-
-### this.Init
-this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
-
-### this.Prerender
-this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
-
-### this.Render
-this.Render gets the data and the template
-
-### this.RefreshWidget
-this.RefreshWidget resets the properties and calls this.Render
-
-## Templates
+## Template
 
 #### helloworld1.html
 ```html
