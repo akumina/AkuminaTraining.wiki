@@ -1,27 +1,21 @@
-## Overview
+## Applies to
+Digital Workplace 3.3.0.0 and later
 
+## Overview
 In this	page we will go through examples of using the Digital Workplace widget framework to build a Custom Widget. A Custom Widget is needed when we want to utilize data that is not stored within a SharePoint list on your Digital Workplace site. When building a Custom Widget you will need to create the following elements:
 
 * The Widget Definition
 * The Widget Instance
 * The View Template
 
-# Hello World Widget
+# TBD - Name of Custom Search Widget Example
 
 ## Screenshot
-![image 1](https://akumina.azureedge.net/wiki/training/images/custom_widget/image1.png)
+<insert image here>
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-2. Paste the Widget Definition within digitalworkplace.custom.js
-3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-4. In the Management Apps tab of Interchange, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (helloworld1.html). Click “Save”. Repeat for helloworld2.html.
-5. In the Management Apps tab of Interchange, click on the Widget Manager app. Then click on Add Widget. Create your widget with the values in the Widget Manager – Widget Definition section. Click Save & Exit
-6. In the Manage Widgets window, find HelloWorld and click its ‘View Widget Definitions’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
-7. Copy the Widget Snippet of your Widget Instance.
-8. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
-9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-10. Refresh the page. You will see your Hello World Widget
+2. Step 2, rest TBD
 
 ## Widget Definition
 ```Javascript
