@@ -17,7 +17,10 @@ The Standard Content App is most likely the default use for many of your Content
 
 # Adding You Content App to Interchange
 ## Content App Packaging
-Namespace of class inheriting from IContentApp should match your Controllers
+Namespace of class inheriting from IContentApp should match your Controllers. Build the solution. A Zip file will be created from the build. This is will be uploaded to InterChange to integrate your Content App.
+
+![image 13](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image13.png)
+
 ## Uploading Your Content App Package
 1. Log into Interchange
 2. Click on Admin Tab
