@@ -17,6 +17,7 @@ TBD - Review GenerSearchListWidget
 ## Template
 
 #### CustomResults.html
+```html
 
 <div class="large-3 medium-3 small-12 columns ak-side-col">
     <div class="ak-interAction">
