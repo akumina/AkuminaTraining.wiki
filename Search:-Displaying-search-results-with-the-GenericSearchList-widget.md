@@ -180,5 +180,5 @@ Checked
 ![image 11](https://akumina.azureedge.net/wiki/training/images/glc/image11.png)
 ![image 12](https://akumina.azureedge.net/wiki/training/images/glc/image12.png)
 
-
-
+## See Also
+* [Search: Digital Workplace strategy](https://github.com/akumina/AkuminaTraining/wiki/Search:-Digital-Workplace-strategy)
