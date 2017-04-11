@@ -29,14 +29,13 @@ Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish
 Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
 ![custom 1](https://akumina.azureedge.net/wiki/training/images/theme/custom1.png)
 
-Within InterChange, navigate to your Rail_AK content app (if this is not on your content apps tab, add it via the Settings Gear > Content Apps). 
-![rail 3](https://akumina.azureedge.net/wiki/training/images/theme/rail3.png)
+#### Rail Manager
+Within InterChange, navigate to the Rail Manager under the Management Apps Tab). 
+![rail 7](https://akumina.azureedge.net/wiki/training/images/theme/rail7.png)
 
-Edit the item called MY COLLEAGUES
-![rail 4](https://akumina.azureedge.net/wiki/training/images/theme/rail4.png)
+Select the Rail Item **{rail.mycolleagues}** from the Rail Items dropdown. Change the value of Icon to **fa fa-hand-spock-o**. Click publish.
 
-Change the value of Icon to **fa fa-hand-spock-o**. Click publish.
-![rail 5](https://akumina.azureedge.net/wiki/training/images/theme/rail5.png)
+![rail 8](https://akumina.azureedge.net/wiki/training/images/theme/rail8.png)
 
 Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 Refresh the page. You will see your new rail icon.
