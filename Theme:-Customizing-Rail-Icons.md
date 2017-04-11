@@ -2,10 +2,10 @@
 Digital Workplace 3.3.0.0 and up
 
 ## Overview
-The Digital Workplace Rail uses font awesome icons. The full selection of font awesome icons can be found here. We can change the icon being used by editing list items of Rail_AK within InterChange. The font awesome icons that are available for use out of the box are specified within our theme css file. It is a simple matter to add new ones
+The Digital Workplace Rail icons use a library called font awesome. The full selection of font awesome icons can be found at their site, which is located at [add url[]. We can change the icon being used via the Rail Manager within the InterChange app manager. The font awesome icons that are available for use out of the box are specified within our theme css files. We can change or add in new icons as needed via simple process.
 
 ## Walkthrough
-In the following example we will add an item that is not out of the box to orange.css as change the My Colleagues Rail Item to it.
+In the following example we will change the My Colleagues Rail icon.
 
 ![rail 1](https://akumina.azureedge.net/wiki/training/images/theme/rail1.png)
 
