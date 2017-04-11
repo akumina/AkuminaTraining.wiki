@@ -29,7 +29,7 @@ With the search data in this list, we use managed properties on the PageDataSite
 ## Digital Workplace Search
 To find documents and pages, it is necessary to use both the traditional SharePoint search for documents, as well as searching the PageData_AK list for page content. Then we can apply a scope to the same. The relation ship is shown in the diagram below.
 
-[TODO: image of venn diagram]
+![search results](https://akumina.azureedge.net/wiki/training/images/search/Search%20Results.jpg)
 
 The result of these three clauses yeilds us the search results to be shown.
 
