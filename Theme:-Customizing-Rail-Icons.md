@@ -2,7 +2,7 @@
 Digital Workplace 3.3.0.0 and up
 
 ## Overview
-The Digital Workplace Rail icons use a library called font awesome. The full selection of font awesome icons can be found at their site, which is located at [here](http://fontawesome.io/icons/). We can change the icon being used via the Rail Manager within the InterChange app manager. The font awesome icons that are available for use out of the box are specified within our theme css files. We can change or add in new icons as needed via simple process.
+The Digital Workplace Rail icons use a library called font awesome. The full selection of font awesome icons can be found at their site, which is located at [here](http://fontawesome.io/icons/). We can change the icon that is used via the Rail Manager within the InterChange app manager. The font awesome icons that are available for use out of the box are specified within our theme css files. We can change or add in new icons as needed via simple process.
 
 ## Walkthrough
 In our example we will change the My Colleagues Rail icon.
