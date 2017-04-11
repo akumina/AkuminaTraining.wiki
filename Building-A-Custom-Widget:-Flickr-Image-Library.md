@@ -1,6 +1,6 @@
 # Custom Widget - Flickr Image Library
 ## Screenshot
-<insert image here>
+![image 20](https://akumina.azureedge.net/wiki/training/images/custom_widget/image20.png)
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -184,7 +184,7 @@ Create a file called FlickrGallery.html and paste the markup below within
 ```
 
 ## Widget Manager - Widget Definition
-<insert image here>
+![image 21](https://akumina.azureedge.net/wiki/training/images/custom_widget/image21.png)
 
 ### WidgetName
 Flickr
@@ -216,7 +216,7 @@ View 1
 /Style Library/DigitalWorkplace/Content/Templates/FlickrGallery.html
 
 ## Widget Manager - Widget Instance
-<insert image here>
+![image 22](https://akumina.azureedge.net/wiki/training/images/custom_widget/image22.png)
 
 ### Title
 Flickr 1
@@ -232,9 +232,10 @@ Checked
 Selected
 
 ## Widget Manager - Widget Snippet
-<insert image here>
+![image 23](https://akumina.azureedge.net/wiki/training/images/custom_widget/image23.png)
 
 ## Widget Manager - Change the Property Value
 In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your FlickrWidget to bring up the Widget Manager. Change the tags value to havanese. Click Update.
-<insert image here>
-<insert image here>
+
+![image 24](https://akumina.azureedge.net/wiki/training/images/custom_widget/image24.png)
+![image 25](https://akumina.azureedge.net/wiki/training/images/custom_widget/image25.png)
