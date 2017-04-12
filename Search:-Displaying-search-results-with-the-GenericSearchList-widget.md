@@ -7,7 +7,7 @@ In this document we will go through an example of using the Generic Search List 
 * The Template, which displays the data
 
 ## Screenshot
-IMAGE: DocumentSearch.png
+![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
