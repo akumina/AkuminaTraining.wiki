@@ -24,11 +24,7 @@ This yields the query
 <View><ViewFields><FieldRef Name="F1"/></ViewFields><Query><Where><Eq><FieldRef Name="Title"/><Value Type="Text">Featured In the News_Company Awards</Value></Eq></Where><OrderBy></OrderBy></Query><RowLimit>5</RowLimit></View>
 ```
 
-# Example 2: Query by date
-TBD
-
-
-# Example 3: End to end using SharePoint JSOM
+# Example 2: End to end using SharePoint JSOM
 Here we will insert a CAML query built buy the Akumina.CamlQueryBuilder into a SharePoint JSOM function accessing a list. The original example can be found at https://msdn.microsoft.com/en-us/library/office/hh185007(v=office.14).aspx
 ```javascript 
 function retrieveListItems() {
