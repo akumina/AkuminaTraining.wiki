@@ -202,7 +202,8 @@ tags
 
 ##### Property Value
 cat
-Property Type
+
+##### Property Type
 Text
 
 ### Widget Views
