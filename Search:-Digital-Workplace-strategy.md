@@ -31,7 +31,7 @@ To find documents and pages, it is necessary to use both the traditional SharePo
 
 ![search results](https://akumina.azureedge.net/wiki/training/images/search/Search%20Results.jpg)
 
-The result of these three clauses yeilds us the search results to be shown.
+The result of these three clauses yields us the search results to be shown.
 
 ## Digital Workplace Scopes
 Our search uses 2 scopes, denoting the breadth of what structures the search should look in. These attach specific conditions to the typeahead.
