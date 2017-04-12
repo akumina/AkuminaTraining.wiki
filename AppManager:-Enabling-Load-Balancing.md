@@ -13,14 +13,14 @@ The list **SettingsAK** must exist on every Parent Site Collection that will be 
 
 1. Column Name = **SiteId**, Column Type = **Single line of text**, Maximum number of Characters = **36**
 2. Column Name = **Value**, Column Type = **Multiple lines of text**, Type of Text = **Plain text**
-<insert image here>
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/appmanager/image1.png)
+![image 2](https://akumina.azureedge.net/wiki/training/images/appmanager/image2.png)
 
 ### Step 2: Update the Configuration File Settings
 Access the **unity.dss.config** file in the AppManager installation location and make the following changes.  This will instruct the AppManager to look for the DssConfig information from the SettingsAK list instead of the dss.config physical file.
 
 For all future AppManager updates, verify the unity.dss.config is set as seen below:
-<insert image here>
+![image 3](https://akumina.azureedge.net/wiki/training/images/appmanager/image3.png)
 
 Repeat this step on each server that the AppManager is installed on for load balancing.
 
@@ -28,7 +28,7 @@ Repeat this step on each server that the AppManager is installed on for load bal
 Recycle the application (using IIS) so that the changes take effect in AppManager. 
 
 ### Step 4: Set Global Settings in the AppManager
-In the AppManager, Navigate to Settings <insert image here>  and Edit the Global Settings.
+In the AppManager, Navigate to Settings ![image 4](https://akumina.azureedge.net/wiki/training/images/appmanager/image4.png)  and Edit the Global Settings.
 * Set the **Site Address** to the appropriate parent site collection
 * Set **Administrator Group** Permissions
 * Set **Reporting Access Group** Permissions
