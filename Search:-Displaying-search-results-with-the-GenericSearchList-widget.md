@@ -23,6 +23,16 @@ In this document we will go through an example of using the Generic Search List 
 11. Refresh the page. You will see your document search displayed.
 
 
+## Callback
+```javascript
+function DocumentSearchCallback(data) {    
+    for (var i = 0; i < data.Items.length; i++) {
+	
+        
+    }
+    return data;
+}
+```
 ## Template
 
 #### CustomResults.html
