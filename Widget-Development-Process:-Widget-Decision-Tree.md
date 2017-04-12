@@ -9,5 +9,4 @@ To help guide our approach, we will need to ask the following questions:
 ![widget decision tree](https://akumina.azureedge.net/wiki/training/images/design_overview/image1.png)
 
 # See Also
-* For use cases on each step in the tree, see **Widget Development Process: Widget Design Use Cases**
-at https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases
+* For use cases on each step in the tree, see [Widget Development Process: Widget Design Use Cases](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases)
