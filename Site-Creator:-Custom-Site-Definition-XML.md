@@ -22,7 +22,7 @@ We nest the fields we are assigning to the content type within the FieldRefs tag
 We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. Below is a sample Lists.xml file
 ```xml
 <lists>
-	<list name="SampleList_AK" templateID="104" contentType=”Akumina Sample Type” Enforce="TRUE" noCrawl="TRUE">
+	<list name="SampleList_AK" templateID="104" contentType="Akumina Sample Type" Enforce="TRUE" noCrawl="TRUE">
 		<Field Name="Start_x0020_Date"  DisplayName="Start Date" Type="DateTime" Required="TRUE">
 			<Default>[today]</Default>
 		</Field>
@@ -43,7 +43,7 @@ We define the lists we want added to the site in the Lists.xml file within the L
 ```
 In the sample we define one list. Within the list tag, the name attribute is the name of the SharePoint list to be created. The templateID property value is the list template used, in this case it is an announcement list (104). All list ids can be found at https://msdn.microsoft.com/en-us/library/microsoft.sharepoint.splisttemplatetype.aspx. The contentType attribute specifies the content type the list inherits from. If the list has a content type, it add the content type’s columns to the list. The Enforce attribute determines whether or not the Title field within the list must have unique values. The noCrawl attribute sets the NoCrawl property of the list.
 ```xml
-<list name="SampleList_AK" templateID="104" contentType=”Akumina Sample Type” Enforce="TRUE" noCrawl="TRUE">
+<list name="SampleList_AK" templateID="104" contentType="Akumina Sample Type" Enforce="TRUE" noCrawl="TRUE">
 ```
 When we define fields we have multiple attributes to take into account. The Name attribute is what the field will be referred to internally, we will use the Name when adding data to the field. The DisplayName attribute is the name of the field will be in the List View. The Type attribute is the datatype of the field. The Required attribute is whether or not the field requires data when a new list item is created. A default value can be assigned to the field by included the <Default> tag. All list attributes can be found at https://msdn.microsoft.com/en-us/library/office/aa979575.aspx.
 
