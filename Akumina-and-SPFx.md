@@ -1,3 +1,3 @@
-I have titled this page Akumina AND the SPFx because I don't want you to think that Akumina is competing with the SPFx framework, that is just not the case.
+We have titled this page Akumina AND the SPFx because we don't want you to think that Akumina is competing with the SPFx framework, that is just not the case.
 
 Microsoft and what they have created with the SPFx framework is esentially a vital piece of the development / deployment process for working with and creating new Client Side Add-Ins for use on Modern and soon be Class pages within Sharepoint.  Their framework serves the purpose well and meets the goals of THEIR audience / customer base.  It was meant for Sharepoint Developers who have 
