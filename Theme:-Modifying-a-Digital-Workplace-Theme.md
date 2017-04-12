@@ -2,7 +2,7 @@
 Digital Workplace 3.3.0.0 and above
 
 ## Overview
-The Digital Workplace framework is includes a number of theme css files, which determine the color of most elements within the site. Modifying the theme of a site is a simple matter of modifying a the theme.css file.
+The Digital Workplace framework includes a number of theme css files, which determine the color of most elements within the site. Modifying the theme of a site is a simple matter of modifying the corresponding theme CSS file.
 
 ## Walkthrough
 In the following example we will modify the theme of a Digital Workplace Site.
@@ -16,7 +16,7 @@ First, we need to determine what theme file the site is using. We will need to n
 Next, we will navigate to Style Library/DigitalWorkplace/CSS/themes and download orange.css
 ![color 3](https://akumina.azureedge.net/wiki/training/images/theme/color3.png)
 
-Next, open orange.css in an editor and replace the .ak-header block with the following. Then save your file as **custom.css**. Any custom theme changes must be placed in the custom.css file.
+Next, open orange.css in an editor and replace the .ak-header block with the following. Then save your file as **custom.css**. Any custom theme changes should be placed in the custom.css file, as that is an upgrade friendly file.
 ```css
 .ak-header {
   background: #000000;
@@ -29,5 +29,5 @@ Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish
 Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
 ![custom 1](https://akumina.azureedge.net/wiki/training/images/theme/custom1.png)
 
-Navigate back to your home page and press CTRL + F5. Your customized theme will show.
+Navigate back to your home page and press CTRL + F5, which will refresh and clear the cache at the same time. Your customized theme will show.
 ![color 4](https://akumina.azureedge.net/wiki/training/images/theme/color4.png)
