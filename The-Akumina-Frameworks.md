@@ -38,6 +38,7 @@ This way the designer and ‘developer’ can work indepently against the same M
 In its basic form a callback is a well known function of Javascript, it allows a method to be passed in as an input parameter to another method. A callback in the DWP framework allows the developer to manipulate the raw Data Model and convert it to a UI Model. Think of the Data Model as being how you store the data, and the UI model as how you present the data.
 
 * Widgets – incorporate or package up your view / callbacks
+* UserContext mapping and Personalization
 
 * Page Lifecycle and Loader
 
@@ -48,3 +49,5 @@ happening on the page without waiting for all of the assets on the page to be lo
 * Built-in Eventing
 
 * CAML Query builder
+
+
