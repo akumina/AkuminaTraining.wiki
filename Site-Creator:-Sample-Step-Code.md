@@ -1,8 +1,8 @@
 # Sample Step Code
-Here are some samples
+This provides an example step for the Site Creator.
 
 ## SampleService.cs
-We will utilize SampleService as the backend for our Sample Steps
+We will utilize **SampleService** as the service for our Sample Steps
 ```c#
 using System;
 using System.Collections.Generic;
