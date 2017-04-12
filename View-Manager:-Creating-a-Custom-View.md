@@ -2,7 +2,7 @@
 Digital Workplace 3.3.0.0 and later
 
 ## What is a View?
-A View an html file that is the front end of the [Akumina Widget Framework](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Framework). View html files utilize **{{Mustache}}** to display values from Akumina Widgets. Understanding how to leverage the View Manager to upload your own views is crucial to developing custom solutions within the Akumina Widget Framework.
+A view is an html file that provides the markup for a widget. These are used on the front end of the [Akumina Widget Framework](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Framework). View html files utilize **Mustache JS**,  a logic-less template system, to display values from widgets. Understanding how to leverage the View Manager to upload your own views is crucial to developing custom solutions within the Widget Framework.
 
 ## View Manager
 The View Manager App within Interchange allows users to easily manage and edit the markup of existing views. Views in the View Manager are available to be utilized by widgets.
