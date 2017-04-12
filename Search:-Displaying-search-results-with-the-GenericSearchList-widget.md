@@ -38,6 +38,8 @@ The second section restricts our query to documents.
     (FileExtension:doc OR FileExtension:docx OR FileExtension:xls OR FileExtension:xlsx OR FileExtension:ppt OR FileExtension:pptx OR FileExtension:pdf) (IsDocument:"True" OR contentclass:"STS_ListItem")
 
 ## Callback
+Our callback is a javascript function that is passed the data model from the query. We can then extract properties or otherwise change the model, before it is bound to the view.
+
 ```javascript
 function DocumentSearchCallback(data) {    
     for (var i = 0; i < data.Items.length; i++) {
