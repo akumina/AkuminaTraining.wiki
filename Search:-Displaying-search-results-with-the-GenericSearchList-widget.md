@@ -23,6 +23,19 @@ In this document we will go through an example of using the Generic Search List 
 11. Refresh the page. You will see your document search displayed.
 
 
+## Query
+The query we will be using is the following:
+
+     SPSiteURL:{SiteCollection} (FileExtension:doc OR FileExtension:docx OR FileExtension:xls OR FileExtension:xlsx OR FileExtension:ppt OR FileExtension:pptx OR FileExtension:pdf) (IsDocument:"True" OR contentclass:"STS_ListItem")
+
+Our first section denotes the scope of the search, namely to the local site collection.
+
+    SPSiteURL:{SiteCollection}
+
+The second section restricts our query to documents.
+
+    (FileExtension:doc OR FileExtension:docx OR FileExtension:xls OR FileExtension:xlsx OR FileExtension:ppt OR FileExtension:pptx OR FileExtension:pdf) (IsDocument:"True" OR contentclass:"STS_ListItem")
+
 ## Callback
 ```javascript
 function DocumentSearchCallback(data) {    
@@ -81,6 +94,8 @@ We will only be adding our new view to the WidgetViews section
 | DocumentSearch|/Style Library/DigitalWorkplace/Content/Templates/Search/DocumentSearch.html |
 
 ## Widget Manager - Widget Instance
+We will create a new widget instance, using the following properties.
+
 ![GenericSearchList instance](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance.png)
 
 | Property Name | Property Value| 
