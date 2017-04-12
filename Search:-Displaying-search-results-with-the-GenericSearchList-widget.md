@@ -2,16 +2,15 @@
 Digital Workplace 3.4.0.0 and later
 
 ## Overview
-In this document we will go through an example of using the Generic Search List Widget (GLC) to display search results. The widget utilizes data that is stored inside the SharePoint search, which comes from SharePoint lists on your Digital Workplace site. The Widget Definition is already predefined within our framework so the only elements you will need to create are:
-* The SharePoint List, which stores the data
-* The Callback, which retrieves the data
+In this document we will go through an example of using the Generic Search List Widget (GLC) to display search results. The widget utilizes data that is stored inside the SharePoint search index. The Widget Definition is already predefined within our framework so the only elements you will need to create are:
+* The Callback, which modifies the model
 * The Template, which displays the data
 
 ## Screenshot
 <insert image here>
 
 ## How to Deploy
-1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
 2. Step 2, rest TBD
 
 
