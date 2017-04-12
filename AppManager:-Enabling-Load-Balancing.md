@@ -14,6 +14,7 @@ The list **SettingsAK** must exist on every Parent Site Collection that will be 
 1. Column Name = **SiteId**, Column Type = **Single line of text**, Maximum number of Characters = **36**
 2. Column Name = **Value**, Column Type = **Multiple lines of text**, Type of Text = **Plain text**
 <insert image here>
+<insert image here>
 
 ### Step 2: Update the Configuration File Settings
 Access the **unity.dss.config** file in the AppManager installation location and make the following changes.  This will instruct the AppManager to look for the DssConfig information from the SettingsAK list instead of the dss.config physical file.
