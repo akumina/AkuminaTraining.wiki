@@ -2,7 +2,7 @@
 Digital Workplace 3.4.0.0 and above
 
 ## Overview
-Akumina Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. Akumina Interchange has the powerful People Directory Sync app, an Interchange Management App which enables an administrator to determine the set of Users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
+The Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. The Interchange App Manager has the powerful People Directory Sync app, a management app which enables an administrator to determine the set of users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
 ![image 0](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image0.png)
 
 
@@ -164,6 +164,7 @@ Copy and paste the xml snippet from [the section above](https://github.com/akumi
 
 ### Creating your Custom People Fetcher dll
 Create a new blank solution called **CustomPeopleFetcher** within Visual Studio. Within your new solution, add a new C# Class Library project called **CustomPeopleFetcher**. Within the project add a new C# class called **CustomPeopleFetcher.cs** and paste the c# code snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/#retrieving-users-from-a-custom-data-source). Ensure your project has the references highlighted below.
+
 ![image 3](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image3.png)
 
 Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\CustomPeopleFetcher\CustomPeopleFetcher\bin\Debug**. You will see your **CustomPeopleFetcher.dll** file.
