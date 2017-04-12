@@ -12,7 +12,7 @@ In the WidgetProperties Panel, find the callbacktype property. Type in customdat
 ### dataloadproperties
 Within the WidgetProperties Panel there is a property called dataloadproperties. Here we can define custom properties to pass to our customdataload callback. This is crucial in customizing the data retrieval of the callback. Custom properties and their respective values should be defined in the following fashion:
 ```html
-{‘<PropertyName1>’:’<Value>’,’<PropertyName2>’:’<Value>’,…,‘<PropertyNameX>’:’<Value>’}
+{'<PropertyName1>':'<Value>','<PropertyName2>':'<Value>',…,'<PropertyNameX>':'<Value>'}
 ```
 ![image 4](https://akumina.azureedge.net/wiki/training/images/customdataload/image4.png)
 
