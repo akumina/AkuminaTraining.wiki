@@ -108,11 +108,11 @@ namespace SiteProvisioning.SampleSite
 
 		public override string Javascript
 		{
-			get { return “”; }
+			get { return ""; }
 		}
 		public override string FriendlyName
 		{
-			get { return “Example Site”; }
+			get { return "Example Site"; }
 		}
 
         public override List<ISiteProvisionerStep> Steps
@@ -145,7 +145,7 @@ Once you integrate your custom site definition with the Digital Workplace Deploy
 For this example we will reuse the SampleService.cs class from the previous example.
 
 ### SampleStepWithUserInputs.cs (Step)
-Our new step will utilize a “Title” field for user input
+Our new step will utilize a "Title" field for user input
 ```c#
 using Akumina.SiteProvisioning.Common.Models;
 using Akumina.SiteProvisioning.Core;
