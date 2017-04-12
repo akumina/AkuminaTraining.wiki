@@ -6,5 +6,18 @@ There are also other advantages to using the Akumina Framework ontop of Sharepoi
 
 Here is a short list of advantages that the Akumina Framework provides NOT found within SPFx natively.
 
-
+* A framework built on top of the Sharepoint page that uses an HTML snippet (for properties), a Javascript Callback (for Business Logic), and an HTML template (for presentation)
+* Generic listing and display widgets for quick retrieval and presentation of Sharepoint data
+* 16 Prebuilt controls
+* Document Management
+* An advanced 'Context'
+* * Configuration and User Contexts are available for accessing user data
+* Caching Layer – an out of the box caching layer utilizing lscache
+* A data presentation/view framework built on top of Handlebars– this provides a tokenization like experience to present Sharepoint data with HTML markup 
+* Control property editing WITHOUT editing the page (our next release) - currently if you want to add an addin to the page or change its properties you have to edit the entire PAGE.
+* Out of the box Graph integration with easy access to the Graph APIs
+* A widget framework for quickly rebuilding and reusing widgets built with the DWP
+* A dashboard framework for the dragging and dropping and adding of additional widgets specific to a user’s view
+* View Manager – to allow business users to easily edit presentation views without writing a line of javascript
+* A Site Deployment framework – for easily deploying assets such as Master Pages,Pages,Lists,Page Content and code to a Sharepoint site collection
 
