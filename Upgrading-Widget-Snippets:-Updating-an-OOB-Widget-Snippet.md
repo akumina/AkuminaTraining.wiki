@@ -23,7 +23,7 @@ We will find the updated snippet associated with a Widget Instance inside of the
 When searching for the updated snippet of an OOB widget, we will reference the old snippet code for clues. First let’s look at the class of the old snippet
 
 ```html
-div class="ak-controls ak-genericlist-widget
+div class="ak-controls ak-genericlist-widget"
 ```
 Since the class is **ak-genericlist-widget**, the new snippet will be an instance of the GenericList widget. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the ‘Widget Manager’ app. 
 
