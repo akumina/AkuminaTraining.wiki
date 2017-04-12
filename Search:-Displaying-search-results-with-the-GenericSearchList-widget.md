@@ -7,7 +7,7 @@ In this document we will go through an example of using the Generic Search List 
 * The Template, which displays the data
 
 ## Screenshot
-<insert image here>
+IMAGE: DocumentSearch.png
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
@@ -57,31 +57,22 @@ In this document we will go through an example of using the Generic Search List 
 ```
 
 ## Widget Manager - Widget Definition
-As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager
-<insert image here>
+As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager.
+
+IMAGE: GenericSearchList entry - edit highlighted.png
+
 We will only be adding our new view to the WidgetViews section
-<insert image here
 
-### WidgetViews
+IMAGE: GenericSearchList edit - views.png
 
-#### ListItems-Table
-
-##### View Name
-ListItems-Table
-
-##### Relative Template Url
-/Style Library/DigitalWorkplace/Content/Templates/ListItems.html
-
-#### ListItems-List
-
-##### View Name
-ListItems-List
-
-##### Relative Template Url
-/Style Library/DigitalWorkplace/Content/Templates/ListItems2.html
+### Widget View
+| View Name     | Relative Template Url                                                       |
+| ------------- |-----------------------------------------------------------------------------|
+| DocumentSearch|/Style Library/DigitalWorkplace/Content/Templates/Search/DocumentSearch.html |
 
 ## Widget Manager - Widget Instance
-![image 5](https://akumina.azureedge.net/wiki/training/images/glc/image5.png)
+IMAGE: GenericSearchList instance.png
+
 ![image 6](https://akumina.azureedge.net/wiki/training/images/glc/image6.png)
 
 ### Title
