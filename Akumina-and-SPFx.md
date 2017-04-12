@@ -4,7 +4,7 @@ Microsoft and what they have created with the SPFx framework is a vital piece of
 
 There are also other advantages to using the Akumina Framework ontop of Sharepoint, with or without the use of SPFx.  Akumina has also decided to provide a development path and a series of technology choices for quick and easy rollout of functionality.  The SPFx leaves this completely open, and can be overwhelming for a 'persona' outside the advanced Sharepoint Developer.
 
-In short, The Akumina framework is built on top of the Sharepoint page that uses an HTML snippet for loading its 'Widgets', a javascript Callback (to change Business Logic), and an HTML template (for presentation).  This is very easy for most developers to understand, not just Sharepoint developers.
+In short, The Akumina DWP framework is built on top of the Sharepoint page that uses an HTML snippet for loading its 'Widgets', a javascript Callback (to change Business Logic), and an HTML template (for presentation).  This is very easy for most developers to understand, not just Sharepoint developers.
 
 Here is a short list of advantages that the Akumina Framework provides NOT found within SPFx natively.
 
