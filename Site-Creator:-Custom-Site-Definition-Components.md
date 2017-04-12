@@ -15,63 +15,63 @@ We will go into each section in depth.
 This file inherits the SiteProvisionerSiteBase class and assembles our step classes into a list of steps which is seen in the Digital Workplace Deployment App UI. This class is required for the site to show up in the Digital Workplace Deployment App dropdown. You may have multiple classes that inherit the SiteProvisionerSiteBase class within a csproj, they will all show up in the Digital Workplace Deployment App dropdown. A sample SiteDefinition.cs, called SampleSite.cs, is shown below
 ```c#
 public class SampleSite : SiteProvisionerSiteBase
-    {
-        public override string AssetDirectory
-        {
-            get
-			{
-                return "SampleSite";
-            }
-        }
-
-		public override string Javascript
+{
+	public override string AssetDirectory
+	{
+		get
 		{
-			get
-			{
-				return “~/SiteDefinitions/SampleSite/ProvisionerFiles/js/samplesite.js”;
-			}
+			return "SampleSite";
 		}
+	}
 
-		public override string FriendlyName
+	public override string Javascript
+	{
+		get
 		{
-			get
-			{
-				return “Sample Site”;
-			}
+			return "~/SiteDefinitions/SampleSite/ProvisionerFiles/js/samplesite.js";
 		}
+	}
 
-		public override string ClassName
+	public override string FriendlyName
+	{
+		get
 		{
-			get
-			{
-				return “SiteCreator.SampleSite”;
-			}
+			return "Sample Site";
 		}
+	}
 
-		public override List<ISiteProvisionerStep> Steps
+	public override string ClassName
+	{
+		get
 		{
-			get 
-			{
-				var _steps = new List<ISiteProvisionerStep>();
-
-				// Ensure AssetDirectory Exists
-				_steps.Add(new EnsureAssetDirectoryExists()); 
-				// Ensure site is a Publishing Site               
-				_steps.Add(new CheckPreReqs());
-
-				//Do something with Sample Step
-				_steps.Add(new SampleStep());
-
-				return _steps;
-			}
-		 }
-		public override List<SiteProvisionerSettingsField> UserSettings 
-		{
-			get
-			{
-				return new List<SiteProvisionerSettingsField>();            
-			}
+			return "SiteCreator.SampleSite";
 		}
+	}
+
+	public override List<ISiteProvisionerStep> Steps
+	{
+		get 
+		{
+			var _steps = new List<ISiteProvisionerStep>();
+
+			// Ensure AssetDirectory Exists
+			_steps.Add(new EnsureAssetDirectoryExists()); 
+			// Ensure site is a Publishing Site               
+			_steps.Add(new CheckPreReqs());
+
+			//Do something with Sample Step
+			_steps.Add(new SampleStep());
+
+			return _steps;
+		}
+	 }
+	public override List<SiteProvisionerSettingsField> UserSettings 
+	{
+		get
+		{
+			return new List<SiteProvisionerSettingsField>();            
+		}
+	}
 }
 ```
 We’ll cover this file by sections
