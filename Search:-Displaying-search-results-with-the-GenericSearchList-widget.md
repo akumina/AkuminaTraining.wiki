@@ -11,7 +11,16 @@ In this document we will go through an example of using the Generic Search List 
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
-2. Step 2, rest TBD
+3. Paste the Callback within digitalworkplace.custom.js
+4. Upload the updated digitalworkplace.custom.js to the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
+5. In the Management Apps tab of Interchange, click on the View Manager. Click "Add New". In the left pane navigate to 
+"/DigitalWorkplace/Content/Templates/Search/" for the folder path. Click "Choose File", navigate to your custom template (DocumentsSearch.html). Click "Save".
+6. In the Management Apps tab of Interchange, click on the Widget Manager app. Then in the list of Widgets find the GenericSearchList widget. Click **Edit**. Add the newly added template to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
+7. In the Manage Widgets window, find the GenericSearchList widget and click its **View Widget Definitions** button. Then click on **Add New**. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click **Save & Exit**
+8. Copy the Widget Snippet of your Widget Instance.
+9. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
+10. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking **Refresh All Cache**
+11. Refresh the page. You will see your document search displayed.
 
 
 ## Template
@@ -19,75 +28,31 @@ In this document we will go through an example of using the Generic Search List 
 #### CustomResults.html
 ```html
 
-<div class="large-3 medium-3 small-12 columns ak-side-col">
-    <div class="ak-interAction">
-        <div class="ak-event-list ak-module">
-            
-            {{#HasRefiners}}
-            {{#Refiners}}
-            <div>
-                <div><strong>{{Label}}</strong></div>
-                <hr />
-                <ul>
-                    {{#Entries}}
-                    {{#results}}
-                    <li {{#Selected}} style="background-color:lightgray;" {{/Selected}}>
-                        <a class="ak-search-refiner" href="#" data-value="{{RefinementValue}}" data-token="{{RefinementToken}}" data-name="{{./Name}}">{{RefinementName}}</a>
-                    </li>
-                    {{/results}}
-                    {{/Entries}}
-                </ul>
-            </div>
-            {{/Refiners}}
-            {{/HasRefiners}}
-            {{^HasRefiners}}
-            <div>
-                <div><strong>No Refiners</strong></div>
-            </div>
-            {{/HasRefiners}}
-		</div>
-	</div>
+<div class="ak-event-list ak-module">
+	<ul>
+		{{#HasItems}}
+		{{#Items}}
+		<li>
+			<span class="ak-events-date">
+				<span class="ak-events-day">
+					<img src="{{{Image}}}" alt="{{{Title}}}" style="padding-top: 10px;">
+				</span>
+			</span>
+			<h5 class="ak-events-title"><a href="{{Url}}">{{Title}}</a></h5>
+			<p class="ak-events-description">{{Created}}</p>
+			<p class="ak-events-description">{{{Summary}}}</p>
+			<p class="ak-events-description"><a href="{{Url}}" style="color: #338200;">{{Url}}</a></p>
+		</li>
+		{{/Items}}
+		{{/HasItems}}
+		{{^HasItems}}
+		<li>
+			<div><strong>No Results</strong></div>
+		</li>
+		{{/HasItems}}
+	</ul>
 </div>
 
-
-<div class="large-9 medium-9 small-12 columns columns-no-padding ak-main-col">
-    <div class="ak-interAction">
-        <div class="ak-event-list ak-module">
-            <h4 class="ak-module-header">{{WebPartTitle}}</h4>
-            <ul>
-                {{#HasItems}}
-                {{#Items}}
-                <li>
-                    <span class="ak-events-date">
-                        <!--<span class="ak-events-month">&#160;</span>-->
-                        <span class="ak-events-day">
-                            <img src="{{{Image}}}" alt="{{{Title}}}" style="padding-top: 10px;">
-                        </span>
-                    </span>
-                    <h5 class="ak-events-title"><a href="{{Url}}">{{Title}}</a></h5>
-                    <p class="ak-events-description">{{Created}}</p>
-                    <p class="ak-events-description">{{{Summary}}}</p>
-                    <p class="ak-events-description"><a href="{{Url}}" style="color: #338200;">{{Url}}</a></p>
-                </li>
-                {{/Items}}
-                {{/HasItems}}
-                {{^HasItems}}
-                <li>
-                    <div><strong>No Results</strong></div>
-                </li>
-                {{/HasItems}}
-            </ul>
-
-        </div>
-    </div>
-</div>
-
-<script>
-	function OpenProperties(el){
-		$(el).parent().siblings('.ak-events-properties').slideToggle('slow');
-	}
-
-</script>
 
 ```
 
