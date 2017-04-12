@@ -12,10 +12,15 @@ Now that Jim has his requirements he is ready to go through the Widget Decision 
 
 ### Does the functionality of the proposed control resemble that of an existing control?
 Jim opens up the widget manager and searches through the widget instances. He notices an instance of the GenericList widget called Finance-FAQ-FAQ
+
 ![image2](https://akumina.azureedge.net/wiki/training/images/design_overview/image2.png)
+
 Jim investigates further by editing the app. He takes note of the fact that it refers to a list called FAQ_AK.
+
 ![image3](https://akumina.azureedge.net/wiki/training/images/design_overview/image3.png)
+
 He creates a new page on the site, adds a content editor, pastes the snippet in and publishes
+
 ![image4](https://akumina.azureedge.net/wiki/training/images/design_overview/image4.png)
 
 Jim affirms that this widget displays items comprised of questions and answers stored in a SharePoint list. This resembles the proposed control. The answer to this question is **yes.**
@@ -102,9 +107,13 @@ Now that Sarah has her requirements she is ready to go through the Widget Decisi
 ### Does the functionality of proposed control resemble that of an existing control?
 
 Sarah opens up the widget manager and searches through the widget instances. She sees a widget called ‘RssNews’ that looks promising.
+
 ![image14](https://akumina.azureedge.net/wiki/training/images/design_overview/image14.png)
+
 Sarah creates a new page on the site, adds a content editor, and pastes the snippet within
+
 ![image15](https://akumina.azureedge.net/wiki/training/images/design_overview/image15.png)
+
 Sarah affirms that the widget is displaying news stories that link to articles. This resembles the Proposed Control. The answer to this question is **yes.**
 
 ### Does the data model of the existing control contain the required columns of the data model for the proposed control?
@@ -114,7 +123,9 @@ From the requirements, Sarah concludes that the proposed control has 2 columns i
 
 The existing RSS news feed is a custom widget that retrieves its data from a third party. Sarah will verify the data model by inspecting the widget’s output. 
 She right clicks on the first item in the RSS Feed and sees what data is returned.
+
 ![image16](https://akumina.azureedge.net/wiki/training/images/design_overview/image16.png)
+
 The item contains both a url, href=http://blogs.findlaw.com/in_house/2017/01/i-9-issues-when-hiring-foreign-workers.html, and a title, I-9 Issues When Hiring Foreign Workers. Sarah affirms that the answer to this question is **yes.** She can use an **Existing Widget.**
 
 ### Does the output of the existing control conform to that of the proposed control?
