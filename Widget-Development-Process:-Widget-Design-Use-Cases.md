@@ -32,7 +32,7 @@ Jim compares these columns to the FAQ_AK list.
 The Title and Answer fields conform to his requirements for the question and answer. Jim assumes ItemOrder allows the user to reorder the items, this exceeds his requirements but doesn’t impede on what was initially requested so he is fine with it. He suspects ItemActive may work as the Archived Item field. He tests this out by modifying the item within the FAQ content app in InterChange. FAQ is configured as a slider app, so he flips ItemActive to false by hitting the On-Off switch on the item.
 
 ![image6](https://akumina.azureedge.net/wiki/training/images/design_overview/image6.png)
-He clicks 'Publish' and visits his snippet he paste earlier
+He clicks 'Publish' and visits his snippet he pasted earlier
 ![image7](https://akumina.azureedge.net/wiki/training/images/design_overview/image7.png)
 
 The question is no longer in the page, but remains in the list. The data model of the existing control does contain the required columns of the data model for the proposed control. The answer to this question is **yes.** Jim knows he can use this **Existing Widget.**
