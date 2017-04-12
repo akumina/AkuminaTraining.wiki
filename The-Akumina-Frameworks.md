@@ -15,8 +15,6 @@ The App Manager framework provides an SDK for the following areas:
 
 ## Delivering or Presenting Data
 
-There are two ways of presenting data – one presents the experience in the construct of a SharePoint page and the other presents the experience in the construct of an agnostic .NET MVC page.
-
 The client-side Digital Workplace framework is designed to run inside Office 365/SharePoint in a SharePoint driven page and is predominantly used to create modern Intranet (or portal) experiences. The framework exposes a series of JavaScript widget components that allow for the presentation of SharePoint (and other) data to the Intranet consumer. Developers can extend/customize/repackage (and reuse) the out of the box widgets or build their own depending on the use case. Additionally, the framework exposes a data presentation layer that separates content from its presentation delivering capabilities not found in Office 365/SharePoint.
 
 The ‘ViewManager’ uses a token like syntax for outputting dynamic data that is very easily understood by JavaScript developers, or a designer that may not write any JavaScript at all - essentially creating a Razor-like engine for client-side development.
