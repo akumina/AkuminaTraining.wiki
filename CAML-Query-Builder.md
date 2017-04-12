@@ -139,6 +139,7 @@ This yields the Query Filter expression
 ```javascript
 var exp = new Akumina.PropertyExpression("AkId").GreaterThan(1);
 ```
+This yields the Query Filter expression
 ```caml
 <Where><Gt><FieldRef Name="AkId"/><Value Type="Text">1</Value></Gt></Where>
 ```
@@ -147,6 +148,7 @@ var exp = new Akumina.PropertyExpression("AkId").GreaterThan(1);
 ```javascript
 var exp = new Akumina.PropertyExpression("AkId").GreaterThanOrEqualTo(1);
 ```
+This yields the Query Filter expression
 ```caml
 <Where><Geq><FieldRef Name="AkId"/><Value Type="Text">1</Value></Geq></Where>
 ```
@@ -155,6 +157,7 @@ var exp = new Akumina.PropertyExpression("AkId").GreaterThanOrEqualTo(1);
 ```javascript
 var exp = new Akumina.PropertyExpression("AkId").LessThan(1);
 ```
+This yields the Query Filter expression
 ```caml
 <Where><Lt><FieldRef Name="AkId"/><Value Type="Text">1</Value></Lt></Where>
 ```
@@ -163,6 +166,7 @@ var exp = new Akumina.PropertyExpression("AkId").LessThan(1);
 ```javascript
 var exp = new Akumina.PropertyExpression("AkId").LessThanOrEqualTo(1);
 ```
+This yields the Query Filter expression
 ```caml
 <Where><Leq><FieldRef Name="AkId"/><Value Type="Text">1</Value></Leq></Where>
 ```
