@@ -6,7 +6,7 @@ In this document we will go through an example of using the Generic Search List 
 * The query, which defines what data comes back
 * The template, which displays the data
 
-## Screenshot
+## Example
 ![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
 
 ## How to Deploy
@@ -73,7 +73,19 @@ IMAGE: GenericSearchList edit - views.png
 ## Widget Manager - Widget Instance
 IMAGE: GenericSearchList instance.png
 
-![image 6](https://akumina.azureedge.net/wiki/training/images/glc/image6.png)
+| Property Name | Property Value| 
+| ------------- |---------------|
+| Title         | Documents Search|  
+
+### Widget Properties
+| Property Name | Property Value| 
+| ------------- |---------------|
+| selectfields      |  |
+| Enable Paging      |        | 
+| Items/Page | 5      |
+| Query | SPSiteURL:{SiteCollection} (FileExtension:doc OR FileExtension:docx OR FileExtension:xls OR FileExtension:xlsx OR FileExtension:ppt OR FileExtension:pptx OR FileExtension:pdf) (IsDocument:"True" OR contentclass:"STS_ListItem")      |
+| callbackmethod | DocumentSearchCallback      |
+| Cache Interval |       |
 
 ### Title
 ListItems1
@@ -107,34 +119,7 @@ Checked
 Not Selected
 
 ## Widget Manager - Widget Snippet
-![image 7](https://akumina.azureedge.net/wiki/training/images/glc/image7.png)
+IMAGE: GenericSearchList instance snippet.png
 
-## Widget Manager - Changing the View
-![image 8](https://akumina.azureedge.net/wiki/training/images/glc/image8.png)
-![image 9](https://akumina.azureedge.net/wiki/training/images/glc/image9.png)
-
-## Adding to the Dashboard
-### How to Deploy
-1. In the Management Apps Tab of InterChange, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the ListItems GLC we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
-2. Navigate to the Dashboard.aspx page of your site. Click Customize, check ListItemsDashboard. Click Save.
-3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-4. Refresh the page. You will see your GLC List Items Widget
-
-### Dashboard Widget Manager
-![image 10](https://akumina.azureedge.net/wiki/training/images/glc/image10.png)
-
-#### Title
-ListItemsDashboard
-
-#### Widget Instance
-ListItems1
-
-#### IsEnabled
-Checked
-
-### Screenshots
-![image 11](https://akumina.azureedge.net/wiki/training/images/glc/image11.png)
-![image 12](https://akumina.azureedge.net/wiki/training/images/glc/image12.png)
-
-## See Also
-* [Search: Digital Workplace strategy](https://github.com/akumina/AkuminaTraining/wiki/Search:-Digital-Workplace-strategy)
+## Result
+![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
