@@ -4,20 +4,23 @@ Microsoft and what they have created with the SPFx framework is a vital piece of
 
 There are also other advantages to using the Akumina Framework ontop of Sharepoint, with our without the use of SPFx.  Akumina has also decided to provide a development path and a series of technology choices for quick and easy rollout of functionality.  The SPFx leaves this completely open, and can be overwhelming for a 'persona' outside the advanced Sharepoint Developer.
 
+In short, The Akumina framework is built on top of the Sharepoint page that uses an HTML snippet for loading its 'Widgets', a javascript Callback (to change Business Logic), and an HTML template (for presentation).  This is very easy for most developers to understand, not just Sharepoint developers.
+
 Here is a short list of advantages that the Akumina Framework provides NOT found within SPFx natively.
 
-* A framework built on top of the Sharepoint page that uses an HTML snippet (for properties), a Javascript Callback (for Business Logic), and an HTML template (for presentation)
-* Generic listing and display widgets for quick retrieval and presentation of Sharepoint data
+* A
 * 16 Prebuilt controls
-* Document Management
+* * Generic listing and display widgets for quick retrieval and presentation of Sharepoint data
+* * Document Management
+* A Page Lifecycle, for injection custom steps or executing code before during and after page load
 * An advanced 'Context'
 * * Configuration and User Contexts are available for accessing user data
 * Caching Layer – an out of the box caching layer utilizing lscache
 * A data presentation/view framework built on top of Handlebars– this provides a tokenization like experience to present Sharepoint data with HTML markup 
-* Control property editing WITHOUT editing the page (our next release) - currently if you want to add an addin to the page or change its properties you have to edit the entire PAGE.
+* Control property editing WITHOUT editing the page - with SPFx if you want to add a new 'Add-In' to a page or change its properties you have to edit the entire PAGE.
 * Out of the box Graph integration with easy access to the Graph APIs
-* A widget framework for quickly rebuilding and reusing widgets built with the DWP
-* A dashboard framework for the dragging and dropping and adding of additional widgets specific to a user’s view
-* View Manager – to allow business users to easily edit presentation views without writing a line of javascript
+* A widget framework for quickly rebuilding and reusing widgets
+* A dashboard framework for allowing your widget to be dragged or dropped to a user specific view without creating a page for each user
+* View Manager – allows business users to easily edit presentation views without writing a line of javascript or calling a developer
 * A Site Deployment framework – for easily deploying assets such as Master Pages,Pages,Lists,Page Content and code to a Sharepoint site collection
 
