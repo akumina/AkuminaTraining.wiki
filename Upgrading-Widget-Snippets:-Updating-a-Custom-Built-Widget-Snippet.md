@@ -16,7 +16,7 @@ Akumina.AddIn.StockTickerWidget
 ```
 
 ## Creating a new Widget
-At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the ‘Widget Manager’ app. Click ‘Add Widget’.
+At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the **Widget Manager** app. Click **Add Widget**.
 
 ![image 12](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image12.png)
 
@@ -29,7 +29,7 @@ We will fill in the fields within the Widget Manager using the data within the o
 When we create the Widget Name we base it off of the **ak-<widgetname>-widget** class name.
 So in our case we have the following class:
 ```html
-div class="ak-controls ak-stockticker-widget
+div class="ak-controls ak-stockticker-widget"
 ```
 So our Widget name will be **StockTicker**
 
@@ -53,7 +53,7 @@ The property type will be Text.
 We will use the View Picker to select our view. We will use the value of **ak:displaytemplateurl** within our snippet as a reference
 
 ```html
-ak:displaytemplateurl="/sites/3316100661InterChange/Style%20Library/digitalworkplace/Content/Templates/StockTicker.html”
+ak:displaytemplateurl="/sites/3316100661InterChange/Style%20Library/digitalworkplace/Content/Templates/StockTicker.html"
 ```
 
 We will want to select the template from the following path in the view picker **digitalworkplace/Content/Templates/StockTicker.html**
