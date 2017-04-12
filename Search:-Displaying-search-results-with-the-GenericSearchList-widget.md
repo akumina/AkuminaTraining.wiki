@@ -104,23 +104,6 @@ We will only be adding our new view to the WidgetViews section
 | Results        |/Style Library/DigitalWorkPlace/Content/Templates/Search/Results.html        |     |     |
 | DocumentSearch |/Style Library/DigitalWorkPlace/Content/Templates/Search/DocumentsSearch.html|  x  |  x  |
 
-
-#### ListItems-Table
-
-##### Display View
-Checked
-
-##### Selected View
-Selected
-
-#### ListItems-List
-
-##### Display View
-Checked
-
-##### Selected View
-Not Selected
-
 ## Widget Manager - Widget Snippet
 ![GenericSearchList instance snippet](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance%20snippet.png)
 
