@@ -8,16 +8,15 @@ In short, The Akumina framework is built on top of the Sharepoint page that uses
 
 Here is a short list of advantages that the Akumina Framework provides NOT found within SPFx natively.
 
+* A widget framework for quickly rebuilding and reusing widgets
 * 16 Pre-built 'widgets'
 * 2 'generic' listing and display widgets for quick retrieval and presentation of Sharepoint data without every writing a line of JSOM, or REST code
 * A Page Lifecycle, for injection custom steps or executing code before during and after page load
-* An advanced 'Context'
-* * Configuration and User Contexts are available for accessing user data
-* Caching Layer – an out of the box caching layer utilizing lscache
+* An advanced 'UserContext' - this provides quick access at the current user and provides for advanced functionality like Audience Targetting
+* Caching Layer – an out of the box caching layer utilizing lscache which allows for caching sharepoint data in local storage which limits the amount of re-querying that happens
 * A data presentation/view framework built on top of Handlebars– this provides a tokenization like experience to present Sharepoint data with HTML markup 
-* Control property editing WITHOUT editing the page - with SPFx if you want to add a new 'Add-In' to a page or change its properties you have to edit the entire PAGE.
+* Widget/Control property editing WITHOUT editing the page - with SPFx if you want to add a new 'Add-In' to a page or change its properties you have to edit the entire PAGE.
 * Out of the box Graph integration with easy access to the Graph APIs
-* A widget framework for quickly rebuilding and reusing widgets
 * A dashboard framework for allowing your widget to be dragged or dropped to a user specific view without creating a page for each user
 * View Manager – allows business users to easily edit presentation views without writing a line of javascript or calling a developer
 * A Site Deployment framework – for easily deploying assets such as Master Pages,Pages,Lists,Page Content and code to a Sharepoint site collection
