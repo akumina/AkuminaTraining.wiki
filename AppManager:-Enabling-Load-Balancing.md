@@ -12,7 +12,6 @@ The list **SettingsAK** must exist on every Parent Site Collection that will be 
 * Create 2 columns in **SettingsAK** 
 
 1. Column Name = **SiteId**, Column Type = **Single line of text**, Maximum number of Characters = **36**
-<insert image here>
 2. Column Name = **Value**, Column Type = **Multiple lines of text**, Type of Text = **Plain text**
 <insert image here>
 
