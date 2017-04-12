@@ -8,10 +8,8 @@ In short, The Akumina framework is built on top of the Sharepoint page that uses
 
 Here is a short list of advantages that the Akumina Framework provides NOT found within SPFx natively.
 
-* A
-* 16 Prebuilt controls
-* * Generic listing and display widgets for quick retrieval and presentation of Sharepoint data
-* * Document Management
+* 16 Pre-built 'widgets'
+* 2 'generic' listing and display widgets for quick retrieval and presentation of Sharepoint data without every writing a line of JSOM, or REST code
 * A Page Lifecycle, for injection custom steps or executing code before during and after page load
 * An advanced 'Context'
 * * Configuration and User Contexts are available for accessing user data
