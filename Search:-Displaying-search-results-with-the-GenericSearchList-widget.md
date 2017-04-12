@@ -59,11 +59,11 @@ In this document we will go through an example of using the Generic Search List 
 ## Widget Manager - Widget Definition
 As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager.
 
-IMAGE: GenericSearchList entry - edit highlighted.png
+![GenericSearchList entry - edit highlighted](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20entry%20-%20edit%20highlighted.png)
 
 We will only be adding our new view to the WidgetViews section
 
-IMAGE: GenericSearchList edit - views.png
+![GenericSearchList edit - views](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20edit%20-%20views.png)
 
 ### Widget View
 | View Name     | Relative Template Url                                                       |
@@ -71,7 +71,7 @@ IMAGE: GenericSearchList edit - views.png
 | DocumentSearch|/Style Library/DigitalWorkplace/Content/Templates/Search/DocumentSearch.html |
 
 ## Widget Manager - Widget Instance
-IMAGE: GenericSearchList instance.png
+![GenericSearchList instance](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance.png)
 
 | Property Name | Property Value| 
 | ------------- |---------------|
