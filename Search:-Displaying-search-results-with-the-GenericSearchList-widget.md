@@ -2,7 +2,7 @@
 Digital Workplace 3.4.0.0 and later
 
 ## Overview
-In this document we will go through an example of using the Generic Search List Widget to display search results. The widget utilizes data that is stored inside the SharePoint search index. The Widget Definition is already predefined within our framework so the only elements you will need to set and/or create are:
+In this document we will go through an example of using the Generic Search List Widget (GLC) to display search results. The widget utilizes data that is stored inside the SharePoint search index. The Widget Definition is already predefined within our framework so the only elements you will need to set and/or create are:
 * The query, which defines what data comes back
 * The template, which displays the data
 
@@ -87,20 +87,13 @@ We will only be adding our new view to the WidgetViews section
 | callbackmethod | DocumentSearchCallback      |
 | Cache Interval |       |
 
-### Title
-ListItems1
 
-### WidgetProperties
-##### selectfields
-Title,Value
+### Widget Options
+| View Name      | View Template Url                                                           | Display View | Selected View |
+| -------------  |-----------------------------------------------------------------------------|:------------:|:--------------:|
+| Results        |/Style Library/DigitalWorkPlace/Content/Templates/Search/Results.html        |     |     |
+| DocumentSearch |/Style Library/DigitalWorkPlace/Content/Templates/Search/DocumentsSearch.html|  x  |  x  |
 
-##### listname
-Sample_AK
-
-##### callbackmethod
-ListItems
-
-### WidgetOptions
 
 #### ListItems-Table
 
@@ -119,7 +112,7 @@ Checked
 Not Selected
 
 ## Widget Manager - Widget Snippet
-IMAGE: GenericSearchList instance snippet.png
+![GenericSearchList instance snippet](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance%20snippet.png)
 
 ## Result
 ![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
