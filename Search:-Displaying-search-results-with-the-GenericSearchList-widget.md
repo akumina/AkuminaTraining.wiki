@@ -40,7 +40,7 @@ The second section restricts our query to documents.
 ```javascript
 function DocumentSearchCallback(data) {    
     for (var i = 0; i < data.Items.length; i++) {
-	
+	// we can get access to the items in the results
         
     }
     return data;
