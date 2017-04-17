@@ -2,7 +2,7 @@
 Digital Workplace 3.3.0.0 and above
 
 ## Download
-You can download the code the Sample Site [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
+You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
 
 ## Overview
 The [Site Creator SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
@@ -347,4 +347,4 @@ if ((typeof SiteCreator.SampleSubSite) === 'undefined') {
 The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. See [UploadFiles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#uploadfiles) for more details.
 
 ## Download
-You can download the code the Sample Site [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
+You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
