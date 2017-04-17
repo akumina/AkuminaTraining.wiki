@@ -1,5 +1,5 @@
 ## Overview
-The **UserContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current User. The UserContext object is initialized during the Page Life Cycle and populated by the People Directory Source, be it the Azure Active Directory, SharePoint Profiles, or a custom user source. The UserContext can be called from within widget code or the Page Life Cycle to create a user specific experience.
+The **UserContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current User. The UserContext object is initialized during the Page Life Cycle and grabs its user metadata from the People Directory Source, be it the Azure Active Directory, SharePoint Profiles, or a custom user source. The UserContext can be called from within widget code or the Page Life Cycle to create a user specific experience.
 
 ![User Context](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/UserContext.png)
 
