@@ -9,9 +9,10 @@ InterChange stores its log information into the /logs/ directory by default, and
 You should also check the permissions on dss.config as well, as that is the configuration file that the system writes to.
 
 # Handshaking
-InterChange handshaking issues will be written into the log, and will result in error messages on the explorer interface. These can be tracked down with the following example errors:
-```log
+InterChange handshaking issues will be written into the log, and will result in error messages on the explorer interface. These can be tracked down in the log file:
+
 WHEN PASSWORD IS WRONG (On premise certificate)
+```log
 2016-02-11T02:15:11.4687394Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.TypeInitializationException: The type initializer for 'Akumina.Infrastructure.SharePoint.TokenHelper' threw an exception. ---> System.Security.Cryptography.CryptographicException: The specified network password is not correct.
 
    at System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
@@ -25,8 +26,11 @@ WHEN PASSWORD IS WRONG (On premise certificate)
    at Akumina.Interchange.Services.BaseService.CreateClientContext()
    at Akumina.Interchange.Services.BaseService.GetContext()
    at Akumina.Interchange.Services.ContentTypeService.GetAllWebs()]
+```
+Corresponding ERROR: **The specified network password is not correct**
 
 WHEN .CER USED INSTEAD OF .PFX (On premise certificate)
+```log
 2016-02-11T02:16:25.0927184Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.TypeInitializationException: The type initializer for 'Akumina.Infrastructure.SharePoint.TokenHelper' threw an exception. ---> System.ArgumentException: ID2057: Cannot construct a X509SigningCredentials instance for a certificate without the private key.
 Parameter name: token
    at Microsoft.IdentityModel.SecurityTokenService.X509SigningCredentials..ctor(X509SecurityToken token, SecurityKeyIdentifier ski, String signatureAlgorithm, String digestAlgorithm)
@@ -38,8 +42,11 @@ Parameter name: token
    at Akumina.Interchange.Services.BaseService.CreateClientContext()
    at Akumina.Interchange.Services.BaseService.GetContext()
    at Akumina.Interchange.Services.ContentTypeService.a()]
+```
+Corresponding ERROR: **Cannot construct a X509SigningCredentials instance for a certificate without the private key**
 
 WHEN ISSUERID IS WRONG (On premise)
+```log
 2016-02-11T02:17:37.5809047Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.Net.WebException: The remote server returned an error: (401) Unauthorized.
    at System.Net.HttpWebRequest.GetResponse()
    at Microsoft.SharePoint.Client.SPWebRequestExecutor.Execute()
@@ -50,3 +57,4 @@ WHEN ISSUERID IS WRONG (On premise)
    at Akumina.Interchange.Web.Controllers.BaseController.PoplateUser()]
 
 ```
+Corresponding ERROR: **The remote server returned an error: (401) Unauthorized.**
