@@ -53,8 +53,8 @@ Welcome to the AkuminaTraining wiki!
 ### Day 2
 
 * Building and Deploying Walkthrough
-    * Widget Build Decision Tree
-    * Hello world!
+    * [Widget Build Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
+    * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
     * Creating your own widget 
     * Rail management
     * Dashboard widgets
