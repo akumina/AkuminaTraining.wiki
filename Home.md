@@ -6,6 +6,8 @@ Welcome to the AkuminaTraining wiki!
 
 ### Day 1
 
+* Overview
+* Goals
 * AppManager overview/demo
 * Akumina development scenario outline
     * Small
@@ -16,7 +18,6 @@ Welcome to the AkuminaTraining wiki!
     * Various types of AppManager apps, how they are different and how they are managed.
     * Creating an AppManager App from a SharePoint List
     * Assigning permissions to AppManager and Apps
-    * Multilingual Support
     * Site Provisioning
     * Troubleshooting
 * Widget Management and Component Overview
@@ -49,6 +50,13 @@ Welcome to the AkuminaTraining wiki!
         * Theming
         * Moving a widget
         * Adding a widget
+* Multilingual support
+    * Overview
+    * Language awareness in the InterChange Framework
+    * How to build widgets to leverage
+    * How to leverage the new "token" technology for making static elements of the site language aware
+    * Creating language specific widget "instances"
+
 
 ### Day 2
 
