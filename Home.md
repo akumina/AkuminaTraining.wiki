@@ -81,4 +81,5 @@ Welcome to the AkuminaTraining wiki!
     * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
     * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
     * Other solutions
+    * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
 * Q&A and Wrap Up Session
