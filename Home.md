@@ -52,10 +52,10 @@ Welcome to the AkuminaTraining wiki!
         * Adding a widget
 * Multilingual support
     * Overview
-    * Language awareness in the InterChange Framework
+    * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/InterChange-framework-language-awareness)
     * How to build widgets to leverage
-    * How to leverage the new "token" technology for making static elements of the site language aware
-    * Creating language specific widget "instances"
+    * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
+    * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 
 
 ### Day 2
