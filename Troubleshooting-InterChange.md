@@ -11,7 +11,7 @@ You should also check the permissions on dss.config as well, as that is the conf
 # Handshaking
 InterChange handshaking issues will be written into the log, and will result in error messages on the explorer interface. These can be tracked down in the log file:
 
-WHEN PASSWORD IS WRONG (On premise certificate)
+### WHEN PASSWORD IS WRONG (On premise certificate)
 ```log
 2016-02-11T02:15:11.4687394Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.TypeInitializationException: The type initializer for 'Akumina.Infrastructure.SharePoint.TokenHelper' threw an exception. ---> System.Security.Cryptography.CryptographicException: The specified network password is not correct.
 
@@ -29,7 +29,7 @@ WHEN PASSWORD IS WRONG (On premise certificate)
 ```
 Corresponding ERROR: **The specified network password is not correct**
 
-WHEN .CER USED INSTEAD OF .PFX (On premise certificate)
+### WHEN .CER USED INSTEAD OF .PFX (On premise certificate)
 ```log
 2016-02-11T02:16:25.0927184Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.TypeInitializationException: The type initializer for 'Akumina.Infrastructure.SharePoint.TokenHelper' threw an exception. ---> System.ArgumentException: ID2057: Cannot construct a X509SigningCredentials instance for a certificate without the private key.
 Parameter name: token
@@ -45,7 +45,7 @@ Parameter name: token
 ```
 Corresponding ERROR: **Cannot construct a X509SigningCredentials instance for a certificate without the private key**
 
-WHEN ISSUERID IS WRONG (On premise)
+### WHEN ISSUERID IS WRONG (On premise)
 ```log
 2016-02-11T02:17:37.5809047Z  0dc74b6c-eebf-53c0-1b33-63957412c647       101         1   [ERROR]      Info     Error         0 [errorMessage : System.Net.WebException: The remote server returned an error: (401) Unauthorized.
    at System.Net.HttpWebRequest.GetResponse()
