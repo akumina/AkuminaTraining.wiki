@@ -1,6 +1,9 @@
 ## Applies to
 Digital Workplace 3.4.0.0 and above
 
+## Download
+You can download the completed project referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/CustomPeopleFetcher/CustomPeopleFetcher.zip)
+
 ## Overview
 The Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. The Interchange App Manager has the powerful People Directory Sync app, a management app which enables an administrator to determine the set of users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
 ![image 0](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image0.png)
@@ -192,3 +195,6 @@ Within Interchange, go to the People Directory Sync app inside the Management Ap
 ### Result
 Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Digital Workplace Site. Refresh the Cache and the page. You should see the profile for your custom user **John Doe**.
 ![image 8](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image8.png)
+
+## Download
+You can download the completed project referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/CustomPeopleFetcher/CustomPeopleFetcher.zip)
