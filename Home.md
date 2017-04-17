@@ -45,13 +45,8 @@ Welcome to the AkuminaTraining wiki!
         * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
         * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
         * Caching
-    * Rail Framework
     * Dashboard framework
     * Manager Apps
-    * Basic Tasks
-        * 
-        * Moving a widget
-        * Adding a widget
 * Akumina Foundation Site
     * Rail Framework
         * [Add item](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
@@ -74,12 +69,16 @@ Welcome to the AkuminaTraining wiki!
     * [Widget Build Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
     * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
     * [Creating your own widget ](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
-    * Rail management
-    * Dashboard widgets
-    * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Main-Components)
-    * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
     * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+    * [Dashboard widgets](http://akumina.com/resource-center/documents/developer/akumina-digital-workplace-customdataload-callback-widget.pdf)
+    * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
+    * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Main-Components)
     * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
+    * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
+    * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
+
+
+
     * Other solutions
     * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
 * Q&A and Wrap Up Session
