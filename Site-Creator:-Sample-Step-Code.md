@@ -1,6 +1,10 @@
 # Sample Step Code
 This provides an example step for the Site Creator.
 
+## Download
+You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
+
+
 ## SampleService.cs
 We will utilize **SampleService** as the service for our Sample Steps
 ```c#
@@ -323,3 +327,6 @@ if ((typeof SiteCreator.Example) === 'undefined') {
 ```
 After we integrate our project with the Digital Workplace App, we should see our steps and user input appear when we select the Example site within the app.
 ![image 14](https://akumina.azureedge.net/wiki/training/images/site_creator/image14.png)
+
+## Download
+You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
