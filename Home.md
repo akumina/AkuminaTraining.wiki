@@ -48,6 +48,7 @@ Welcome to the AkuminaTraining wiki!
     * Dashboard framework
     * Manager Apps
 * Akumina Foundation Site
+    * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
     * Rail Framework
         * [Add item](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
         * [Alter Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
