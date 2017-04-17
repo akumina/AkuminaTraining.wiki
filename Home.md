@@ -22,6 +22,9 @@ Welcome to the AkuminaTraining wiki!
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-InterChange)
 * Widget Management and Component Overview
     * [Widget Creation and Management](http://www.youtube.com/embed/kppcAS3XhBc?autoplay=1)
+        * Basic Tasks
+            * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-
+            * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
     * OOTB Widgets Overview
         * Content Block
         * Banner
@@ -34,9 +37,8 @@ Welcome to the AkuminaTraining wiki!
         * Discussion Board
         * Generic List
         * Etc.
-* Site Architecture
+* Framework Architecture
     * Framework Overview
-        * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
         * Configuration
         * Debugging
         * Loader
