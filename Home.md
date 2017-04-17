@@ -77,9 +77,5 @@ Welcome to the AkuminaTraining wiki!
     * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
     * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
-
-
-
-    * Other solutions
     * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
 * Q&A and Wrap Up Session
