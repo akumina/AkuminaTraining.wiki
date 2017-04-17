@@ -21,7 +21,7 @@ Welcome to the AkuminaTraining wiki!
     * Site Provisioning
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-InterChange)
 * Widget Management and Component Overview
-    * Widget Creation and Management
+    * [Widget Creation and Management](http://www.youtube.com/embed/kppcAS3XhBc?autoplay=1)
     * OOTB Widgets Overview
         * Content Block
         * Banner
