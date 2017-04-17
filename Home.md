@@ -53,7 +53,7 @@ Welcome to the AkuminaTraining wiki!
 * Multilingual support
     * Overview
     * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/InterChange-framework-language-awareness)
-    * How to build widgets to leverage
+    * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
     * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 
