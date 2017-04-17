@@ -17,8 +17,8 @@ Welcome to the AkuminaTraining wiki!
     * AppManager IA and Global Settings
     * Various types of AppManager apps, how they are different and how they are managed.
     * Creating an AppManager App from a SharePoint List
-    * Assigning permissions to AppManager and Apps
-    * Site Provisioning
+    * [Assigning permissions to AppManager and Apps](http://akumina.com/resource-center/documents/admin/InterChange%20App%20Manager%20User%20Guide%20V3.4.pdf)
+    * [Site Provisioning](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-InterChange)
 * Widget Management and Component Overview
     * [Widget Creation and Management](http://www.youtube.com/embed/kppcAS3XhBc?autoplay=1)
