@@ -2,7 +2,7 @@
 The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current Akumina Foundation Site. 
 
 ### Retrieving Data
-We can retrieve data from a UserContext property by calling the **Akumina.Digispace.UserContext** object followed by the name of the desired property. Use the example below as a model:
+We can retrieve data from a UserContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
 
 ```javascript
 //Get the theme property
@@ -13,7 +13,7 @@ console.log(property);
 ```
 
 ### Storing Data
-We can store data in a UserContext property by calling the **Akumina.Digispace.UserContext** object followed by the name of the desired property. Use the example below as a model:
+We can store data in a UserContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
 
 ```javascript
 //Assign data to a property
