@@ -40,16 +40,24 @@ Welcome to the AkuminaTraining wiki!
         * Configuration
         * Debugging
         * Loader
-        * Page Life Cycle
+        * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
         * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
         * Caching
     * Rail Framework
     * Dashboard framework
     * Manager Apps
     * Basic Tasks
-        * [Theming](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
+        * 
         * Moving a widget
         * Adding a widget
+* Akumina Foundation Site
+    * Rail Framework
+        * [Add item](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
+        * [Alter Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
+    * Themes
+        * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
+        * [Alter Styles](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
+
 * Multilingual support
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
     * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/InterChange-framework-language-awareness)
