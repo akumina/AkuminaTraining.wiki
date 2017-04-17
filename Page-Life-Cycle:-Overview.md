@@ -36,7 +36,7 @@ The Akumina.Digispace.ConfigurationContext is an object that stores information 
 * IsMultiLingualEnabled
 
 ### Akumina.Digispace.UserContext
-The Akumina.Digispace.UserContext is an object that stores information about the current User. The following properties are available to retrieve from OOB:
+The Akumina.Digispace.UserContext is an object that stores information about the current User. We can retrieve information from the UserContext to create a user specific experience. The following properties are available to retrieve from OOB:
 * userSharePointGroups
 * userGroups
 * userProperties
