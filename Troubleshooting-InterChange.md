@@ -61,3 +61,4 @@ Corresponding ERROR: **The remote server returned an error: (401) Unauthorized.*
 
 # Runtime Issues
 All other runtime issues encountered will be written to the log, located in **[InterchangePath]/logs/**.
+![log](https://akumina.azureedge.net/wiki/training/images/troubleshooting/troubleshooting.png)
