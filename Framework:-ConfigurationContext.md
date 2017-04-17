@@ -26,7 +26,7 @@ console.log(Akumina.Digispace.ConfigurationContext.OurProperty);
 ```
 
 ## Out-Of-The-Box Properties
-The ConfigurationContext object comes with multiple out-of-the-box properties that are populated by the Akumina Foundation Site automatically. We list them below.
+The ConfigurationContext object comes with multiple out-of-the-box properties. We list them below.
 * Settings
 * TemplateFolderName
 * TemplateCoreFolderName
