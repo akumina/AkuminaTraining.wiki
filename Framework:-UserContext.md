@@ -1,5 +1,5 @@
 ## Overview
-The Akumina.Digispace.UserContext is an object that stores information about the current User. We can retrieve information from the UserContext to create a user specific experience. 
+The **UserContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current User. The UserContext can be called from within widget code or the Page Life Cycle to create a user specific experience.
 
 ### Retrieving Data
 We can retrieve data from a UserContext property by calling the **Akumina.Digispace.UserContext** object followed by the name of the desired property. Use the example below as a model:
@@ -26,7 +26,7 @@ console.log(Akumina.Digispace.UserContext.OurProperty);
 ```
 
 ## Out-Of-The-Box Properties
-The following properties are available to retrieve from OOB:
+The UserContext object comes with multiple out-of-the-box properties that are populated by the Akumina Foundation Site automatically. We list them below.
 * userSharePointGroups
 * userGroups
 * userProperties
