@@ -19,7 +19,7 @@ Welcome to the AkuminaTraining wiki!
     * Creating an AppManager App from a SharePoint List
     * Assigning permissions to AppManager and Apps
     * Site Provisioning
-    * Troubleshooting
+    * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-InterChange)
 * Widget Management and Component Overview
     * Widget Creation and Management
     * OOTB Widgets Overview
@@ -36,12 +36,12 @@ Welcome to the AkuminaTraining wiki!
         * Etc.
 * Site Architecture
     * Framework Overview
-        * Integration Points
+        * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
         * Configuration
         * Debugging
         * Loader
         * Page Life Cycle
-        * Eventing
+        * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
         * Caching
     * Rail Framework
     * Dashboard framework
@@ -63,12 +63,12 @@ Welcome to the AkuminaTraining wiki!
 * Building and Deploying Walkthrough
     * [Widget Build Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
     * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
-    * Creating your own widget 
+    * [Creating your own widget ](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
     * Rail management
     * Dashboard widgets
-    * Content App SDK 
-    * Custom Site Provisioning SDK
-    * Custom Page Lifecycle Steps
-    * People Fetcher
+    * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Main-Components)
+    * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
+    * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+    * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
     * Other solutions
 * Q&A and Wrap Up Session
