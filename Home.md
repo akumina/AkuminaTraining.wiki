@@ -51,7 +51,7 @@ Welcome to the AkuminaTraining wiki!
         * Moving a widget
         * Adding a widget
 * Multilingual support
-    * Overview
+    * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
     * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/InterChange-framework-language-awareness)
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
