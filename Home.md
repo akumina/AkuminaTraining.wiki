@@ -23,7 +23,7 @@ Welcome to the AkuminaTraining wiki!
 * Widget Management and Component Overview
     * [Widget Creation and Management](http://www.youtube.com/embed/kppcAS3XhBc?autoplay=1)
         * Basic Tasks
-            * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-
+            * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
     * OOTB Widgets Overview
         * Content Block
