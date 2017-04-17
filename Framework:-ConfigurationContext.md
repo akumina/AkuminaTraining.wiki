@@ -1,8 +1,8 @@
 ## Overview
-The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current Akumina Foundation Site. 
+The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about the configuration of the Akumina Foundation Site. Data for the ConfigurationContext is drawn from the DigispaceConfigurationIDS_AK and is initialized when the Akumina Foundation Site is deployed.
 
 ### Retrieving Data
-We can retrieve data from a UserContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
+We can retrieve data from a ConfigurationContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
 
 ```javascript
 //Get the theme property
