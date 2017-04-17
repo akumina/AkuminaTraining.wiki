@@ -1,9 +1,9 @@
 ## Overview
 The Akumina Foundation Site is an accelerator site fully integrated with the Akumina Platform. The Akumina Foundation Site hosts a personalized experience for each user based on their location and role, utilizes numerous out-of-the-box widgets, renders responsively on any device, delivers multilingual content and media controlled by the Akumina AppManager, and is accessible to customizations through the Akumina Developer Framework.
 
-<insert image here>
+![image 1](https://akumina.azureedge.net/wiki/training/images/foundation/image1.png)
 
-<insert image here>
+![image 2](https://akumina.azureedge.net/wiki/training/images/foundation/image2.png)
 
 ## Common Actions
 Below are listed some common actions users can take to customize an Akumina Foundation Site.
