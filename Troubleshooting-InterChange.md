@@ -58,3 +58,6 @@ Corresponding ERROR: **Cannot construct a X509SigningCredentials instance for a 
 
 ```
 Corresponding ERROR: **The remote server returned an error: (401) Unauthorized.**
+
+# Runtime Issues
+All other runtime issues encountered will be written to the log, located in **[InterchangePath]/logs/**.
