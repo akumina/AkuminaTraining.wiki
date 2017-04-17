@@ -47,7 +47,7 @@ Welcome to the AkuminaTraining wiki!
     * Dashboard framework
     * Manager Apps
     * Basic Tasks
-        * Theming
+        * [Theming](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
         * Moving a widget
         * Adding a widget
 * Multilingual support
