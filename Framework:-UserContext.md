@@ -1,5 +1,5 @@
 ## Overview
-The **UserContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current User. The UserContext can be called from within widget code or the Page Life Cycle to create a user specific experience.
+The **UserContext** is an object accessible throughout the Akumina Foundation Site that stores information about the current User. The UserContext object is initialized during the Page Life Cycle and populated by the People Directory Source, be it the Azure Active Directory, SharePoint Profiles, or a custom user source. The UserContext can be called from within widget code or the Page Life Cycle to create a user specific experience.
 
 ### Retrieving Data
 We can retrieve data from a UserContext property by calling the **Akumina.Digispace.UserContext** object followed by the name of the desired property. Use the example below as a model:
@@ -26,7 +26,7 @@ console.log(Akumina.Digispace.UserContext.OurProperty);
 ```
 
 ## Out-Of-The-Box Properties
-The UserContext object comes with multiple out-of-the-box properties that are populated by the Akumina Foundation Site automatically. We list them below.
+The UserContext object comes with multiple out-of-the-box properties, we list them below.
 * userSharePointGroups
 * userGroups
 * userProperties
