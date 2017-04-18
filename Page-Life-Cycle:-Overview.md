@@ -10,46 +10,4 @@ function MyCustomStep() {
 }
 ```
 ## Context Objects
-Steps within the page life cycle can retrieve and update information within the Akumina.Digispace.ConfigurationContext and Akumina.Digispace.UserContext objects.
-
-### Akumina.Digispace.ConfigurationContext
-The Akumina.Digispace.ConfigurationContext is an object that stores information about the current Digital Workplace Site. The following properties are available to retrieve from OOB.
-* Settings
-* TemplateFolderName
-* TemplateCoreFolderName
-* GraphClientId
-* GraphSubscriptionId
-* SiteLogoObj
-* InterchangeURL
-* InterchangeLoginURL
-* CachingStrategyInterval
-* DepartmentSiteMap
-* GoogleMapKey
-* SkypeApiKey
-* SkypeApiKeyCC
-* TenantUrl
-* EnableAzureAD
-* EnableDebugMode
-* InterchangeQueryKey
-* Theme
-* SearchPageExclusionList
-* IsMultiLingualEnabled
-
-### Akumina.Digispace.UserContext
-The Akumina.Digispace.UserContext is an object that stores information about the current User. We can retrieve information from the UserContext to create a user specific experience. The following properties are available to retrieve from OOB:
-* userSharePointGroups
-* userGroups
-* userProperties
-* Department
-* AdditionalDepartments
-* DisplayName
-* City
-* JobTitle
-* State
-* PostalCode
-* GraphUserId
-* LoginName
-* Photo
-* IsExternal
-* CanEditPage
-* IsLiveMode
+Steps within the page life cycle can retrieve and update information within the [Akumina.Digispace.ConfigurationContext](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext) and [Akumina.Digispace.UserContext](https://github.com/akumina/AkuminaTraining/wiki/Framework:-UserContext) objects.
