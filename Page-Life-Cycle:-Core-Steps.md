@@ -100,6 +100,10 @@ If Azure AD is enabled, fetch user properties. Else, just fetch the page level p
 * /loader/onexecuted/
 
 ## Fetching Page Permissions
+If the Fetch Page Permissions flag is enabled in the Configuration Context, page level permissions are set within the User Context.
+
+**Events fired**
+* /loader/onexecuted/
 
 ## Prepare Widgets List
 
