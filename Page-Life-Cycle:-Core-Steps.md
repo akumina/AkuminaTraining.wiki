@@ -21,6 +21,14 @@ Loads the Digispace Configuration values from the DigispaceConfigurationIDS_AK l
 * /loader/onexecuted/
 
 ## Fetching Async Lists
+Initiates several asynchronous steps
+### GetWidgetTypes
+Returns the Widget types registered in Widgets_AK
+### GetWidgetInstances
+Returns the Widget Instances from WidgetProperties_AK
+### GetActiveLanguages
+Retrieves Languages that are enabled on the site
+
 
 ## Detect Multiple SiteVisible Languages
 Determines whether or not the site has Multilingual enabled and sets a flag within the Akumina.Digispace.ConfigurationContext object accordingly
