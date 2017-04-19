@@ -30,13 +30,16 @@ function helloWorldCallback(item) {
 Upload the newly modified digitalworkplace.custom.js file to **/Style Library/DigitalWorkplace/JS/**
 ### Rail Manager
 In AppManager, Go to the Management Apps Tab and click **Rail Manager**
-[rail 9](https://akumina.azureedge.net/wiki/training/images/theme/rail9.png)
+
+![rail 9](https://akumina.azureedge.net/wiki/training/images/theme/rail9.png)
 
 Click **Add New** button and fill in the details for the Rail Item
-[rail 10](https://akumina.azureedge.net/wiki/training/images/theme/rail10.png)
 
-[rail 11](https://akumina.azureedge.net/wiki/training/images/theme/rail11.png)
+![rail 10](https://akumina.azureedge.net/wiki/training/images/theme/rail10.png)
+
+![rail 11](https://akumina.azureedge.net/wiki/training/images/theme/rail11.png)
 
 ### Result
 Navigate back to your Digital Workplace Site. Refresh the Cache and refresh your browser. You new Rail Icon will appear.
-[rail 12](https://akumina.azureedge.net/wiki/training/images/theme/rail12.png)
+
+![rail 12](https://akumina.azureedge.net/wiki/training/images/theme/rail12.png)
