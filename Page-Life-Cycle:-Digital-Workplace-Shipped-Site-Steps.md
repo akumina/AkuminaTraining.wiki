@@ -14,6 +14,12 @@ Added after Get Loading Template
 **Events fired:**
 * /loader/onexecuted/
 
+## Initialize Search Page
+Binds Events on the Search Page.
+
+**Events fired:**
+* /loader/onexecuted/
+
 ## Initializing Rail
 Retrieves Rail Items from Cache or Rail_AK list if the cache is empty.
 Added after Fetching User Properties
