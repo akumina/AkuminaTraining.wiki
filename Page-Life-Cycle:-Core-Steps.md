@@ -106,6 +106,10 @@ If the Fetch Page Permissions flag is enabled in the Configuration Context, page
 * /loader/onexecuted/
 
 ## Prepare Widgets List
+Retrieves Widget Instances associated with the site language.
+
+**Events fired**
+* /loader/onexecuted/
 
 ## Initialize Widgets
 Initializes widget instances on the page.
@@ -145,5 +149,13 @@ Initializes Akumina Editing buttons in the bottom left corner
 * /loader/onexecuted/
 
 ## Resume Main Window Loader
+Calls Main Window Loader to resume progress if all iframe loaders are finished.
+
+**Events fired:**
+* /loader/onexecuted/
 
 ## Auth Set Akumina Logo
+While on the AuthServicePage, this step sets the logo
+
+**Events fired:**
+* /loader/onexecuted/
