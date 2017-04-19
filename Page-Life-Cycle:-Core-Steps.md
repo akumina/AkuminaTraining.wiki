@@ -28,6 +28,8 @@ Returns the Widget types registered in Widgets_AK
 Returns the Widget Instances from WidgetProperties_AK
 ### GetActiveLanguages
 Retrieves Languages that are enabled on the site
+### SetInterchangeLoginURL
+Sets Interchange Login URL
 
 
 ## Detect Multiple SiteVisible Languages
