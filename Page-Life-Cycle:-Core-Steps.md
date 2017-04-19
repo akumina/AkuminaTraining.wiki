@@ -7,11 +7,20 @@ Clears the local cache while saving the current site id and site url.
 **Events fired:**
 * /loader/onexecuted/
 
+## Display Loader
+Checks if there are any cached steps. If not, displays the loader icon.
+
+**Events fired:**
+* /loader/showloading/
+* /loader/onexecuted/
+
 ## Fetching Digispace Configuration
 Loads the Digispace Configuration values from the DigispaceConfigurationIDS_AK list into the current Akumina.Digispace.ConfigurationContext object. 
 
 **Events fired:**
 * /loader/onexecuted/
+
+## Fetching Async Lists
 
 ## Detect Multiple SiteVisible Languages
 Determines whether or not the site has Multilingual enabled and sets a flag within the Akumina.Digispace.ConfigurationContext object accordingly
@@ -29,13 +38,6 @@ Determines the language to be used on the site from the UserContext. Loads the l
 Loads AdditionalMasterMarkup.html and appends it to the page.
 
 **Events fired:**
-* /loader/onexecuted/
-
-## Display Loader
-Checks if there are any cached steps. If not, displays the loader icon.
-
-**Events fired:**
-* /loader/showloading/
 * /loader/onexecuted/
 
 ## Event Subscription
@@ -87,11 +89,9 @@ If Azure AD is enabled, fetch user properties. Else, just fetch the page level p
 **Events fired:**
 * /loader/onexecuted/
 
-## Load Widgets
-Loads properties for widget instances from WidgetProperties_AK
+## Fetching Page Permissions
 
-**Events fired:**
-* /loader/onexecuted/
+## Prepare Widgets List
 
 ## Initialize Widgets
 Initializes widget instances on the page.
@@ -129,3 +129,7 @@ Initializes Akumina Editing buttons in the bottom left corner
 
 **Events fired:**
 * /loader/onexecuted/
+
+## Resume Main Window Loader
+
+## Auth Set Akumina Logo
