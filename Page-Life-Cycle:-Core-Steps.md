@@ -1,5 +1,8 @@
-# Core Steps
-The Digital Workplace Framework has the following steps built into its core. The core step names are listed in order of execution.
+## Applies to
+Digital Workplace 3.3.0.0 and later
+
+## Overview
+The Akumina Framework has the following steps built into its core. The core step names are listed in order of execution.
 
 ## Auto Clear Local Cache
 Clears the local cache while saving the current site id and site url.
