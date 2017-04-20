@@ -2,22 +2,8 @@
 Digital Workplace 3.3.0.0 and later
 
 ## Overview
-Akumina Widgets can work with any custom SharePoint site as long as the following prerequisites are completed:
-### Akumina Framework JS Files are in the Style Library
-The following JS files need to be uploaded to the path **~sitecollection/Style Library/DigitalWorkplace/js/**
-* digitalworkplace.vendor.min.js
-* digitalworkplace.vendor-nomin.js
-* digitalworkplace.min.js
-* digitalworkplace.shippedsite.min.js
-* digitalworkplace.custom.js
+After the Akumina Foundation Site is deployed to a SharePoint Site, Custom Masterpages on that site can be enabled to use Akumina Widgets as long as the following references are added to the MasterPage between the ```</head>``` and ```<body>``` tags of the masterpage.
 
-### Akumina Framework CSS Files are in the Style Library
-The following CSS files need to be uploaded to the path **~sitecollection/Style Library/DigitalWorkplace/css/**
-* digitalworkplace.css
-* digitalworkplace.custom.css
-
-### Akumina Framework References are in the MasterPage
-The following block of references needs to be pasted between the ```</head>``` and ```<body>``` tags of your masterpage
 ```html
 <!--MS:<SharePoint:ScriptLink ID="ScriptLink1000" Name="~sitecollection/_layouts/15/MicrosoftAjax.js" runat="server">-->
 <!--ME:</SharePoint:ScriptLink>-->
@@ -36,5 +22,12 @@ The following block of references needs to be pasted between the ```</head>``` a
 <!--ME:</SharePoint:CssRegistration>-->
 <!--MS:<SharePoint:CssRegistration ID="CssRegistration3" Name="&#60;% $SPUrl:~sitecollection/Style Library/DigitalWorkplace/css/digitalworkplace.custom.css %&#62;" runat="server">-->
 <!--ME:</SharePoint:CssRegistration>-->
+```
+
+### Note for Custom Masterpages in IE
+When using a Custom Masterpage on an Akumina Foundation Site in Internet Explorer you will need the following ```<meta>``` tags between the ```<head></head>``` tags of your masterpage
+```html
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<meta http-equiv="X-UA-Compatible" content="IE=10" />
 ```
 
