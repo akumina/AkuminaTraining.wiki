@@ -1,4 +1,4 @@
-Welcome to the AkuminaTraining wiki!
+Welcome to the Akumina Developer Training wiki!
 
 # AkuminaTraining
 
