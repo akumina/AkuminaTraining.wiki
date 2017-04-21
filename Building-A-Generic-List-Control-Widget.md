@@ -1,5 +1,5 @@
 # Overview
-In this document we will go through an example of using the Akumina Widget framework to build a Generic List Widget (GLC). A GLC is a widget that will utilized data that is stored within a SharePoint list on your Digital Workplace site. The Widget Definitions is already predefined within our framework so the only elements you will need to create are:
+In this document we will go through an example of using the Akumina Widget framework to build a Generic List Widget (GLC). A GLC is a widget that will utilized data that is stored within a SharePoint list on your Akumina Foundation site. The Widget Definitions is already predefined within our framework so the only elements you will need to create are:
 * The SharePoint List, which stores the data
 * The Callback, which retrieves the data
 * The Template, which displays the data
