@@ -1,5 +1,5 @@
 # Overview
-Using the Site Creator SDK, it is sometimes necessary to replace values in deployed assets. An example of this is when deploying an image, you want to have a list item reference that image URL. The tokens exist to support such a use case. The Site Creator SDK supports multiple tokens which are replaced with site specific values upon deployment.
+Using the Deployment Manager SDK, it is sometimes necessary to replace values in deployed assets. An example of this is when deploying an image, you want to have a list item reference that image URL. The tokens exist to support such a use case. The Deployment Manager SDK supports multiple tokens which are replaced with site specific values upon deployment.
 
 ## List.xml & Update.xml
 Tokens that we support within the List.xml and Update.xml.
