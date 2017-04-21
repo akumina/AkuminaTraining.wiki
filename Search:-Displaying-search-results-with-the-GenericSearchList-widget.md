@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.4.0.0 and later
+Akumina Foundation 3.4.0.0 and later
 
 ## Overview
 In this document we will go through an example of using the Generic Search List Widget to display search results. The widget utilizes data that is stored inside the SharePoint search index. The Widget Definition is already predefined within our framework so the only elements you will need to set and/or create are:
@@ -14,9 +14,9 @@ In this document we will go through an example of using the Generic Search List 
 1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
 3. Paste the Callback within digitalworkplace.custom.js
 4. Upload the updated digitalworkplace.custom.js to the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
-5. In the Management Apps tab of Interchange, click on the View Manager. Click "Add New". In the left pane navigate to 
+5. In the Management Apps tab of AppManager, click on the View Manager. Click "Add New". In the left pane navigate to 
 "/DigitalWorkplace/Content/Templates/Search/" for the folder path. Click "Choose File", navigate to your custom template (DocumentsSearch.html). Click "Save".
-6. In the Management Apps tab of Interchange, click on the Widget Manager app. Then in the list of Widgets find the GenericSearchList widget. Click **Edit**. Add the newly added template to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
+6. In the Management Apps tab of AppManager, click on the Widget Manager app. Then in the list of Widgets find the GenericSearchList widget. Click **Edit**. Add the newly added template to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
 7. In the Manage Widgets window, find the GenericSearchList widget and click its **View Widget Definitions** button. Then click on **Add New**. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click **Save & Exit**
 8. Copy the Widget Snippet of your Widget Instance.
 9. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
