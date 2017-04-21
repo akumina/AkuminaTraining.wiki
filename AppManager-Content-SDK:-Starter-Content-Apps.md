@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0 and later
+Akumina Foundation 3.3.0.0 and later
 
 # Starter Content Apps
 ## Simple Content App
@@ -17,12 +17,12 @@ The Standard Content App is most likely the default use for many of your Content
 
 # Adding You Content App to Interchange
 ## Content App Packaging
-Namespace of class inheriting from IContentApp should match your Controllers. Build the solution. A Zip file will be created from the build. This is will be uploaded to InterChange to integrate your Content App.
+Namespace of class inheriting from IContentApp should match your Controllers. Build the solution. A Zip file will be created from the build. This is will be uploaded to AppManager to integrate your Content App.
 
 ![image 13](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image13.png)
 
 ## Uploading Your Content App Package
-1. Log into Interchange
+1. Log into AppManager
 2. Click on Admin Tab
 3. Choose **Content App Type Registration**
 4. Click on **Upload new Content App package**
@@ -55,7 +55,7 @@ Default Value: C:\temp
 ## Enabling/Disabling your Content App
 1. Log into Interchange
 2. Click on Admin Tab
-3. Choose **Contet App Type Registration**
+3. Choose **Content App Type Registration**
 4. You should see your new Content App Type in the list with a checkbox next to it
 5. Simply check the box to enable the app and click on **Save** or **Save & Exit**
 
