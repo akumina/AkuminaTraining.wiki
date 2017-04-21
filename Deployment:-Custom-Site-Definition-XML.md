@@ -1,5 +1,5 @@
 # Custom Site Definition XML
-We use xml files throughout our SampleSite to provide information about our site to the Digital Workplace Deployment App. Here we will go into detail about customizing them.
+We use xml files throughout our SampleSite to provide information about our site to the Deployment App. Here we will go into detail about customizing them.
 
 ### ContentTypes.xml
 We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. Below is a sample ContentTypes.xml
@@ -134,7 +134,7 @@ Additionaly, multiple Content Editor Web Parts can be placed within the same Web
 ```
 
 ### PageLayouts – Elements.xml
-When we add new .aspx files to the PageLayouts folder, we need to customize the Elements.xml file, which informs the Digital Workplace Deployment App of what layouts to deploy. Below is a sample Elements.xml file.
+When we add new .aspx files to the PageLayouts folder, we need to customize the Elements.xml file, which informs the Deployment Manager App of what layouts to deploy. Below is a sample Elements.xml file.
 ```xml
 <pagelayouts>
   <pagelayout name="DigitalWorkspace1ColumnPageLayout.aspx" folder="" title="Digital   Workspace 1 Column Page Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
