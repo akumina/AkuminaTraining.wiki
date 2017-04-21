@@ -1,11 +1,11 @@
 ## Applies to
-Digital Workplace 3.4.0.0 and above
+Akumina Foundation 3.4.0.0 and later
 
 ## Download
 You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/CustomPeopleFetcher/CustomPeopleFetcher.zip)
 
 ## Overview
-The Digital Workplace allows easy integration of Users from a variety of data sources into a Digital Workplace Site. The Interchange App Manager has the powerful People Directory Sync app, a management app which enables an administrator to determine the set of users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
+The Akumina Framework allows easy integration of Users from a variety of data sources into a Akumina Foundation Site. The AppManager has the powerful People Directory Sync app, a management app which enables an administrator to determine the set of users that are accessible to widgets on the site. Out of the box, the People Directory Sync App can pull users from Azure Active Directory or SharePoint User Profiles.
 ![image 0](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image0.png)
 
 
@@ -176,11 +176,11 @@ Open your Hosted Interchange files, either in File Explorer if you are locally h
 ![image 4](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image4.png)
 
 ### Creating a temp folder
-Within the root of your Hosted Interchange files create a folder called **temp**
+Within the root of your Hosted AppManager files create a folder called **temp**
 ![image 5](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image5.png)
 
 ### Altering your interchange.settings.config
-Locate your **interchange.settings.config** file within the root of your Hosted Interchange files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
+Locate your **interchange.settings.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following key between the ```<appSettings></appSettings>``` tags.
 
 ```xml
 <add key="akumina:tempuploadpath" value="C:\akumina\3.4.1703.1423-InterChange\temp" />
@@ -193,7 +193,7 @@ Within Interchange, go to the People Directory Sync app inside the Management Ap
 ![image 7](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image7.png)
 
 ### Result
-Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Digital Workplace Site. Refresh the Cache and the page. You should see the profile for your custom user **John Doe**.
+Once the People Directory Sync has finished syncing users navigate to the Directory.aspx page on your Akumina Foundation Site. Refresh the Cache and the page. You should see the profile for your custom user **John Doe**.
 ![image 8](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image8.png)
 
 ## Download
