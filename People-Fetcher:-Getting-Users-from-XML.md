@@ -159,7 +159,7 @@ Any additional options for the User Synchronization are set here.
 As this current example is retrieving user data from an xml file, we've created the **Read** helper method to parse the xml information and return it within a **List<PeopleDirectoryUser>** list object.
 
 ## Walkthrough
-We will use the code snippets reviewed above to sync the John Doe user to our Digital Workplace People Directory control. The following example will be done with a locally hosted instance of Interchange. The same steps can be followed for Azure Hosted Interchange by accessing your files through an FTP manager.
+We will use the code snippets reviewed above to sync the John Doe user to our Akumina Foundation People Directory control. The following example will be done with a locally hosted instance of Interchange. The same steps can be followed for Azure Hosted Interchange by accessing your files through an FTP manager.
 
 ### Creating your Users XML file
 Copy and paste the xml snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher%3A-Getting-Users-from-XML/#defining-users-in-xml) into an xml document. Save it as **export.xml**. Open your Hosted Interchange files. Copy your export.xml file and paste it inside of the SiteDefinitions folder within your Hosted Interchange files.
