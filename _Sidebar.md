@@ -1,1 +1,1 @@
-[Akumina Training Agenda](https://github.com/akumina/AkuminaTraining/wiki)
+[Akumina Developer Training](https://github.com/akumina/AkuminaTraining/wiki)
