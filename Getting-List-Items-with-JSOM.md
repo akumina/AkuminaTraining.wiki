@@ -1,5 +1,5 @@
 # Applies to
-Digital Workplace 3.4 and above
+Akumina Foundation 3.4 and above
 
 # Overview
 The GetList method of the Akumina.Digispace.Data.SharePoint object is an addition to the Akumina Framework that provides an easier and cleaner way for developers to retrieve data from lists within SharePoint JSOM. This results in list retrieval code that is easier to write, understand, and modify than its standard JSOM counterpart.
