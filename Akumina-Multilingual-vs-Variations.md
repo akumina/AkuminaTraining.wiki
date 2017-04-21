@@ -4,7 +4,7 @@ The Multilingual feature offers a quantum leap over the current way SharePoint i
 # Managed content approach
 ![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
 
-InterChange has taken a very unique approach to the support of multilingual. As you can see in the image, we have language 1 and language 2, English and Spanish. The difference vs variations is there is one front end site, and one site collection, that supports both of these languages. We do not need a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
+AppManager has taken a very unique approach to the support of multilingual. As you can see in the image, we have language 1 and language 2, English and Spanish. The difference vs variations is there is one front end site, and one site collection, that supports both of these languages. We do not need a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
 
 With just one front end site, and one site collection, it makes the management and tracking of all the information, data, lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content.
 
@@ -15,7 +15,7 @@ In the left rail of our site, we have a number of different functions available,
 
 The way we accomplish this is through the use of tokens. Each language has an associated token file that is part of the system. In the token file is the definition for each one of the items, or labels, that exist within the site, whether they be the labels of the rail items, or some of the messages that are shown to users, or properties that show up in the widget manager - each one is defined in the token file.
 
-# Digital Workplace Multilingual Benefits
+# Akumina Foundation Site Multilingual Benefits
 * The multilingual feature can be used on any type of site.
 * A single page can display multiple languages
 * A site can have any number of languages in it. Each site can have a different number of languages
@@ -24,7 +24,7 @@ The way we accomplish this is through the use of tokens. Each language has an as
 * Multi language sites can exit at any level in the hierarchy.
 * No limit on language sources
 
-# Digital Workplace Multilingual Considerations
+# Akumina Foundation Site Multilingual Considerations
 * There is overhead involved in managing the tokens for translatable strings.
 * Machine Translation and XLIFF import/export coming soon
 
