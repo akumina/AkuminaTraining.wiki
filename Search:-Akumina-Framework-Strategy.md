@@ -1,8 +1,8 @@
 ## Applies to
-Digital Workplace 3.3 and later
+Akumina Foundation 3.3 and later
 
 ## Overview
-The Digital Workplace uses SharePoint for site search. There are 2 places where site search is used:
+The Akumina Foundation Site uses SharePoint for site search. There are 2 places where site search is used:
 * The Typeahead in the upper right of the site
 * The Search results page located at [site collection url]/Pages/Search.aspx
 
@@ -26,14 +26,14 @@ The page data is stored in the custom list PageData_AK in the root site of the s
 
 With the search data in this list, we use managed properties on the PageDataSiteId and PageDataTitle columns (and AkLanguageId if present) to search for content.
 
-## Digital Workplace Search
+## Akumina Foundation Search
 To find documents and pages, it is necessary to use both the traditional SharePoint search for documents, as well as searching the PageData_AK list for page content. Then we can apply a scope to the same. The relation ship is shown in the diagram below.
 
 ![search results](https://akumina.azureedge.net/wiki/training/images/search/Search%20Results.jpg)
 
 The result of these three clauses yields us the search results to be shown.
 
-## Digital Workplace Scopes
+## Akumina Foundation Scopes
 Our search uses 2 scopes, denoting the breadth of what structures the search should look in. These attach specific conditions to the typeahead.
 
 | Scope         | Description           | Condition|
