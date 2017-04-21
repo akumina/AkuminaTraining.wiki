@@ -1,5 +1,5 @@
 # Applies to
-Digital Workplace 3.4 and above
+Akumina Foundation 3.4 and above
 
 # Akumina.CamlQueryBuilder.Build
 The CAML Query Builder is an addition to the Akumina Framework that provides an easy way of generating CAML Queries. This frees up the developer from having to write XML by hand, or Googling CAML syntax to get a valid CAML query.
