@@ -6,7 +6,7 @@ We will create a custom step that retrieves the first value in the Test_AK list.
 2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 3. Paste the Code within digitalworkplace.custom.js
 4. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-5. Navigate to a page on your Digital Workplace site
+5. Navigate to a page on your Akumina Foundation site
 6. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 7. Refresh the page. The alert should fire.
 
