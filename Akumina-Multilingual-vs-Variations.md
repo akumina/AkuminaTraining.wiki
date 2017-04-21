@@ -41,3 +41,10 @@ In addition:
 * The source and target variation sites exist at the same level within the site hierarchy, one level down from the variations root site. 
 * You have only one source variation site per site collection. 
 * A site cannot be both a source and a target site. You can sync content from a source variation site to one or more target variation sites, but you cannot sync content from one target variation site to another target variation site. For example, if you have a source variation site in English (United States), and a target variation site in French (France), which has a French (Canada) site below it, the variations feature will only sync content from the English (United States) source variation site to the French (France) target variation site. The variations feature cannot also sync content from the French target variation site to the French (Canada) site below it.
+
+## References
+See the following articles for more details on leveraging Multilingual within your Akumina Foundation Site
+* [Framework Language Awareness](https://github.com/akumina/AkuminaTraining/wiki/Multilingual:-Akumina-Framework-language-awareness)
+* [Multilingual Tokens](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
+* [Multilingual Language Instances](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
+
