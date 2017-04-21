@@ -313,3 +313,6 @@ MappingUser map = ContentApp.Service.GetCurrentUser();
 ViewBag.Items = new ConverterService().ConvertListingItems(response.RelevantResults);
 ```
 
+## Build your own Content App
+See the following article to build your own custom Content App.
+* [Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Starter-Content-Apps)
