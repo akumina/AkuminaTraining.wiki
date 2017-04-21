@@ -5,7 +5,7 @@ We will create a custom step that retrieves the login name of the user as well a
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint 
 2. Paste the Code within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-4. Navigate to a page on your Digital Workplace site
+4. Navigate to a page on your Akumina Foundation site
 5. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
 6. Refresh the page. The alert should fire. Inspect the page and enter Akumina.Digispace.UserContext.MyCustomProperty into the console to view your property
 
