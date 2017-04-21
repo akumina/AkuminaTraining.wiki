@@ -1,11 +1,11 @@
 ## Applies to
-Digital Workplace 3.3.0.0 and above
+Akumina Foundation 3.3.0.0 and above
 
 ## Download
-You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
+You can download the code the for SampleSite project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
 
 ## Overview
-The [Site Creator SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
+The [Deployment Manager SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
 * Subsite Definitions require User Input for the **Title**, **Url**, and whether or not to **Inherit Permissions**
 * Subsite Definitions require a step that creates a new Subsite from user inputs
 * Subsite Definitions do not need to provision branding files
@@ -15,7 +15,7 @@ The [Site Creator SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Crea
 The following article will go through the elements of a basic subsite definition
 
 ## The C# class inheriting the SiteProvisionerSiteBase class
-This file inherits the SiteProvisionerSiteBase class and assembles our step classes into a list of steps which is seen in the Site Creator App UI. We will cover the differences between a [root site definition](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#the-c-class-inheriting-the-siteprovisionersitebase-class) and the subsite definition here. A sample subsite instance, SampleSubSite.cs, is shown below.  
+This file inherits the SiteProvisionerSiteBase class and assembles our step classes into a list of steps which is seen in the Deployment Manager App UI. We will cover the differences between a [root site definition](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#the-c-class-inheriting-the-siteprovisionersitebase-class) and the subsite definition here. A sample subsite instance, SampleSubSite.cs, is shown below.  
 ```c#
 public class SampleSubSite : SiteProvisionerSiteBase
     {
@@ -124,7 +124,7 @@ The ContentEditor folder contains the ContentEditor.xml file, we need this for d
 The ListDefinitions folder contains information that the Site Creator App uses to create lists on the subsite. This information is stored in an xml file called [Lists.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#listsxml). 
 
 ### PageContent
-The PageContent folder contains information that the Site Creator App will use to add content to the pages we create. This information is stored within an xml file called [pages.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagesxml).
+The PageContent folder contains information that the Deployment Manager App will use to add content to the pages we create. This information is stored within an xml file called [pages.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagesxml).
 
 ### Pages
 The Pages folder designates the pages that are deployed to the Pages Library of our subsite. This information is stored within an xml file called [Elements.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagelayouts--elementsxml). Our pages will need to reference layouts that are deployed on the root site.
@@ -347,4 +347,4 @@ if ((typeof SiteCreator.SampleSubSite) === 'undefined') {
 The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. See [UploadFiles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#uploadfiles) for more details.
 
 ## Download
-You can download the code the for SampleSite SiteCreator project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
+You can download the code the for SampleSite project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
