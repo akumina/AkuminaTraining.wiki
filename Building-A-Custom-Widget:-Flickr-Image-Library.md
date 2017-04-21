@@ -236,7 +236,7 @@ Selected
 ![image 23](https://akumina.azureedge.net/wiki/training/images/custom_widget/image23.png)
 
 ## Widget Manager - Change the Property Value
-In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your FlickrWidget to bring up the Widget Manager. Change the tags value to havanese. Click Update.
+In your Akumina Foundation Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your FlickrWidget to bring up the Widget Manager. Change the tags value to havanese. Click Update.
 
 ![image 24](https://akumina.azureedge.net/wiki/training/images/custom_widget/image24.png)
 ![image 25](https://akumina.azureedge.net/wiki/training/images/custom_widget/image25.png)
