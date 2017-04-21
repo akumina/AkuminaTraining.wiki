@@ -1,6 +1,6 @@
 # OOB Digital Workplace Events
 
-The following are events that are already fired within the Digital Workplace framework that you can subscribe functions to.
+The following are events that are already fired within the Akumina Framework that you can subscribe functions to.
 
 ## Loader
 
