@@ -1,5 +1,5 @@
 # Overview
-In our code, we can leverage the built in Digital Workplace eventing framework to easily create, fire, and handle custom events.
+In our code, we can leverage the built in Akumina Foundation eventing framework to easily create, fire, and handle custom events.
 
 ## Subscribe
 When we 'Subscribe' to an event, we specify a function that will listen for the event. To subscribe to an event we will use the format below
@@ -37,4 +37,8 @@ Akumina.Digispace.AppPart.Eventing.Subscribe('/sample/coolevent/', SampleFunctio
 
 Akumina.Digispace.AppPart.Eventing.Publish('/sample/coolevent/',  "Really cool input");
 ```
+
+## References
+See the article below for a list of all out-of-the-box Akumina Foundation Events
+* [OOB Akumina Foundation Events](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-OOB-Digital-Workplace-Events)
 
