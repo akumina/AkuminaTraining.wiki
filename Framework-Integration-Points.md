@@ -2,9 +2,9 @@ Use the following table to help guide your training in the Akumina Framework.
 
 |**Name**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
-|Site Creator| You want to use the Site Creator to deploy custom branding | Use a custom site definition to deploy to a site. See: [Site Creator: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components)|
-|Site Creator| You want to use the Site Creator to deploy a custom subsite | Use a custom subsite definition to deploy to a subsite. See: [Site Creator: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Subsite-Definitions)|
-|Site Creator| You want to use the Site Creator to provision a custom list to the a site | Create your list within your site definition's list.xml. See: [Site Creator: Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML)|
+|Deployment Manager| You want to use the Deployment Manager to deploy custom branding | Use a custom site definition to deploy to a site. See: [Deployment Manager: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)|
+|Deployment Manager| You want to use the Deployment Manager to deploy a custom subsite | Use a custom subsite definition to deploy to a subsite. See: [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)|
+|Deployment Manager| You want to use the Deployment Manager to provision a custom list to the a site | Create your list within your site definition's list.xml. See: [Deployment Manager: Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)|
 |People Fetcher| For the people directory, you want to use user information from an XML file. | Use a custom people fetcher to ingest user information from an external source. See: [Getting Users from XML](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML) |
 |Page life cycle| You want to add in a step to the page lifecycle to alter the user context| Create a custom step that accessing the UserContext Object. See: [Page Life Cycle: Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)|
 |Page life cycle| You want to add in a step that grabs data from a list in SharePoint| Create a custom step that queries a SharePoint list. See: [Page Life Cycle: Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)|
@@ -23,7 +23,7 @@ Use the following table to help guide your training in the Akumina Framework.
 |Theming| You want to customize the theme of your site. | Create a new theme.css file and upload it to the site. See: [Modifying a Digital Workplace Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)|
 |Theming| You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See: [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)|
 |CAML Query Helper| You want to create a custom query to retrieve list items for your widget. | Use the JSOM API helper Akumina.Digispace.Data.Sharepoint.GetList. [See CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)|
-|Interchange SDK| You want to create a custom content app for Interchange. | Use the Interchange SDK  See: [Interchange SDK Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Starter-Content-Apps)|
+|AppManager SDK| You want to create a custom content app for AppManager. | Use the AppManager SDK  See: [AppManager SDK Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Starter-Content-Apps)|
 |AppManager| You want to configure the AppManager for Load Balancing. | Follow the configuration steps in [Enabling Load Balancing](https://github.com/akumina/AkuminaTraining/wiki/AppManager:-Enabling-Load-Balancing)|
 
 
