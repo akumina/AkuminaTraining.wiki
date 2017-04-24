@@ -14,18 +14,18 @@ Welcome to the Akumina Developer Training wiki!  The agenda below has many topic
     * Medium
     * Large
 * AppManager Overview
-    * AppManager IA and [Global Settings](http://akumina.com/learning-center/#!Documents/globalsettings.htm)
+    * AppManager IA and [Global Settings*](http://akumina.com/learning-center/#!Documents/globalsettings.htm)
     * Various types of AppManager apps, how they are different and how they are managed.
-    * [Creating an AppManager App from a SharePoint List](http://akumina.com/learning-center/#!Documents/creatingmodifyingcontentapps.htm)
-    * [Assigning permissions to AppManager and Apps](http://akumina.com/learning-center/#!Documents/appmanagersettings.htm)
+    * [Creating an AppManager App from a SharePoint List*](http://akumina.com/learning-center/#!Documents/creatingmodifyingcontentapps.htm)
+    * [Assigning permissions to AppManager and Apps*](http://akumina.com/learning-center/#!Documents/appmanagersettings.htm)
     * [Site Provisioning](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
 * Widget Management and Component Overview
-    * [Widget Creation and Management](http://www.akumina.com/resource-center/multimedia/video/widgets/default.html)
+    * [Widget Creation and Management*](http://www.akumina.com/resource-center/multimedia/video/widgets/default.html)
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
-    * [OOTB Widgets Overview](http://akumina.com/learning-center/#!Documents/listofavailableakuminawidgets.htm)
+    * [OOTB Widgets Overview*](http://akumina.com/learning-center/#!Documents/listofavailableakuminawidgets.htm)
         * Content Block
         * Banner
         * QuickLinks
@@ -50,7 +50,7 @@ Welcome to the Akumina Developer Training wiki!  The agenda below has many topic
 * Akumina Foundation Site
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
     * Rail Framework
-        * [Add item](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
+        * [Add item*](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
         * [Alter Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
     * Themes
         * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
