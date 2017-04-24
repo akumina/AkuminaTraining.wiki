@@ -16,7 +16,7 @@ Akumina.AddIn.StockTickerWidget
 ```
 
 ## Creating a new Widget
-At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of InterChange and clicking on the **Widget Manager** app. Click **Add Widget**.
+At this point we will use the snippet and class name acquired that we acquired to create a new widget within the Widget Manager. Open up the Widget Manager by going to the Management Apps tab of AppManager and clicking on the **Widget Manager** app. Click **Add Widget**.
 
 ![image 12](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image12.png)
 
