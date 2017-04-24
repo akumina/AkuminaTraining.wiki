@@ -10,7 +10,7 @@ The Deployment Manager allows us to select from the different site definitions w
 Once we select a site definition, we are given the option to execute all of the deployment steps (Deploy All) or execute steps individually (execute).
 ![image 3](https://akumina.azureedge.net/wiki/training/images/site_creator/image3.png)
 
-Once we deploy all steps from our site collection, our branding objects will be deployed to the site. In example, the home page of our SharePoint site with some simple deployed branding is shown below.
+Once we deploy all steps from our site collection, our branding objects will be deployed to the site. For example, the home page of our SharePoint site with some simple deployed branding is shown below.
 ![image 4](https://akumina.azureedge.net/wiki/training/images/site_creator/image4.png)
 
 ### References
