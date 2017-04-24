@@ -50,7 +50,7 @@ Welcome to the Akumina Developer Training wiki!  The agenda below has many topic
 * Akumina Foundation Site
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
     * Rail Framework
-        * [Add item*](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
+        * [Add item](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
         * [Alter Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
     * Themes
         * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
