@@ -14,14 +14,14 @@ Welcome to the Akumina Developer Training wiki!
     * Medium
     * Large
 * AppManager Overview
-    * AppManager IA and Global Settings
+    * AppManager IA and [Global Settings](http://akumina.com/learning-center/#!Documents/globalsettings.htm)
     * Various types of AppManager apps, how they are different and how they are managed.
     * [Creating an AppManager App from a SharePoint List](http://akumina.com/learning-center/#!Documents/creatingmodifyingcontentapps.htm)
-    * [Assigning permissions to AppManager and Apps](http://akumina.com/resource-center/documents/admin/InterChange%20App%20Manager%20User%20Guide%20V3.4.pdf)
-    * [Site Provisioning](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
-    * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-InterChange)
+    * [Assigning permissions to AppManager and Apps](http://akumina.com/learning-center/#!Documents/appmanagersettings.htm)
+    * [Site Provisioning](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
+    * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
 * Widget Management and Component Overview
-    * [Widget Creation and Management](http://www.youtube.com/embed/kppcAS3XhBc?autoplay=1)
+    * [Widget Creation and Management](http://www.akumina.com/resource-center/multimedia/video/widgets/default.html)
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
