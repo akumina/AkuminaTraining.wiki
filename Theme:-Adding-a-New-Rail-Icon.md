@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0 and later
+Akumina Foundation 3.3.0.0 and later
 
 ## Walkthrough
 Below we'll step through adding a new Rail Icon. Before adding a new Icon via the Rail Manager we will need to create a custom View and Callback for it.
