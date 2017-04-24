@@ -1,6 +1,6 @@
-Welcome to the Akumina Developer Training wiki!
-
 # Akumina Developer Training
+
+Welcome to the Akumina Developer Training wiki!
 
 ## Training Agenda
 
