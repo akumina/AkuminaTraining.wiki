@@ -25,7 +25,7 @@ Welcome to the Akumina Developer Training wiki!
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
-    * OOTB Widgets Overview
+    * [OOTB Widgets Overview](http://akumina.com/learning-center/#!Documents/listofavailableakuminawidgets.htm)
         * Content Block
         * Banner
         * QuickLinks
