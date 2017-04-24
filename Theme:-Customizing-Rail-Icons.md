@@ -1,8 +1,8 @@
 ## Applies to
-Digital Workplace 3.3.0.0 and up
+Akumina Foundation Site 3.3.0.0 and up
 
 ## Overview
-The Digital Workplace Rail icons use a library called font awesome. The full selection of font awesome icons can be found at their site, which is located at [here](http://fontawesome.io/icons/). We can change the icon that is used via the Rail Manager within the InterChange app manager. The font awesome icons that are available for use out of the box are specified within our theme css files. We can change or add in new icons as needed via simple process.
+The Akumina Foundation Site Rail icons use a library called font awesome. The full selection of font awesome icons can be found at their site, which is located at [here](http://fontawesome.io/icons/). We can change the icon that is used via the Rail Manager within the AppManager. The font awesome icons that are available for use out of the box are specified within our theme css files. We can change or add in new icons as needed via simple process.
 
 ## Walkthrough
 In our example we will change the My Colleagues Rail icon.
@@ -25,12 +25,12 @@ Next, open orange.css in an editor and add the following code block. Save the fi
 ```
 Drag and drop custom.css into Style Library/DigitalWorkplace/CSS/themes. Publish it.
 
-### Updating Digital Workplace Configuration Settings
-Navigate to the Site Creator app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
+### Updating Akumina Foundation Configuration Settings
+Navigate to the Deployment Manager app within Interchange. Select the Digital Workplace Foundation Site. Select the action **Update Configuration Settings**. Select the Theme **Custom**. Click Update.
 ![custom 1](https://akumina.azureedge.net/wiki/training/images/theme/custom1.png)
 
 #### Rail Manager
-Within InterChange, navigate to the Rail Manager under the Management Apps Tab. 
+Within AppManager, navigate to the Rail Manager under the Management Apps Tab. 
 ![rail 7](https://akumina.azureedge.net/wiki/training/images/theme/rail7.png)
 
 Select the Rail Item **{rail.mycolleagues}** from the Rail Items dropdown. Change the value of Icon to **fa fa-hand-spock-o**. Click publish.
