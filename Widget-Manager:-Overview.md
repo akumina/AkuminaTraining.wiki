@@ -1,10 +1,10 @@
 # Overview
-In this document we will explore the Widget Manager app and how it can be used to easily incorporate widgets into your Digital Workplace site. We will also build some sample widgets with the help of the Widget Manager
+In this document we will explore the Widget Manager app and how it can be used to easily incorporate widgets into your Akumina Foundation site. We will also build some sample widgets with the help of the Widget Manager
 
 ## Widget Manager
-The Widget Manager App allows developers to easily integrate their custom widgets into the Digital Workplace framework. Steps that previously had to be done manually, creating snippets and registering widgets within the DW framework are now handled by the Widget Manager app. In addition, developers can now edit property values from the front end of the site through our new Widget Management Interface. It should be noted that custom widget code needs to be added to digitalworkplace.custom.js and custom templates must be uploaded to the SharePoint site before we create our widgets in the Widget Manager.
+The Widget Manager App allows developers to easily integrate their custom widgets into the Akumina framework. Steps that previously had to be done manually, creating snippets and registering widgets within the Akumina framework are now handled by the Widget Manager app. In addition, developers can now edit property values from the front end of the site through our new Widget Management Interface. It should be noted that custom widget code needs to be added to digitalworkplace.custom.js and custom templates must be uploaded to the SharePoint site before we create our widgets in the Widget Manager.
 
-The Widget Manager can be found within the Management Apps section of Interchange.
+The Widget Manager can be found within the Management Apps section of AppManager.
 ![image 1](https://akumina.azureedge.net/wiki/training/images/widget_manager/image1.png)
 
 ## Widget Manager - Manage Widgets
