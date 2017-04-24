@@ -53,12 +53,12 @@ Welcome to the Akumina Developer Training wiki!
         * [Add item](http://akumina.com/resource-center/documents/developer/InterChange%20Developer%20Guide%20for%20Framework%20(Developer).pdf)
         * [Alter Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
     * Themes
-        * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
-        * [Alter Styles](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-a-Digital-Workplace-Theme)
+        * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
+        * [Alter Styles](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
 
 * Multilingual support
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
-    * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/InterChange-framework-language-awareness)
+    * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/Multilingual:-Akumina-Framework-language-awareness)
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
     * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
@@ -72,8 +72,8 @@ Welcome to the Akumina Developer Training wiki!
     * [Creating your own widget ](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
     * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
     * [Dashboard widgets](http://akumina.com/resource-center/documents/developer/akumina-digital-workplace-customdataload-callback-widget.pdf)
-    * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview)
-    * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/Interchange-Content-SDK:-Main-Components)
+    * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
+    * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Main-Components)
     * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
     * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
