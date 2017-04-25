@@ -9,3 +9,9 @@ We will reopen the Akumina Widget Manager for the widget (see the first image). 
 ![image 13](https://akumina.azureedge.net/wiki/training/images/widget_manager/image13.png)
 We have now retrieved the mustache icons used by the current view. We will need to use these icons when we make a custom view.
 ![image 14](https://akumina.azureedge.net/wiki/training/images/widget_manager/image14.png)
+
+## References
+For more info on the Widget Manager see the articles below:
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
+* [Adding a Widget to a Page](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
+* [Creating a View for a Widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Creating-a-Custom-View-for-an-Existing-Widget)
