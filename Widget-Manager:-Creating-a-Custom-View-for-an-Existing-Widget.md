@@ -69,3 +69,9 @@ Custom-ImportantDates
 
 ## Result
 ![image 20](https://akumina.azureedge.net/wiki/training/images/widget_manager/image20.png)
+
+## References
+For more info on the Widget Manager see the articles below:
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
+* [Adding a Widget to a Page](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
+* [Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons)
