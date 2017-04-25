@@ -13,3 +13,9 @@ Navigate to the Deployment app within AppManager. Select the Digital Workplace F
 
 Navigate back to your home page, clear the cache and press CTRL + F5. Your Akumina Foundation Site will now be using the **Red** theme.
 ![change 3](https://akumina.azureedge.net/wiki/training/images/theme/change3.png)
+
+## References
+See the following articles for more details on Theming:
+* [Adding a New Rail Icon](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
+* [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
+* [Modifying a Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
