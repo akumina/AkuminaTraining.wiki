@@ -162,3 +162,14 @@ While on the AuthServicePage, this step sets the logo
 
 **Events fired:**
 * /loader/onexecuted/
+
+## References
+To learn how to customize the Page Life Cycle using the Akumina Framework see the following articles:
+* [Appending Additional Markup](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Appending-Additional-Markup)
+* [Adding Custom Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
+* [Execution Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+* [Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)
+* [Hello World Step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Hello-World-Step)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
+* [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)
+* [Akumina Foundation Shipped Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Akumina-Foundation-Shipped-Site-Steps)
