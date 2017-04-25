@@ -208,6 +208,10 @@ Checked
 ![image 8](https://akumina.azureedge.net/wiki/training/images/custom_widget/image8.png)
 ![image 9](https://akumina.azureedge.net/wiki/training/images/custom_widget/image9.png)
 
-
+## References
+For more info on Custom Widgets see the following articles
+* [Flickr Image Library](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
+* [Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
 
 
