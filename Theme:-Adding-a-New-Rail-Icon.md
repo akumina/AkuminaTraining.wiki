@@ -43,3 +43,9 @@ Click **Add New** button and fill in the details for the Rail Item
 Navigate back to your Digital Workplace Site. Refresh the Cache and refresh your browser. You new Rail Icon will appear.
 
 ![rail 12](https://akumina.azureedge.net/wiki/training/images/theme/rail12.png)
+
+## References
+See the following articles for more details on Theming:
+* [Changing the Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Changing-the-Theme-of-an-Akumina-Foundation-Site)
+* [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
+* [Modifying a Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
