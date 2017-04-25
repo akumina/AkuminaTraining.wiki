@@ -314,6 +314,10 @@ Checked
 ![image 16](https://akumina.azureedge.net/wiki/training/images/custom_widget/image16.png)
 ![image 17](https://akumina.azureedge.net/wiki/training/images/custom_widget/image17.png)
 
-
+## References
+For more info on Custom Widgets see the following articles
+* [Flickr Image Library](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
+* [Hello World Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
 
 
