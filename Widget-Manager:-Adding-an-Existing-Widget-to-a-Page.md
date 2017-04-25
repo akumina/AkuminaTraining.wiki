@@ -22,3 +22,8 @@ Publish the Page
 Your webpart will now show up.
 ![image 10](https://akumina.azureedge.net/wiki/training/images/widget_manager/image10.png)
 
+## References
+For more info on the Widget Manager see the articles below:
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
+* [Creating a Custom View for a Widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Creating-a-Custom-View-for-an-Existing-Widget)
+* [Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons)
