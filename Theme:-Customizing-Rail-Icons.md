@@ -39,3 +39,9 @@ Select the Rail Item **{rail.mycolleagues}** from the Rail Items dropdown. Chang
 
 Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”. Refresh the page. You will see your new rail icon.
 ![rail 6](https://akumina.azureedge.net/wiki/training/images/theme/rail6.png)
+
+## References
+See the following articles for more details on Theming:
+* [Adding a New Rail Icon](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
+* [Changing the Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Changing-the-Theme-of-an-Akumina-Foundation-Site)
+* [Modifying a Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
