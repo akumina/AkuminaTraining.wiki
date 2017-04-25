@@ -80,7 +80,7 @@ In our error handler we will reject our deferred object and implement proper err
 We reject our deferred object.
 
 ## References
-See the articles below for samples using the Customdataload callback
+See the articles below for more on the Customdataload callback
 * [Hello World](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World)
 * [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Customdataload-Callback:-Accessing-a-List)
 * [Accessing a List on a Different Site](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Accessing-a-List-from-a-Different-Site)
