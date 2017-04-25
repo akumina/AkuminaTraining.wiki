@@ -77,3 +77,7 @@ Copy the Widget Snippet. Navigate back to the page with your original snippet, e
 
 ## Multiple Instances
 If you have multiple instances of a custom widget on your site, you will add a Widget Instance for each, changing the properties as necessary.
+
+### References
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Upgrading-Widget-Snippets:-Overview)
+* [Updating an OOB Widget Snippet](https://github.com/akumina/AkuminaTraining/wiki/Upgrading-Widget-Snippets:-Updating-an-OOB-Widget-Snippet)
