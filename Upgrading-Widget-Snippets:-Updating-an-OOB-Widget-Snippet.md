@@ -61,3 +61,7 @@ Return to the home page of your Akumina Foundation Site. Edit the page, edit the
 
 ![image 10](https://akumina.azureedge.net/wiki/training/images/upgrade_widget/image10.png)
 Click OK. Publish the page. With the new snippet, our widget will show up as before, but now it can be leveraged with the new Widget Manager.
+
+### References
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Upgrading-Widget-Snippets:-Overview)
+* [Updating a Custom Built Widget Snippet](https://github.com/akumina/AkuminaTraining/wiki/Upgrading-Widget-Snippets:-Updating-a-Custom-Built-Widget-Snippet)
