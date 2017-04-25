@@ -31,3 +31,9 @@ Navigate to the Deployment Manager app within AppManager. Select the Digital Wor
 
 Navigate back to your home page and press CTRL + F5, which will refresh and clear the cache at the same time. Your customized theme will show.
 ![color 4](https://akumina.azureedge.net/wiki/training/images/theme/color4.png)
+
+## References
+See the following articles for more details on Theming:
+* [Adding a New Rail Icon](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
+* [Changing the Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Changing-the-Theme-of-an-Akumina-Foundation-Site)
+* [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
