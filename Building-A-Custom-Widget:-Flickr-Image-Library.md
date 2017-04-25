@@ -240,3 +240,9 @@ In your Akumina Foundation Site, click on the Akumina Icon in the Rail, click on
 
 ![image 24](https://akumina.azureedge.net/wiki/training/images/custom_widget/image24.png)
 ![image 25](https://akumina.azureedge.net/wiki/training/images/custom_widget/image25.png)
+
+## References
+For more info on Custom Widgets see the following articles
+* [Hello World Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
+* [Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
