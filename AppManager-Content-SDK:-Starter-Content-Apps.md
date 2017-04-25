@@ -63,4 +63,4 @@ Default Value: C:\temp
 
 ## Main Components of Content App SDK
 See the following for an overview of the Content App SDK.
-* [Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK%3A-Main-Components)
+* [Main Components](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK%3A-Main-Components)
