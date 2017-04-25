@@ -17,3 +17,13 @@ Adding the SiteProvisioning.SampleSite project with the Deployment App can be do
 3. Copy the $\InterChangeSDK\Main\Src\SiteProvisioning.SampleSite\SiteDefinitions folder over to Akumina.Interchange.Web within your instance of AppManager
 4. Log into AppManager, go to the Deployment App within the Management Apps tab. You should now see “SampleSite” appear in the dropdown.
 Any custom site definitions can be added to the Deployment App in the same manner.
+
+## References
+To learn how to leverage the Deployment Manager SDK see the following articles:
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
+* [Core Step Classes](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Core-Step-Classes)
+* [Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)
+* [Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)
+* [Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
+* [Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
+* [Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
