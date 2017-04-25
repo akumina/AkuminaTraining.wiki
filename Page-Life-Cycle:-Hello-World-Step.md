@@ -30,3 +30,14 @@ function HelloWorld() {
 ```
 ## Result
 ![image 1](https://akumina.azureedge.net/wiki/training/images/page_life_cycle/image1.png)
+
+## References
+To learn how to customize the Page Life Cycle using the Akumina Framework see the following articles:
+* [Appending Additional Markup](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Appending-Additional-Markup)
+* [Adding Custom Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
+* [Execution Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+* [Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)
+* [Core Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Core-Steps)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
+* [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)
+* [Akumina Foundation Shipped Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Akumina-Foundation-Shipped-Site-Steps)
