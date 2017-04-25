@@ -19,3 +19,8 @@ Within the Manage Widget Definitions window we can create new instances of the w
 Now included in the rail is the frontend Widget Manager button. When you click on the Akumina Icon in the bottom corner you are presented with two options. Edit Widget Properties, which allows you to change the input to widget properties and views the widget is using on the fly (can also be accessed by pressing CTRL + DOWN). Flush Cache brings up the Caching menu (can also be accessed by pressing CTRL + UP). The cache will need to be refreshed any time changes are made to the code or templates.
 ![image 4](https://akumina.azureedge.net/wiki/training/images/widget_manager/image4.png)
 
+## References
+For more info on the Widget Manager see the articles below:
+* [Adding a Widget to a Page](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
+* [Creating a Custom View for a Widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Creating-a-Custom-View-for-an-Existing-Widget)
+* [Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons)
