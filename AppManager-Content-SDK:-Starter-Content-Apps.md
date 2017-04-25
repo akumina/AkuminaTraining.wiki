@@ -60,3 +60,7 @@ Default Value: C:\temp
 5. Simply check the box to enable the app and click on **Save** or **Save & Exit**
 
 ![image 12](https://akumina.azureedge.net/wiki/training/images/interchange_sdk/image12.png)
+
+## Main Components of Content App SDK
+See the following for an overview of the Content App SDK.
+* [Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK%3A-Main-Components)
