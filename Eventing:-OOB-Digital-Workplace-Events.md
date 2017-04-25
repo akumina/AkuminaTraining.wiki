@@ -60,3 +60,7 @@ Fires when the search is completed within the People List Widget
 ### /practiceareapeople/error/
 Fires when there is an error in searching within the People List Widget
 
+## References
+See the article below for the overview of Eventing
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
+
