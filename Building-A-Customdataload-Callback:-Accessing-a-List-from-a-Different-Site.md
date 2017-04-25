@@ -165,3 +165,11 @@ Selected
 
 ## Widget Manager - Widget Snippet
 ![image 21](https://akumina.azureedge.net/wiki/training/images/customdataload/image21.png)
+
+## References
+See the articles below for more on the Customdataload callback
+* [Hello World](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Customdataload-Callback:-Overview)
+* [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Customdataload-Callback:-Accessing-a-List)
+* [Third Party Data](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Third-Party-Data)
+
