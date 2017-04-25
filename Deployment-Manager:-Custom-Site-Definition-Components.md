@@ -355,3 +355,12 @@ The UploadFiles.cs step treats these subdirectories as the libraries themselves 
 
 ![image 10](https://akumina.azureedge.net/wiki/training/images/site_creator/image10.png)
 
+## References
+To learn how to leverage the Deployment Manager SDK see the following articles:
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
+* [Adding A Custom Site Definition](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
+* [Core Step Classes](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Core-Step-Classes)
+* [Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)
+* [Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
+* [Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
+* [Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
