@@ -1,3 +1,62 @@
+## Applies to
+Akumina Foundation 3.4.0.0 and later
+
+## Download
+
+## Overview
+The AppManager's People Directory Sync App allows us to pull users from various data sources and sync them to our site. However, by default the People Directory Sync pulls *all* users from the data source. We can filter the users retrieved by the People Directory Sync by creating a **Custom User Processor**
+
+## Creating a User Processor
+A Custom User Processor takes the form of a Class that implements the **IPeopleDirectoryUserProcessor** interface.
+```c#
+using Akumina.Interchange.Core.Entities.Connector;
+using Akumina.Interchange.Core.Interfaces;
+using Akumina.Interchange.Services;
+using Akumina.Logging;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace DepartmentCheck
+{
+    public class DepartmentCheckUserProcessService : BaseService, IPeopleDirectoryUserProcessor
+    {
+        private Dictionary<string, string> _options;
+
+        public void Initialize(Dictionary<string, string> processorOptions)
+        {
+            _options = processorOptions;
+        }
+
+        public PeopleDirectoryFetchResult Execute(PeopleDirectoryFetchResult fetchedUsers)
+        {
+            try
+            {
+                //remove users without given name and surname
+                //remove users with disabled accounts
+                fetchedUsers.Users =
+                    fetchedUsers.Users.Where(user =>
+                        !string.IsNullOrEmpty(user.GetValueForProperty("GivenName")) &&
+                        !string.IsNullOrEmpty(user.GetValueForProperty("Surname")) &&
+                        !string.IsNullOrEmpty(user.GetValueForProperty("Department")) &&
+                        (user.GetValueForProperty("AccountEnabled") != "" ? bool.Parse(user.GetValueForProperty("AccountEnabled")) : true)
+                    ).ToList();
+
+                fetchedUsers.UserCount = fetchedUsers.Users.Count;
+            }
+            catch (Exception e)
+            {
+                fetchedUsers.IsError = true;
+                fetchedUsers.Message = $"\nError processing Users. {e.Message} {e.InnerException?.Message ?? ""}";
+
+                TraceEvents.Log.Error(fetchedUsers.Message);
+            }
+
+            return fetchedUsers;
+        }
+    }
+}
+```
 TBD Fill in with code
 Following are the steps:
  
