@@ -58,7 +58,11 @@ namespace DepartmentCheck
 }
 ```
 ### IPeopleDirectoryUserProcessor
-
+Extending the IPeopleDirectoryUserProcessor interface is required for the Custom UserProcessor to filter users for the People Directory Sync. It requires the following methods
+```c#
+void Initialize(Dictionary<string, string> fetcherOptions);
+        PeopleDirectoryFetchResult Execute(PeopleDirectoryFetchResult fetchedUsers);
+```
 
 TBD Fill in with code
 Following are the steps:
