@@ -67,11 +67,12 @@ PeopleDirectoryFetchResult Execute(PeopleDirectoryFetchResult fetchedUsers);
 ### Initialize()
 
 ### Execute(PeopleDirectoryFetchResult fetchedUsers)
-Within the Execute method the UserProcessor receives the user list that was retrieved by the PeopleFetcher. Within this method we can process the list of users and filter out ones we do not want to sync to the People Directory. For example, the processing we do in the [above section] prevents blank, disabled users from being synced to the People Directory by removing a user if it meets all of the qualifications below:
+Within the Execute method the UserProcessor receives the user list that was retrieved by the PeopleFetcher. Within this method we can process the list of users and filter out ones we do not want to sync to the People Directory. For example, the processing we do in the [above section](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor#creating-a-user-processor) prevents blank, disabled users from being synced to the People Directory by removing a user if it meets all of the qualifications below:
 * Their Given Name is blank
 * Their Surname is blank
 * Their Department value is blank
 * Their account is disabled
+
 Here we fetch users from our custom data source and 
 TBD Fill in with code
 Following are the steps:
