@@ -75,6 +75,12 @@ Within the Execute method the UserProcessor receives the user list that was retr
 * Their account is disabled
 
 ## Walkthrough
+We will use the [class above](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor#creating-a-user-processor) to add a basic User Processor that prevents blank, disabled users from being synced to the People Directory by removing a user if it meets all of the qualifications below:
+* Their Given Name is blank
+* Their Surname is blank
+* Their Department value is blank
+* Their account is disabled
+
 
 TBD Fill in with code
 Following are the steps:
