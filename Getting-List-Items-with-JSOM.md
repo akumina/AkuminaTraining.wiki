@@ -43,7 +43,7 @@ function onQuerySucceeded(sender, args) {
 	var data = {};
 	data.Items = [];
 
-	var listItemEnumerator = collListItem.getEnumerator();
+	var listItemEnumerator = sender.listItems.getEnumerator();
 		
 	while (listItemEnumerator.moveNext()) {
 		var oListItem = listItemEnumerator.get_current();
@@ -96,7 +96,7 @@ function onQuerySucceeded(sender, args) {
 	var data = {};
 	data.Items = [];
 
-	var listItemEnumerator = collListItem.getEnumerator();
+	var listItemEnumerator = sender.listItems.getEnumerator();
 		
 	while (listItemEnumerator.moveNext()) {
 		var oListItem = listItemEnumerator.get_current();
