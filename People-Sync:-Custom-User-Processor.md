@@ -91,36 +91,25 @@ Open your Hosted AppManager files, either in File Explorer if you are hosting lo
 <insert image here>
 
 ### Editing the unity.interchange.config file
-Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following after ```<assembly="Akumina.Infrastructure" />```
+Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following after ```<assembly="Akumina.Infrastructure" />```.
 ```xml
 <assembly name="DepartmentCheck" />
 ```
-Insert the following after ```<namespace="Akumina.Interchange.Core.Factory" />```
+Insert the following after ```<namespace="Akumina.Interchange.Core.Factory" />```.
 ```xml
 <namespace name="DepartmentCheck" />
 ```
-TBD Fill in with code
-Following are the steps:
- 
-1.	Create a class library project with the attached CS file in it and build the assembly
-a.	The project must reference the Interchange 3.4 DLLs as of today
-b.	Build latest Interchange 3.4 and add references to latest DLLs
- 
-2.	Copy the assembly into the folder \bin directory of the Akumina.Interchange.Web project
- 
-3.	Change the unity.interchange.config file so that customized implementation is used instead of default one
-a.	Include the assembly
-E.g. Add line
-<assemblyname="Name of the Assembly" />
- 
-b.	Include the namespace (currently it’s the existing namespace hence this is not required, use it only if namespace is changed)
-E.g. Add line
-<namespacename="New Namespace Name" />
- 
-c.	Replace the default processor service implementation (PeopleDirectoryUserProcessorService) with the customized implementation (E.g. DepartmentCheckUserProcessorService)
-E.g. 
-Old line = Default implementation
+
+Next, locate the following line
+```xml
 <registertype="IPeopleDirectoryUserProcessor"mapTo="PeopleDirectoryUserProcessorService" />
- 
-New line = Custom Implementation
-<registertype="IPeopleDirectoryUserProcessor"mapTo="DepartmentCheckUserProcessorService" />
+```
+This entry within the the **unity.interchage.config** sets the default UserProcessor *class* for the People Directory Sync. We will need to change this line to have it to point to our *class* name, which in this case is **DepartmentCheckUserProcessService**. The modified line is shown below
+```xml
+<register type="IPeopleDirectoryUserProcessor" mapTo="DepartmentCheckUserProcessService" />
+```
+
+### Synchronizing Users with your new UserProcessor
+Within AppManager, go to the People Directory Sync app inside the Management Aps tab. Select whatever data source you like and click **Synchronized**. Your new UserProcessor will filter the results.
+<insert image here>
+<insert image here>
