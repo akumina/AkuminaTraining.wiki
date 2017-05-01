@@ -172,7 +172,7 @@ Create a new blank solution called **CustomPeopleFetcher** within Visual Studio.
 
 Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\CustomPeopleFetcher\CustomPeopleFetcher\bin\Debug**. You will see your **CustomPeopleFetcher.dll** file.
 
-Open your Hosted Interchange files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure. Within your Hosted Interchange files, navigate to the bin folder. Paste your CustomPeopleFetcher.dll within.
+Open your Hosted AppManager files, either in File Explorer if you are locally hosting or in an FTP manager if you are hosting on Azure. Within your Hosted Interchange files, navigate to the bin folder. Paste your CustomPeopleFetcher.dll within.
 ![image 4](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image4.png)
 
 ### Creating a temp folder
@@ -188,7 +188,7 @@ Locate your **interchange.settings.config** file within the root of your Hosted 
 Change the **value** attribute to point to the temp file you just created.
 
 ### Synchronizing your Custom User Definition
-Within Interchange, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
+Within AppManager, go to the People Directory Sync app inside the Management App tab. Under **Select Data Source**, select **CustomPeopleFetcher**. Click **Synchronize**.
 ![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
 ![image 7](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image7.png)
 
