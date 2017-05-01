@@ -91,7 +91,14 @@ Open your Hosted AppManager files, either in File Explorer if you are hosting lo
 <insert image here>
 
 ### Editing the unity.interchange.config file
-Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following 
+Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following after ```<assembly="Akumina.Infrastructure" />```
+```xml
+<assembly name="DepartmentCheck" />
+```
+Insert the following after ```<namespace="Akumina.Interchange.Core.Factory" />```
+```xml
+<namespace name="DepartmentCheck" />
+```
 TBD Fill in with code
 Following are the steps:
  
