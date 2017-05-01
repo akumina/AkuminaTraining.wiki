@@ -2,6 +2,7 @@
 Akumina Foundation 3.4.0.0 and later
 
 ## Download
+You can download the code referenced in this article [here](link)
 
 ## Overview
 The AppManager's People Directory Sync App allows us to pull users from various data sources and sync them to our site. However, by default the People Directory Sync pulls *all* users from the data source. We can filter the users retrieved by the People Directory Sync by creating a **Custom User Processor**
@@ -113,3 +114,6 @@ This entry within the the **unity.interchage.config** sets the default UserProce
 Within AppManager, go to the People Directory Sync app inside the Management Aps tab. Select whatever data source you like and click **Synchronized**. Your new UserProcessor will filter the results.
 <insert image here>
 <insert image here>
+
+## Download
+You can download the code referenced in this article [here](link)
