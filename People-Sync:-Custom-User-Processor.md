@@ -84,12 +84,12 @@ We will use the [class above](https://github.com/akumina/AkuminaTraining/wiki/Pe
 
 ### Creating your User Processor dll
 Create a new class library project called **DepartmentCheck** within Visual Studio. Within your new project, add a new C# class called **DepartmentCheckUserProcessService.cs** and paste the c# code snippet from [the section above](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor#creating-a-user-processor). Ensure your project has the references highlighted below.
-<insert image here>
+![processor1](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor1.png)
 
 Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\DepartmentCheck\bin\Debug**. You will see your **DepartmentCheck.dll** file.
 
 Open your Hosted AppManager files, either in File Explorer if you are hosting locally or on a VM, or in an FTP manager if you are hosting on Azure. Within your Hosted AppManager files, navigate to the bin folder. Paste your DepartmentCheck.dll within.
-<insert image here>
+![processor2](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor2.png)
 
 ### Editing the unity.interchange.config file
 Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following after ```<assembly="Akumina.Infrastructure" />```.
@@ -112,8 +112,8 @@ This entry within the the **unity.interchage.config** sets the default UserProce
 
 ### Synchronizing Users with your new UserProcessor
 Within AppManager, go to the People Directory Sync app inside the Management Aps tab. Select whatever data source you like and click **Synchronized**. Your new UserProcessor will filter the results.
-<insert image here>
-<insert image here>
+![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
+![processor3](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor3.png)
 
 ## Download
 You can download the code referenced in this article [here](link)
