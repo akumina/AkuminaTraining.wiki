@@ -1,5 +1,5 @@
 # Adding an Existing Widget to a Page
-In the Digital Workplace, adding existing functionality to a new page is easy and straightforward. In the following walk through, we will add the RssNews widget to a new share point page.
+In the Akumina Presentation Framework, adding existing functionality to a new page is easy and straightforward. In the following walk through, we will add the RssNews widget to a new share point page.
 
 ### Existing Widgets
 You can find all existing widgets within the Widget Manager – Manage Widgets View. Click **View Instances** to see the snippets for each widget.
