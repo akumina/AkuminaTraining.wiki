@@ -2,7 +2,7 @@
 Akumina Foundation 3.4.0.0 and later
 
 ## Download
-You can download the code referenced in this article [here](link)
+You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/DepartmentCheck/DepartmentCheck.zip)
 
 ## Overview
 The AppManager's People Directory Sync App allows us to pull users from various data sources and sync them to our site. However, by default the People Directory Sync pulls *all* users from the data source. We can filter the users retrieved by the People Directory Sync by creating a **Custom User Processor**
@@ -116,4 +116,4 @@ Within AppManager, go to the People Directory Sync app inside the Management Aps
 ![processor3](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor3.png)
 
 ## Download
-You can download the code referenced in this article [here](link)
+You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/DepartmentCheck/DepartmentCheck.zip)
