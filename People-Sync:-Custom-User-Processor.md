@@ -113,6 +113,7 @@ This entry within the the **unity.interchage.config** sets the default UserProce
 ### Synchronizing Users with your new UserProcessor
 Within AppManager, go to the People Directory Sync app inside the Management Aps tab. Select whatever data source you like and click **Synchronized**. Your new UserProcessor will filter the results.
 ![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
+![processor4](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor4.png)
 
 
 ## Download
