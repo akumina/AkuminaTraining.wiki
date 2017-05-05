@@ -32,6 +32,8 @@ Handlebars expressions can loop through an array passed to the view within the W
 
 ```{{#```Array Object Name```}}``` *looped block* ```{{/```Array Object Name```}}```
 
+In the following example, we loop through the array object, **Items**, passed to us from the Widget Data. Within each item we display the value of the item's **Title** property.
+
 ```html
 <div class="myClass">
 	{{#Items}}
