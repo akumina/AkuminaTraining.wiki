@@ -14,7 +14,9 @@ An embedded Handlebars expression simply uses ```{{``` content, followed by a ``
 
 ### If-Else Statement
 Handlebars expression can also be used to incorporate logic into a view. An if-else statement follows the pattern below
-```{{#if``` boolean property from widget ```}}``` if block ```{{else}}``` else block ```{{/if}}```
+
+```{{#if``` *boolean property from widget* ```}}``` *if block* ```{{else}}``` *else block* ```{{/if}}```
+
 In the following example, we read the **HasTitle** property from the widget data and display the value of the **Title** property only if **HasTitle** is **true**.
 ```html
 <div class="myClass">
