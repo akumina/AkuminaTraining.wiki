@@ -28,6 +28,9 @@ In the following example, we read the **HasTitle** property from the widget data
 </div>
 ```
 ### Loop
+Handlebars expressions can loop through an array passed to the view within the Widget data. A loop follows the pattern below
+
+```{{#```Array Object Name```}}``` *looped block* ```{{/```Array Object Name```}}```
 
 ```html
 <div class="myClass">
