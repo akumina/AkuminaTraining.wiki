@@ -5,7 +5,7 @@ Akumina Foundation
 When we create views within the Akumina Framework, we need to leverage [Handlebars](http://handlebarsjs.com/) to incorporate tokens that are accessible to our Widget Definitions. Within the Akumina Framework, only the handlebars icons need be concerned. We automatically compile the template within the Akumina Widget Framework. Below are common use cases for Handlebars within Akumina Widget Templates.
 
 ### View Icon
-
+An embedded Handlebars expression simply uses ```{{``` content, followed by a ```}}```. In the example below we use Handlebars to display the **Title** property of data passed to the view by an Akumina Widget.
 ```html
 <div class="myClass">
 	<h1>{{Title}}</h1>
@@ -13,6 +13,9 @@ When we create views within the Akumina Framework, we need to leverage [Handleba
 ```
 
 ### If-Else Statement
+Handlebars expression can also be used to incorporate logic into a view. An if-else statement follows the pattern below
+```{{#if``` boolean property from widget ```}}``` if block ```{{else}}``` else block ```{{/if}}```
+In the following example, we read the **HasTitle** property from the widget data and display the value of the **Title** property only if **HasTitle** is **true**.
 ```html
 <div class="myClass">
 	{{#if HasTitle}}
@@ -23,6 +26,7 @@ When we create views within the Akumina Framework, we need to leverage [Handleba
 </div>
 ```
 ### Loop
+
 ```html
 <div class="myClass">
 	{{#Items}}
