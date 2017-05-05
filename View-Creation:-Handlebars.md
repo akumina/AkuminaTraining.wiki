@@ -45,7 +45,7 @@ In the following example, we loop through the array object, **Items**, passed to
 ```
 
 ### HTML Escaping
-Handlebars HTML-escapes values returned by a ```{{expression```. If you don't want Handlebars to escape a value, use the "triple-stash", ```{{{```.
+Handlebars HTML-escapes values returned by a ```{{expression}}```. If you don't want Handlebars to escape a value, use the "triple-stash", ```{{{```.
 
 In the example below we use Handlebars to display the **Title** property of data passed to the view by an Akumina Widget, *without escaping HTML values*. 
 ```html
