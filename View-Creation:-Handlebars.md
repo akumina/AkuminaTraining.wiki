@@ -6,9 +6,36 @@ When we create views within the Akumina Framework, we need to leverage [Handleba
 
 ### View Icon
 
-### If-Else Statement
+```html
+<div class="myClass">
+	<h1>{{Title}}</h1>
+</div>
+```
 
+### If-Else Statement
+```html
+<div class="myClass">
+	{{#if HasTitle}}
+	<h1>{{Title}}</h1>
+	{{else}}
+	<h3>No Title</h3>
+	{{/if}}
+</div>
+```
 ### Loop
+```html
+<div class="myClass">
+	{{#Items}}
+	<div class="myItem">
+		<h1>{{Title}}</h1>
+	</div>
+	{{/Items}}
+</div>
+```
 
 ### HTML Escaping
- 
+```html
+<div class="myClass">
+	<h1>{{{Title}}}</h1>
+</div>
+```
