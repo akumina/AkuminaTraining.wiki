@@ -2,8 +2,8 @@ Use the following table to help guide your training in the Akumina Framework.
 
 |**Category**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
-|Page Load performance| You want to use the Deployment Manager to deploy custom branding | Use a custom site definition to deploy to a site. See: [Deployment Manager: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)|
-|Caching| You want to use the Deployment Manager to deploy a custom subsite | Use a custom subsite definition to deploy to a subsite. See: [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)|
-|Caching| You want to use the Deployment Manager to provision a custom list to the a site | Create your list within your site definition's list.xml. See: [Deployment Manager: Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)|
-|Production only settings| For the people directory, you want to use user information from an XML file. | Use a custom people fetcher to ingest user information from an external source. See: [Getting Users from XML](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML) |
-|Page Load performance| You want to add in a step to the page lifecycle to alter the user context| Create a custom step that accessing the UserContext Object. See: [Page Life Cycle: Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)|
+|Page Load performance| You want to speed performance when a user initially hits the site | Turn off the interchange query key validation step. TBD Link|
+|Caching| You want to widget to render faster | Review caching settings on widgets. TBD Link|
+|Caching| You want the site to perform as fast as possible | Review site caching. TBD Link|
+|Production only settings| For a production implementation, the debug panel should be disabled | Use a custom people fetcher to ingest user information from an external source. See: [Getting Users from XML](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML) |
+|Page Load performance| You are not using Azure Active directory features| Turn off Azure Active Directory to speed up the initial site load. TBD Link|
