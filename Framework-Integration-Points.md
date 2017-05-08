@@ -1,6 +1,6 @@
 Use the following table to help guide your training in the Akumina Framework.
 
-|**Name**      |**Example**     |**Description**      |
+|**Category**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
 |Deployment Manager| You want to use the Deployment Manager to deploy custom branding | Use a custom site definition to deploy to a site. See: [Deployment Manager: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)|
 |Deployment Manager| You want to use the Deployment Manager to deploy a custom subsite | Use a custom subsite definition to deploy to a subsite. See: [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)|
