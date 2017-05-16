@@ -6,4 +6,4 @@ Use the following table to help guide your training in the Akumina Framework.
 |Caching| You want to widget to render faster | [Review caching settings on widgets](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Widget-Caching-Settings)|
 |Caching| You want the site to perform as fast as possible | Review site caching. TBD Link|
 |Production only settings| For a production implementation, the debug panel should be disabled | Disable debug mode. TBD Link |
-|Page Load performance| You are not using Azure Active directory features| Turn off Azure Active Directory to speed up the initial site load. TBD Link|
+|Page Load performance| You are not using Azure Active directory features| [Turn off Azure Active Directory to speed up the initial site load](https://github.com/akumina/AkuminaTraining/wiki/Page-Load-Performance:-Turning-Off-Azure-Active-Directory-Step)|
