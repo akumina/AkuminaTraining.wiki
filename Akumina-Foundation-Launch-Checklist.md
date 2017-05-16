@@ -1,4 +1,4 @@
-Use the following table to help guide your training in the Akumina Framework.
+Use the following table when optimizing performance of your Akumina Foundation Site
 
 |**Category**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
