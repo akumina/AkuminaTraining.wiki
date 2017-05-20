@@ -1,3 +1,7 @@
+**THE INFORMATION IN THIS ARTICLE IS OBSOLETE AS OF 3.4.0.0**
+## Applies to
+Digital Workplace 3.3.0.0
+
 # Appending Additional Markup
 We will create a custom step that adds markup to the footer of a Digital Workplace Page.
 
