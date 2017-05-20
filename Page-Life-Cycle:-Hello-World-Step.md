@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0
+Akumina Foundation 3.4.0.0
 
 # Hello World Custom Step
 We will create a custom function and add it as a custom step. When the Page Life Cycle reaches the step the alert will fire.
@@ -21,11 +21,12 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 
         Init: function () {
             console.log('AdditionalSteps.MoreSteps.Init');
-            Akumina.Digispace.Loader.AddStepsAfter("Auto Clear Local Cache", [{ name: "Hello World Step", callback: HelloWorld }]);
+			var steps = [];
+            steps.push({ stepName: "Hello World Step", additionalSteps: [{ name: "Hello World Step", callback: HelloWorld}] });
+            return steps;
         }
     }
 }
-
 function HelloWorld() {
     alert("Hello World");
     Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
