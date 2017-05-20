@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0
+Akumina Foundation 3.4.0.0 and later
 
 ## Overview
 We will create a custom step that retrieves the login name of the user as well as a custom step that stores data in a custom property within the UserContext. We will chain these steps.
