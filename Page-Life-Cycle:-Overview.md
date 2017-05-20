@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0 and later
+Akumina Foundation 3.3.0.0 and later
 
 ## Overview
 The **Page Life Cycle** is a series of steps that are executed when a user navigates to a page. Steps call a function that can do anything from getting data, populating markup, provide “Loading…” feedback to the user, and updating the User and Configuration Contexts. Step functions have the following structure:
