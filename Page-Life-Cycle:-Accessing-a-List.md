@@ -25,13 +25,13 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
     AdditionalSteps.MoreSteps = {
 
         Init: function () {
-		console.log('AdditionalSteps.MoreSteps.Init');           
-			Akumina.Digispace.Loader.AddStepsAfter("Debug Info", [{name: "Access a List", callback: RetrieveFromList }]);
-
+			console.log('AdditionalSteps.MoreSteps.Init');  
+			var steps = [];
+			steps.push({ stepName: "Access a List", additionalSteps: [{ name: "Access a List", callback: RetrieveFromList}] });
+            return steps;
         }
         
     }
-
 }
 
 function RetrieveFromList()
