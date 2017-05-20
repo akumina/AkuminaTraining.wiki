@@ -1,5 +1,5 @@
 ## Applies to
-Digital Workplace 3.3.0.0
+Akumina Foundation 3.4.0.0 and later
 
 # Accessing a List
 We will create a custom step that retrieves the first value in the Test_AK list.
