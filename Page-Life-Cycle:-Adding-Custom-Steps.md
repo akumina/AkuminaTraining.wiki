@@ -1,11 +1,14 @@
+**TBD on response from J**
 ## Applies to
-Digital Workplace 3.3.0.0
+Akumina Foundation 3.4.0.0
 
 # Adding Custom Steps
+We can add custom steps by returning steps within the **Init** function of the **AdditionalSteps.MoreSteps** object.
 
-## Akumina.Digispace.AddStepsAfter
-In our code, we can add a custom step after a core step using the format below
+We define additional steps as shown below
 ```javascript
+var steps = [];
+steps.push({ stepName: "<NewStepName>", additionalSteps: [{ name: "<NewStepName>", callback: <NewStepFunction}] });
 Akumina.Digispace.Loader.AddStepsAfter("<CoreStepName>", [{ name: "<NewStepName>", callback: <NewStepFunction> }]);
 ```
 ##### CoreStepName
@@ -29,8 +32,7 @@ Akumina.Digispace.Loader.AddStepsAfter("Auto Clear Local Cache", [{ name: "My Fi
 
 Akumina.Digispace.Loader.AddStepsAfter("My First Step", [{ name: "My Second Step", callback: MySecondStep }]);
 ```
-**Note:** If you are doing customizations on a Digital Workplace Site you must take note of the Shipped Site Steps when adding new custom step. These steps are incorporated by **Akumina.Digispace.Loader.AddStepsAfter** and you need to be careful not to overwrite them when adding additional steps.
-
+**Note:** If you are doing customizations on a Digital Workplace Site you must take note of the Shipped Site Steps when adding new custom step. These steps are incorporated by pushing returning an array of step objects.
 ## AdditionalSteps Object
 In our digitalworkplace.custom.js we will need to create an AdditionalSteps object that will initialize our custom steps in the Page Life Cycle.
 
