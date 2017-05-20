@@ -30,15 +30,15 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         Init: function () {
 
             console.log('AdditionalSteps.MoreSteps.Init');
-
-			Akumina.Digispace.Loader.AddStepsAfter("Getting Additional Markup template", [{name: "Add Custom Template", callback: AddCustomTemplate }]);
+			var steps = [];
+            steps.push({ stepName: "Add Custom Template", additionalSteps: [{ name: "Add Custom Template", callback: AddCustomTemplate}] });
+            return steps;
 
         }
         
     }
 
 }
-
 function AddCustomTemplate() {
 	var popupTemplateUrl = __getTemplatePrefix() + "/Style%20Library/" + Akumina.Digispace.ConfigurationContext.TemplateCoreFolderName + "/Content/Templates/CustomTemplate.html";
 
