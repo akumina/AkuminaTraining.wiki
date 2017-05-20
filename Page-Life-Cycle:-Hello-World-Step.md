@@ -1,3 +1,7 @@
+**THE INFORMATION IN THIS ARTICLE IS OBSOLETE AS OF 3.4.0.0**
+## Applies to
+Digital Workplace 3.3.0.0
+
 # Hello World Custom Step
 We will create a custom function and add it as a custom step. When the Page Life Cycle reaches the step the alert will fire.
 
