@@ -1,3 +1,7 @@
+**THE INFORMATION IN THIS ARTICLE IS OBSOLETE AS OF 3.4.0.0**
+## Applies to
+Digital Workplace 3.3.0.0
+
 # Accessing a List
 We will create a custom step that retrieves the first value in the Test_AK list.
 
