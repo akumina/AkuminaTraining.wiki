@@ -24,8 +24,8 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         Init: function () {
             console.log('AdditionalSteps.MoreSteps.Init');  
 			var steps = [];
-			steps.push({ stepName: "Access User Context", additionalSteps: [{ name: "Access User Context", callback: AccessUserContext}] });
-			steps.push({ stepName: "Add My Data To User Context", additionalSteps: [{ name: "Add My Data To User Context", callback: AddMyDataToUserContext}] });
+			steps.push({ stepName: "Initializing Rail", additionalSteps: [{ name: "Access User Context", callback: AccessUserContext}] });
+			steps.push({ stepName: "Access User Context", additionalSteps: [{ name: "Add My Data To User Context", callback: AddMyDataToUserContext}] });
             return steps;
 		}       
     }
