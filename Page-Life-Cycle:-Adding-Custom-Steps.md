@@ -8,8 +8,8 @@ We can add custom steps by returning steps within the **Init** function of the *
 We define additional steps as shown below
 ```javascript
 var steps = [];
-steps.push({ stepName: "<NewStepName>", additionalSteps: [{ name: "<NewStepName>", callback: <NewStepFunction}] });
-Akumina.Digispace.Loader.AddStepsAfter("<CoreStepName>", [{ name: "<NewStepName>", callback: <NewStepFunction> }]);
+steps.push({ stepName: "<CoreStepName>", additionalSteps: [{ name: "<NewStepName>", callback: <NewStepFunction> }] });
+return steps;
 ```
 ##### CoreStepName
 Replace this with the name of the Core Step you are adding after, ie “Auto Clear Local Cache”. They are listed under the Core Steps section.
@@ -22,17 +22,19 @@ Replace this with the name of the function that executes your step code.
 
 ### Chaining Steps
 ```javascript
-Akumina.Digispace.Loader.AddStepsAfter("Auto Clear Local Cache", [{ name: "My First Step", callback: MyFirstStep }]);
-
-Akumina.Digispace.Loader.AddStepsAfter("Auto Clear Local Cache", [{ name: "My Second Step", callback: MySecondStep }]);
+var steps = [];
+steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "My First Step", callback: MyFirstStep }] });
+steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "My Second Step", callback: MySecondStep }] });
+return steps;
 ```
 The situation above where we add two new steps after the same step will not work. When this happens the second step added will overwrite the first. The correct way to handle this situation is to “chain” these steps, by adding the second step after the newly added first step, as shown below.
 ```javascript
-Akumina.Digispace.Loader.AddStepsAfter("Auto Clear Local Cache", [{ name: "My First Step", callback: MyFirstStep }]);
-
-Akumina.Digispace.Loader.AddStepsAfter("My First Step", [{ name: "My Second Step", callback: MySecondStep }]);
+var steps = [];
+steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "My First Step", callback: MyFirstStep }] });
+steps.push({ stepName: "My First Step", additionalSteps: [{ name: "My Second Step", callback: MySecondStep }] });
+return steps;
 ```
-**Note:** If you are doing customizations on a Digital Workplace Site you must take note of the Shipped Site Steps when adding new custom step. These steps are incorporated by pushing returning an array of step objects.
+**Note:** If you are doing customizations on an Akumina Foundation Site you must take note of the Shipped Site Steps when adding new custom step. These steps are incorporated by pushing returning an array of step objects.
 ## AdditionalSteps Object
 In our digitalworkplace.custom.js we will need to create an AdditionalSteps object that will initialize our custom steps in the Page Life Cycle.
 
