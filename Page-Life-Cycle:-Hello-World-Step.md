@@ -22,7 +22,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         Init: function () {
             console.log('AdditionalSteps.MoreSteps.Init');
 			var steps = [];
-            steps.push({ stepName: "Hello World Step", additionalSteps: [{ name: "Hello World Step", callback: HelloWorld}] });
+            steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "Hello World Step", callback: HelloWorld}] });
             return steps;
         }
     }
