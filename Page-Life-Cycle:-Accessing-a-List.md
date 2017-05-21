@@ -27,7 +27,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         Init: function () {
 			console.log('AdditionalSteps.MoreSteps.Init');  
 			var steps = [];
-			steps.push({ stepName: "Access a List", additionalSteps: [{ name: "Access a List", callback: RetrieveFromList}] });
+			steps.push({ stepName: "Debug Info", additionalSteps: [{ name: "Access a List", callback: RetrieveFromList}] });
             return steps;
         }
         
