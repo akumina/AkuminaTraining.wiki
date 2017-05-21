@@ -31,7 +31,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 
             console.log('AdditionalSteps.MoreSteps.Init');
 			var steps = [];
-            steps.push({ stepName: "Add Custom Template", additionalSteps: [{ name: "Add Custom Template", callback: AddCustomTemplate}] });
+            steps.push({ stepName: "Getting Additional Markup template", additionalSteps: [{ name: "Add Custom Template", callback: AddCustomTemplate}] });
             return steps;
 
         }
