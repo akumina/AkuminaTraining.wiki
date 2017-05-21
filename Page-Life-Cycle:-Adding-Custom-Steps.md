@@ -1,4 +1,3 @@
-**TBD on response from J**
 ## Applies to
 Akumina Foundation 3.4.0.0
 
