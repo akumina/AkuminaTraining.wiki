@@ -8,8 +8,7 @@ User Targeting is a large component of the out-of-the-box Akumina Foundation Sit
 * Initializing Rail
 
 ## Walkthrough
-### Fetching User Properties
-Within your digitalworkplace.custom.js file insert the following block to turn off the Fetching User Properties Step.
+Within your digitalworkplace.custom.js file insert the following block to turn off the steps used by the User Targeting Feature.
 ```js
 var LoaderConfiguration = LoaderConfiguration || {
 }
@@ -19,44 +18,16 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
     LoaderConfiguration.Custom = {
         Init: function (config) {
             Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
+			//Deactivate Fetching User Properties Step
             Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES = false;
+			//Deactivate Load Dashboard Widgets Step
+			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
+			//Deactivate Initializing Rail Step
+			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
 		}
 	}
 }
 ```
 
-### Load Dashboard Widgets
-Within your digitalworkplace.custom.js file insert the following block to turn off the Load Dashboard Widgets Step.
-```js
-var LoaderConfiguration = LoaderConfiguration || {
-}
-
-if ((typeof LoaderConfiguration.Custom) === 'undefined') {
-	//Deactivate steps within the LoaderConfiguration.Custom Object
-    LoaderConfiguration.Custom = {
-        Init: function (config) {
-            Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
-            Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
-		}
-	}
-}
-```
-
-### Initializing Rail
-Within your digitalworkplace.custom.js file insert the following block to turn off the Initializaing Rail Step.
-```js
-var LoaderConfiguration = LoaderConfiguration || {
-}
-
-if ((typeof LoaderConfiguration.Custom) === 'undefined') {
-	//Deactivate steps within the LoaderConfiguration.Custom Object
-    LoaderConfiguration.Custom = {
-        Init: function (config) {
-            Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
-            Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
-		}
-	}
-}
-```
 
 
