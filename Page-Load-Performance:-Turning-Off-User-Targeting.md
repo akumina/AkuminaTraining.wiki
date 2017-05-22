@@ -17,9 +17,9 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 	//Deactivate steps within the LoaderConfiguration.Custom Object
     LoaderConfiguration.Custom = {
         Init: function (config) {
-            Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
+			Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
 			//Deactivate Fetching User Properties Step
-            Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES = false;
+			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES = false;
 			//Deactivate Load Dashboard Widgets Step
 			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
 			//Deactivate Initializing Rail Step
