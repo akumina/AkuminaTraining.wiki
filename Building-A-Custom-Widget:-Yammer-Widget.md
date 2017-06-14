@@ -155,7 +155,7 @@ We bind our data to our template and render
 this.RefreshWidget resets the properties and calls this.Render
 
 ## Template
-Create a file called StockTicker.html and paste the following markup within
+Create a file called Yammer.html and paste the following markup within
 ```html
 <div id="embedded-feed" style="height:800px;width:400px;"></div>
 
@@ -187,10 +187,19 @@ Akumina.AddIn.YammerWidget
 ### WidgetProperties
 
 ##### Property Name
-Stocklist
+FeedId
 
 ##### Property Value
-MSFT,APPL,ATVI,AMZN,GOOG
+10784789 (NOTE this is the group id).
+
+##### Property Type
+Text
+
+##### Property Name
+Network
+
+##### Property Value
+akuminademo.onmicrosoft.com (NOTE this is the network value).
 
 ##### Property Type
 Text
@@ -204,7 +213,7 @@ Text
 View 1
 
 ##### Relative Template Url
-/Style Library/DigitalWorkplace/Content/Templates/StockList.html
+/Style Library/DigitalWorkplace/Content/Templates/Yammer.html
 
 #### View 2
 
