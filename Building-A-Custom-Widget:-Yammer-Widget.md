@@ -157,71 +157,32 @@ this.RefreshWidget resets the properties and calls this.Render
 ## Template
 Create a file called StockTicker.html and paste the following markup within
 ```html
-<style>
-    .ia-announcement-wrapper
-    {
-        background-color:white; 
-		padding:10px;
-    }
-</style>
-<div class="interAction">
-    <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
-        <div class="ia-announcements">
-            <ul>
-                {{#Items}}
-                <li>
-                    <h4 class="ia-announcement-title"><a href="{{Url}}">{{StockTitle}}</a></h4>
-					{{#if Positive}}
-                    <p class="ia-annoucement-summary">{{Price}} <font color="green"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{else}}
-					<p class="ia-annoucement-summary">{{Price}} <font color="red"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{/if}}
-                </li>
-                {{/Items}}
-            </ul>
-        </div>
-    </div>
-</div>
-```
-Create a file called StockTickerChart.html and paste the following markup within
-```html
-<style>
-    .ia-announcement-wrapper
-    {
-        background-color:white; 
-		padding:10px;
-    }
-</style>
-<div class="interAction">
-    <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
-        <div class="ia-announcements">
-		{{#Items}}
-            <img class="stockticker-chart" src="{{Chart}}">
-		{{/Items}}
-        </div>
-    </div>
-</div>
+<div id="embedded-feed" style="height:800px;width:400px;"></div>
+
+<script type="text/javascript">
+	$.getScript( "https://s0.assets-yammer.com/assets/platform_embed.js", function( data, textStatus, jqxhr ) {
+		yam.connect.embedFeed({
+			container: "#embedded-feed",
+			network: "{{Network}}",
+			feedType: "group",
+			feedId: "{{FeedId}}",
+			"config": {
+				"header": false,
+				"footer": false,
+				"hideNetworkName": true
+			}
+		});
+	});
+</script>
 ```
 ## Widget Manager - Widget Definition
 ![image 11](https://akumina.azureedge.net/wiki/training/images/custom_widget/image11.png)
 
 ### WidgetName
-StockTicker
+Yammer
 
 ### WidgetClass
-Akumina.AddIn.StockTickerWidget
+Akumina.AddIn.YammerWidget
 
 ### WidgetProperties
 
