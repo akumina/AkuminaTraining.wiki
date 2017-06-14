@@ -1,7 +1,7 @@
 # Custom Widget - Yammer Ticker
 
 ## Screenshot
-
+To be added.
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
