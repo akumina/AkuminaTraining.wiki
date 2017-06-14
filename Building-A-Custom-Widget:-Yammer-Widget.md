@@ -167,7 +167,6 @@ akuminademo.onmicrosoft.com (NOTE this is the network value; change this as appr
 Text
 
 ###WidgetViews
-![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
 
 #### View 1
 
@@ -178,7 +177,7 @@ View 1
 /Style Library/DigitalWorkplace/Content/Templates/Yammer.html
 
 ## Widget Manager – Widget Instance
-
+![Widget Instance](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetInstance.png)
 
 ### Title
 Company Yammer
@@ -202,7 +201,7 @@ Checked
 Selected
 
 ## Widget Manager - Widget Snippet
-
+![Widget Snippet](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetSnippet.png)
 
 ## References
 For more info on Custom Widgets see the following articles
