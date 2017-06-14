@@ -1,7 +1,7 @@
 # Custom Widget - Yammer Ticker
 
 ## Screenshot
-![image 10](https://akumina.azureedge.net/wiki/training/images/custom_widget/image10.png)
+
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
@@ -138,7 +138,7 @@ Create a file called Yammer.html and paste the following markup within
 </script>
 ```
 ## Widget Manager - Widget Definition
-![image 11](https://akumina.azureedge.net/wiki/training/images/custom_widget/image11.png)
+
 
 ### WidgetName
 Yammer
@@ -167,7 +167,7 @@ akuminademo.onmicrosoft.com (NOTE this is the network value; change this as appr
 Text
 
 ###WidgetViews
-![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
+
 
 #### View 1
 
@@ -178,7 +178,7 @@ View 1
 /Style Library/DigitalWorkplace/Content/Templates/Yammer.html
 
 ## Widget Manager – Widget Instance
-![image 13](https://akumina.azureedge.net/wiki/training/images/custom_widget/image13.png)
+
 
 ### Title
 Company Yammer
@@ -202,7 +202,7 @@ Checked
 Selected
 
 ## Widget Manager - Widget Snippet
-![image 14](https://akumina.azureedge.net/wiki/training/images/custom_widget/image14.png)
+
 
 ## References
 For more info on Custom Widgets see the following articles
