@@ -1,4 +1,4 @@
-# Custom Widget - Stock Ticker
+# Custom Widget - Yammer Ticker
 
 ## Screenshot
 ![image 10](https://akumina.azureedge.net/wiki/training/images/custom_widget/image10.png)
