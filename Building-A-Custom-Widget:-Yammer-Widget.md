@@ -152,7 +152,7 @@ Akumina.AddIn.YammerWidget
 FeedId
 
 ##### Property Value
-10784789 (NOTE this is the group id).
+10784789 (NOTE this is the group id; change this as appropriate to your values).
 
 ##### Property Type
 Text
@@ -161,7 +161,7 @@ Text
 Network
 
 ##### Property Value
-akuminademo.onmicrosoft.com (NOTE this is the network value).
+akuminademo.onmicrosoft.com (NOTE this is the network value; change this as appropriate to your values).
 
 ##### Property Type
 Text
@@ -186,10 +186,10 @@ Company Yammer
 ### WidgetProperties
 
 #### FeedId – Property Value
-10784789
+10784789 (change this as appropriate to your values)
 
 #### Network – Property Value
-akuminademo.onmicrosoft.com
+akuminademo.onmicrosoft.com (change this as appropriate to your values)
 
 ### WidgetOptions
 
