@@ -138,7 +138,7 @@ Create a file called Yammer.html and paste the following markup within
 </script>
 ```
 ## Widget Manager - Widget Definition
-
+![image 11](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetDefinition.png)
 
 ### WidgetName
 Yammer
@@ -167,7 +167,7 @@ akuminademo.onmicrosoft.com (NOTE this is the network value; change this as appr
 Text
 
 ###WidgetViews
-
+![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
 
 #### View 1
 
