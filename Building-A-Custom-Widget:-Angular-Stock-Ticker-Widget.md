@@ -128,10 +128,12 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 			new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
 			    $("#" + targetDiv).html(html);
 
+			    // we call our angular code here
 			    var app = angular.module("stockTickerApp", []);
 			    app.controller("stockTickerCtrl", function($scope) {
 			    	$scope.Items = data.Items
 			    });
+			    // init the stockTickerApp
 			    angular.bootstrap(document, ['stockTickerApp']);
 		    });
 		};
@@ -160,12 +162,15 @@ We make a GET call to google finance with our stocklist values as paramters. Upo
 We assign the results from our GET to values to be used in our template
 
 ### this.BindTemplate
-We bind our data to our template and render
+We bind our data to our template and render. We also call our Angular bootstrap here.
 
 ### this.RefreshWidget
 this.RefreshWidget resets the properties and calls this.Render
 
 ## Template
+
+*IMPORTANT: In our templates, we escape our tokens (Example: \{{token}}) so that they are not processed by handlebars.*
+
 Create a file called StockTicker.html and paste the following markup within
 ```html
 <style>
