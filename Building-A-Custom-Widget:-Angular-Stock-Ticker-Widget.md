@@ -91,7 +91,7 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 				var stockInfo = response[i];	
 				var title = stockInfo.t;
 				var url = "http://finance.yahoo.com/q?s=" + stockInfo.t;
-				var chart = "http://chart.finance.yahoo.com/z?s=" + stockInfo.t + "&t=1d";
+				var chart = "https://www.google.com/finance/getchart?q=" + stockInfo.t + "&p=5d&i=240";
 				var changeValue = parseFloat(stockInfo.c);
 				var changeIsPositive = changeValue >= 0;
 				var stockPrice = stockInfo.l;
@@ -123,6 +123,12 @@ if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
 		this.BindTemplate = function (templateUri, data, targetDiv) {
 			new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
 			    $("#" + targetDiv).html(html);
+
+			    var app = angular.module("stockTickerApp", []);
+			    app.controller("stockTickerCtrl", function($scope) {
+			    	$scope.Items = data.Items
+			    });
+			    angular.bootstrap(document, ['stockTickerApp']);
 		    });
 		};
 	}
