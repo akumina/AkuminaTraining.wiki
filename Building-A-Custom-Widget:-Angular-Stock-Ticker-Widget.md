@@ -1,4 +1,4 @@
-# Custom Widget - Stock Ticker
+# Custom Widget - Angular Stock Ticker
 In this example, we will build the stock ticker widget (from https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget) using AngularJS (https://angularjs.org/).
 
 *This example assumes that angular is included on the site, as part of the master page*
