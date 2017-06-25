@@ -315,7 +315,7 @@ Checked
 ![image 17](https://akumina.azureedge.net/wiki/training/images/custom_widget/image17.png)
 
 ## AngularJS Example
-For the AngularJS version of this example, please see https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Angular-Stock-Ticker-Widget
+For the AngularJS version of this example, please see [Building A Custom Widget: Angular Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Angular-Stock-Ticker-Widget)
 
 ## References
 For more info on Custom Widgets see the following articles
