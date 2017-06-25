@@ -184,7 +184,6 @@ Create a file called StockTicker.html and paste the following markup within
     <div class="ia-announcement-wrapper">
         <div class="ia-announcements">
             <ul>
-                {{#Items}}
                 <li ng-repeat="Item in Items">
                     <h4 class="ia-announcement-title"><a href="\{{Item.Url}}">\{{Item.StockTitle}}</a></h4>
                     <p class="ia-annoucement-summary">\{{Item.Price}} 
@@ -193,7 +192,6 @@ Create a file called StockTicker.html and paste the following markup within
                     <br/>
                     \{{Item.Time}}</p>
                 </li>
-                {{/Items}}
             </ul>
         </div>
     </div>
