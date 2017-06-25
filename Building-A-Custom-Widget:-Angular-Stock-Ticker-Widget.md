@@ -165,26 +165,18 @@ Create a file called StockTicker.html and paste the following markup within
 		padding:10px;
     }
 </style>
-<div class="interAction">
+<div class="interAction" ng-app="stockTickerApp" ng-controller="stockTickerCtrl">
     <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
         <div class="ia-announcements">
             <ul>
                 {{#Items}}
-                <li>
-                    <h4 class="ia-announcement-title"><a href="{{Url}}">{{StockTitle}}</a></h4>
-					{{#if Positive}}
-                    <p class="ia-annoucement-summary">{{Price}} <font color="green"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{else}}
-					<p class="ia-annoucement-summary">{{Price}} <font color="red"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{/if}}
+                <li ng-repeat="Item in Items">
+                    <h4 class="ia-announcement-title"><a href="\{{Item.Url}}">\{{Item.StockTitle}}</a></h4>
+                    <p class="ia-annoucement-summary">\{{Item.Price}} 
+                    <font color="green" ng-if="Item.Positive == true"> \{{Item.Differential}} (\{{Item.Percent}}%)</font>
+                    <font color="red" ng-if="Item.Positive == false"> \{{Item.Differential}} (\{{Item.Percent}}%)</font>
+                    <br/>
+                    \{{Item.Time}}</p>
                 </li>
                 {{/Items}}
             </ul>
@@ -201,16 +193,10 @@ Create a file called StockTickerChart.html and paste the following markup within
 		padding:10px;
     }
 </style>
-<div class="interAction">
+<div class="interAction" ng-app="stockTickerApp" ng-controller="stockTickerCtrl">
     <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
         <div class="ia-announcements">
-		{{#Items}}
-            <img class="stockticker-chart" src="{{Chart}}">
-		{{/Items}}
+            <img class="stockticker-chart" src="\{{Item.Chart}}" title="\{{Item.StockTitle}}" alt="\{{Item.StockTitle}}" ng-repeat="Item in Items">
         </div>
     </div>
 </div>
