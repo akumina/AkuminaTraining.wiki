@@ -314,6 +314,9 @@ Checked
 ![image 16](https://akumina.azureedge.net/wiki/training/images/custom_widget/image16.png)
 ![image 17](https://akumina.azureedge.net/wiki/training/images/custom_widget/image17.png)
 
+## Handlebars Example
+For the Handlebars version of this example, please see [Building A Custom Widget: Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
+
 ## References
 For more info on Custom Widgets see the following articles
 * [Building A Custom Widget: Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
@@ -321,5 +324,4 @@ For more info on Custom Widgets see the following articles
 * [Hello World Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
 * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
 
-## Handlebars Example
-For the Handlebars version of this example, please see [Building A Custom Widget: Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
+
