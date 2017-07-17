@@ -5,8 +5,8 @@ Akumina Foundation 3.3.0.0 and later
 
 Most Intranets require up to date information on people associated with the enterprise. This presents the administrator with two problems.
 
-1* How to retrieve and display people's information on an Intranet
-2* How to ensure the information is *up to date*
+1. How to retrieve and display people's information on an Intranet
+2. How to ensure the information is *up to date*
 
 The Akumina Framework provides turnkey solutions to both problems. The latest information on people within the enterprise is synced with the Akumina Foundatio Intranet via the PeopleDirectorySync Management app.
 <insert image of PeopleSync app here>
