@@ -15,8 +15,15 @@ And this information is displayed in a searchable and filterable manner on the f
 <insert image of the People Directory Widget here>
 
 ## PeopleDirectorySync App
+The PeopleDirectorySync Management App within the AppManager provides a UI for a business user to manually initiate a People Sync. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
 
 ### aadusers.xml
+The aadusers.xml file is where the User Data is stored and referenced by the People Directory Widget and the Directory Search Widget. Each User has an individual xml tag for them and within that tag, all associated data with the particular user is stored within attributes. Below is a sample user tag.
+<user tag from aadusers.xml>
+
+The location of aadusers.xml file has to be specified within the **interchange.settings.config** file under the **TempUploadPath** key. 
+<sample tempuploadpath>
+**The specified folder path must exist or the People Sync will not execute.**
 
 ### Data Sources
 
