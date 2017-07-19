@@ -118,3 +118,9 @@ Within AppManager, go to the People Directory Sync app inside the Management Aps
 
 ## Download
 You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/DepartmentCheck/DepartmentCheck.zip)
+
+## Additional Articles
+* [Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
+* [Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
+
