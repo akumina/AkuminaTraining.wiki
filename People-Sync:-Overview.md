@@ -49,6 +49,7 @@ The People Directory Widget provides a front end where Users synced to the aadus
 The People Directory Widget is searchable with the built in Search Bar inside of the Widget. Users are searched from here by name.
 <insert image of Directory Search option>
 You can also search for a user from anywhere within the Akumina Foundation Site by clicking the Directory Search icon at the top of the page. You will be redirected to the People Directory Page with the results of your search.
+
 ### Filters
 
 <insert image of Filter area>
