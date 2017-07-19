@@ -9,13 +9,13 @@ Most Intranets require up to date information on people associated with the ente
 2. How to ensure the information is *up to date*
 
 The Akumina Framework provides turnkey solutions to both problems. The latest information on people within the enterprise is synced with the Akumina Foundation Intranet via the People Directory Sync Management app.
-<insert image of PeopleSync app here>
+![overview1](https://akumina.azureedge.net/wiki/training/images/people_sync/overview1.png)
 
 And this information is displayed in a searchable and filterable manner on the front end of the Akumina Foundation Intranet site via the People Directory Widget.
-<insert image of the People Directory Widget here>
+![overview2](https://akumina.azureedge.net/wiki/training/images/people_sync/overview2.png)
 
 ## People Directory Sync App
-<insert open People Directory Sync image here>
+![overview3](https://akumina.azureedge.net/wiki/training/images/people_sync/overview3.png)
 The People Directory Sync Management App within the AppManager provides a UI for a business user to manually initiate a People Sync. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
 
 ### aadusers.xml
@@ -57,14 +57,14 @@ The People Directory Widget provides a front end where Users synced to the aadus
 However, Developers can create a custom view for the People Directory to [make additional attributes visible](link to article on People Directory View Customization).
 
 ### Search
-<insert image of widget search bar>
+![overview4](https://akumina.azureedge.net/wiki/training/images/people_sync/overview4.png)
 The People Directory Widget is searchable with the built in Search Bar inside of the Widget. Users are searched from here by name.
-<insert image of Directory Search option>
+![overview5](https://akumina.azureedge.net/wiki/training/images/people_sync/overview5.png)
 You can also search for a user from anywhere within the Akumina Foundation Site by clicking the Directory Search icon at the top of the page. You will be redirected to the People Directory Page with the results of your search.
 
 ### Filters
 
-<insert image of Filter area>
+![overview6](https://akumina.azureedge.net/wiki/training/images/people_sync/overview6.png)
 The People Directory Widget supports filtering of Users by specific attributes. Attributes can be added to the filter by adding a string of the format below to the **facets** array within the PeopleDirectory Widget Properties where the **Attribute Name** is the exact name of the attribute within the aadusers.xml and the **Attribute Display Name** is how you want the name to appear in the People Widget.
 
 ```
