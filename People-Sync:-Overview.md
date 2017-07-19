@@ -50,9 +50,10 @@ The People Directory Widget is searchable with the built in Search Bar inside of
 <insert image of Directory Search option>
 You can also search for a user from anywhere within the Akumina Foundation Site by clicking the Directory Search icon at the top of the page. You will be redirected to the People Directory Page with the results of your search.
 ### Filters
-<insert image of Filter area
+
+<insert image of Filter area>
 The People Directory Widget supports filtering of Users by specific attributes. Attributes can be added to the filter by adding a string of the format below to the **facets** array within the PeopleDirectory Widget Properties where the **Attribute Name** is the exact name of the attribute within the aadusers.xml and the **Attribute Display Name** is how you want the name to appear in the People Widget.
-<br>
+
 ```
 { "facetName":"<Attribute Name>","facetDisplayName":"<Attribute Display Name>"}
 ```
