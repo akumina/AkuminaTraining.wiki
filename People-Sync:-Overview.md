@@ -19,7 +19,11 @@ The People Directory Sync Management App within the AppManager provides a UI for
 
 ### aadusers.xml
 The aadusers.xml file is where the User Data is stored and referenced by the People Directory Widget and the Directory Search Widget. Each User has an individual xml tag for them and within that tag, all associated data with the particular user is stored within attributes. Below is a sample user tag.
-<user tag from aadusers.xml>
+
+```xml
+<User accountenabled="True" city="New York City" numberoflicenses="1" companyname="" country="United States" deletiontimestamp="1/1/0001 12:00:00 AM" department="Strategy Consulting" dirsyncenabled="false" displayname="Aaron Painter" facsimiletelephonenumber="" givenname="Aaron" jobtitle="Strategy Consulting Manager" mail="aaronp@akuminadev02.onmicrosoft.com" mailnickname="aaronp" mobilephone="" objectid="580b44a4-f461-482f-9a36-cd9ecc7bbddb" objecttype="User" officelocation="Boston" othermails="[]" postalcode="" preferredlanguage="" />
+```
+
 
 The location of aadusers.xml file has to be specified within the **interchange.settings.config** file under the **TempUploadPath** key. 
 <sample tempuploadpath>
