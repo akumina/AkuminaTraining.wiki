@@ -33,6 +33,7 @@ The location of aadusers.xml file has to be specified within the **interchange.s
 ```
 
 **The specified folder path must exist or the People Sync will not execute.**
+**If the path is not specified, then the file will be placed in the windows temp directory, usually c:\windows\temp.**
 
 ### Data Sources
 #### Azure Active Directory Rest
