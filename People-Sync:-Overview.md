@@ -26,14 +26,14 @@ The aadusers.xml file is where the User Data is stored and referenced by the Peo
 ```
 
 
-The location of aadusers.xml file has to be specified within the **interchange.settings.config** file under the **TempUploadPath** key. 
+The location of aadusers.xml file has to be specified within the **interchange.settings.config** file under the **TempUploadPath** key. **If the path is not specified, then the file will be placed in the windows temp directory, usually c:\windows\temp.**
 
 ```xml
 <add key="akumina:tempuploadpath" value="C:\akumina\InterChange\Patches\3.3.1612.2862\Src\Akumina.Interchange.Web\temp" />
 ```
 
 **The specified folder path must exist or the People Sync will not execute.**
-**If the path is not specified, then the file will be placed in the windows temp directory, usually c:\windows\temp.**
+
 
 ### Data Sources
 #### Azure Active Directory Rest
