@@ -198,3 +198,8 @@ Once the People Directory Sync has finished syncing users navigate to the Direct
 
 ## Download
 You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/CustomPeopleFetcher/CustomPeopleFetcher.zip)
+
+## Additional Articles
+* [Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
+* [Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
