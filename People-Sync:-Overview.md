@@ -52,7 +52,8 @@ You can also search for a user from anywhere within the Akumina Foundation Site 
 ### Filters
 <insert image of Filter area
 The People Directory Widget supports filtering of Users by specific attributes. Attributes can be added to the filter by adding a string of the format below to the **facets** array within the PeopleDirectory Widget Properties where the **Attribute Name** is the exact name of the attribute within the aadusers.xml and the **Attribute Display Name** is how you want the name to appear in the People Widget.
-```json
+<br>
+```
 { "facetName":"<Attribute Name>","facetDisplayName":"<Attribute Display Name>"}
 ```
 ## Additional Articles:
