@@ -42,10 +42,18 @@ Developers can fetch data from a Custom Data Source by creating a class that ext
 After Users are initially fetched, the list of Users are passed to a UserProcessorService, within which, users are removed based on the values of their attributes. Developers can implement a Custom User Processor Service be creating a class that extends the [IPeopleDirectoryUserProcessor interface](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor).
 
 ## People Directory Widget
+The People Directory Widget provides a front end where Users synced to the aadusers.xml file are visible with their properties on the Intranet Site. The default view for the People Directory Widget only makes some of the User attributes visible, however, Developers can create a custom view for the People Directory to [make additional attributes visible](link to article on People Directory View Customization).
 
 ### Search
-
+<insert image of widget search bar>
+The People Directory Widget is searchable with the built in Search Bar inside of the Widget. Users are searched from here by name.
+<insert image of Directory Search option>
+You can also search for a user from anywhere within the Akumina Foundation Site by clicking the Directory Search icon at the top of the page. You will be redirected to the People Directory Page with the results of your search.
 ### Filters
-
+<insert image of Filter area
+The People Directory Widget supports filtering of Users by specific attributes. Attributes can be added to the filter by adding a string of the format below to the **facets** array within the PeopleDirectory Widget Properties where the **Attribute Name** is the exact name of the attribute within the aadusers.xml and the **Attribute Display Name** is how you want the name to appear in the People Widget.
+```json
+{ "facetName":"<Attribute Name>","facetDisplayName":"<Attribute Display Name>"}
+```
 ## Additional Articles:
 
