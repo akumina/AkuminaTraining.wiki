@@ -15,6 +15,7 @@ And this information is displayed in a searchable and filterable manner on the f
 <insert image of the People Directory Widget here>
 
 ## People Directory Sync App
+<insert open People Directory Sync image here>
 The People Directory Sync Management App within the AppManager provides a UI for a business user to manually initiate a People Sync. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
 
 ### aadusers.xml
@@ -50,7 +51,9 @@ Developers can fetch data from a Custom Data Source by creating a class that ext
 After Users are initially fetched, the list of Users are passed to a UserProcessorService, within which, users are removed based on the values of their attributes. Developers can implement a Custom User Processor Service be creating a class that extends the [IPeopleDirectoryUserProcessor interface](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor).
 
 ## People Directory Widget
-The People Directory Widget provides a front end where Users synced to the aadusers.xml file are visible with their properties on the Intranet Site. The default view for the People Directory Widget only makes some of the User attributes visible, however, Developers can create a custom view for the People Directory to [make additional attributes visible](link to article on People Directory View Customization).
+The People Directory Widget provides a front end where Users synced to the aadusers.xml file are visible with their properties on the Intranet Site. The default view for the People Directory Widget only makes some of the User attributes visible as shown below.
+
+However, Developers can create a custom view for the People Directory to [make additional attributes visible](link to article on People Directory View Customization).
 
 ### Search
 <insert image of widget search bar>
