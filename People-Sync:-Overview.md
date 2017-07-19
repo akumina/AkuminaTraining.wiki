@@ -53,7 +53,7 @@ After Users are initially fetched, the list of Users are passed to a UserProcess
 
 ## People Directory Widget
 The People Directory Widget provides a front end where Users synced to the aadusers.xml file are visible with their properties on the Intranet Site. The default view for the People Directory Widget only makes some of the User attributes visible as shown below.
-
+![overview6](https://akumina.azureedge.net/wiki/training/images/people_sync/overview6.png)
 However, Developers can create a custom view for the People Directory to [make additional attributes visible](link to article on People Directory View Customization).
 
 ### Search
@@ -64,7 +64,8 @@ You can also search for a user from anywhere within the Akumina Foundation Site 
 
 ### Filters
 
-![overview6](https://akumina.azureedge.net/wiki/training/images/people_sync/overview6.png)
+![overview7](https://akumina.azureedge.net/wiki/training/images/people_sync/overview7.png)
+
 The People Directory Widget supports filtering of Users by specific attributes. Attributes can be added to the filter by adding a string of the format below to the **facets** array within the PeopleDirectory Widget Properties where the **Attribute Name** is the exact name of the attribute within the aadusers.xml and the **Attribute Display Name** is how you want the name to appear in the People Widget.
 
 ```
