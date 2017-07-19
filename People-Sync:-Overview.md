@@ -36,8 +36,10 @@ Fetches data stored within the SharePoint Profiles of the site. It should be not
 Fetches data from the enterprise's Azure Active Directory. This is specifically for Intranets using Akumina's Intranet365 iteration of the directory.
 
 #### Custom
-The 
+Developers can fetch data from a Custom Data Source by creating a class that extends the [IPeopleDirectoryUserFetcher interface](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source).
+
 ### Attribute Filtering
+After Users are initially fetched, the list of Users are passed to a UserProcessorService, within which, users are removed based on the values of their attributes. Developers can implement a Custom User Processor Service be creating a class that extends the [IPeopleDirectoryUserProcessor interface](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor).
 
 ## People Directory Widget
 
