@@ -2,7 +2,7 @@ When troubleshooting complex issues, it is sometimes necessary for our support/p
 
 Below are some instructions about how you can easily generate a HAR file using Google Chrome. If you do not already have Google Chrome installed, [please download and install it if at all possible](https://www.google.com/chrome)
 
-*Note: Keep in mind that HAR files contain sensitive data, including content of the pages you downloaded while recording,your cookies, which will allow anyone with the HAR file to impersonate your account, all the information that you submitted while recording ( personal details, passwords, credit card numbers, etc.)*
+*Note: Keep in mind that HAR files contain sensitive data, including content of the pages you downloaded while recording,your cookies, which will allow anyone with the HAR file to impersonate your account, all the information that you submitted while recording*
 
 
 The following instructions apply to Chrome. [Instructions for Internet Explorer and Firefox](https://toolbox.googleapps.com/apps/har_analyzer/)
