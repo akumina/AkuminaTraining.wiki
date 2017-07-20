@@ -37,4 +37,4 @@ Edge natively produces HAR files. See detailed instructions in the [Microsoft si
 * Save the capture by right-clicking on the grid and choosing "Save all as HAR"
 *Export the capture to a HAR file
 
-Send us a link to your HAR file or attach it to your email so that we may analyze it.
+Finally, send the Akumina team a link to your HAR file or attach it to your email so that we may analyze it.
