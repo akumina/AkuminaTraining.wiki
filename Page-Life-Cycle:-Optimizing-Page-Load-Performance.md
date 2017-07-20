@@ -46,10 +46,7 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 			Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
 			//Deactivate Fetching User Properties Step
 			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES = false;
-			//Deactivate Load Dashboard Widgets Step
-			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
-			//Deactivate Initializing Rail Step
-			Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
+			
 		}
 	}
 }
