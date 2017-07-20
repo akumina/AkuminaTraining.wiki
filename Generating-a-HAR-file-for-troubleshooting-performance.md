@@ -1,4 +1,4 @@
-When troubleshooting complex issues, it is sometimes necessary for the Akumina support/product team to obtain additional information about the network requests that are generated in your browser while an issue occurs. 
+When troubleshooting complex issues, it is sometimes necessary for the Akumina support/product team to obtain additional information about the network requests that are generated in your browser while an issue occurs. There are many variables involved when trying to get to the bottom of a performance issue.  It could be a latency of the sharepoint tenant, there could be an issue with a network connection (firewalls / network route), or it could simply be an issue with the Akumina page lifecycle.
 
 Below are some instructions about how you can easily generate a HAR file using Google Chrome. If you do not already have Google Chrome installed, [please download and install it if at all possible](https://www.google.com/chrome)
 
