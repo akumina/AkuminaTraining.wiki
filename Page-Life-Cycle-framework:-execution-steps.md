@@ -28,7 +28,7 @@ There are several use cases where a developer would want to use this function, f
 Our example follows the second use case, as we will be using the browser language setting in place of the user selected one.
 
 # Removing a step
-Turning off an existing steps requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in the namespace **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** by setting them to **false**, example:
+Turning off an existing step requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in the namespace **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** by setting them to **false**, example:
 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 
@@ -41,7 +41,7 @@ In the example below, we prevent the VALIDATEINTERCHANGEKEY and LOADUSERLANGSETT
       LoaderConfiguration.Custom = {
         Init: function (config) {
 	
-          //turned off additional 
+          //turn off additional 
           //hit to validate query
           //string end point
           Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
