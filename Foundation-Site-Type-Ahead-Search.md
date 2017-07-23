@@ -19,6 +19,7 @@ The default step assumes the following elements:
 In order to override this functionality, it is necessary to do the following:
 * Disable the default steps from running
 * Add a new GenericSearchList control instance for the typeahead
+* Add that instance to the master page
 * Use your own steps to replace the functionality
 
 ## Disable the default steps
@@ -426,19 +427,19 @@ Next, we add in our steps as shown below.
     
     			$(searchButton).click(function (event) {
     				event.preventDefault();
-    				iRobotSteps.BindSearchBox.SiteSearch();
+    				DevTrainingSteps.BindSearchBox.SiteSearch();
     			});
     
     			$(searchBox).keypress(function (e) {
     				if (e.which == 13) {
     					e.preventDefault();
-    					iRobotSteps.BindSearchBox.SiteSearch();
+    					DevTrainingSteps.BindSearchBox.SiteSearch();
     				}
     			});
     
     			$(searchBox).on("input", function () {
     				var term = this.value;
-    				iRobotSteps.BindSearchBox.SetHashValue(term);
+    				DevTrainingSteps.BindSearchBox.SetHashValue(term);
     				var typeahead = Akumina.Digispace.ConfigurationContext.SearchTypeAheadContainer;
     				if (term.length > 2) {
     					$(typeahead).show();
