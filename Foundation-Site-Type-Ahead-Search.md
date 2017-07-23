@@ -50,155 +50,10 @@ This control will provide the search results while allowing the easy changing of
 
 
 ## How to Deploy
-1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-2. Paste the Widget Definition within digitalworkplace.custom.js
-3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-4. In the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (StockList.html). Click “Save”. Repeat for StockListChart.html.
-5. In the Management Apps tab of AppManager, click on the Widget Manager app. Then click on Add Widget. Create your widget with the values in the Widget Manager – Widget Definition section. Click Save & Exit
-6. In the Manage Widgets window, find StockTicker and click its ‘View Widget Definitions’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
-7. Copy the Widget Snippet of your Widget Instance.
-8. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
-9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-10. Refresh the page. You will see your Stock Ticker Widget
-
-## Widget Definition
-```javascript
-if ((typeof Akumina.AddIn.StockTickerWidget) === 'undefined') {
-	Akumina.AddIn.StockTickerWidget = function () {
-		var _cur = this;
-		
-		this.GetPropertyValue = function (requestIn, key, defaultValue) {
-            var propertyValue = "";
-
-            for (var prop in requestIn) {
-                if (key.toLowerCase() == prop.toLowerCase()) {
-                    propertyValue = requestIn[prop];
-                    break;
-                }
-            }
-
-            return (propertyValue == undefined || propertyValue.toString().trim() == "") ? defaultValue : propertyValue;
-        };
-		
-		this.SetDefaultsProperties = function (requestIn) {
-            var requestOut = requestIn;
-
-            requestOut.SenderId = _cur.GetPropertyValue(requestIn, "id", "");
-            requestOut.DisplayTemplateUrl = _cur.GetPropertyValue(requestIn, "displaytemplateurl", "");
-            requestOut.StockList = _cur.GetPropertyValue(requestIn, "stocklist", "");
-            requestOut.callbackMethod = _cur.GetPropertyValue(requestIn, "callbackmethod", "");
-
-            return requestOut;
-        };
-		
-		this.Init = function (StockTickerRequest) {
-            _cur.appWebUrl = decodeURIComponent(Akumina.AddIn.Utilities.getQueryStringParameter("SPAppWebUrl", ""));
-            _cur.hostUrl = decodeURIComponent(Akumina.AddIn.Utilities.getQueryStringParameter("SPHostUrl", ""));
-            _cur.StockTickerRequest = _cur.SetDefaultsProperties(StockTickerRequest);
-            _cur.StockTickerRequest.EditMode = Akumina.AddIn.Utilities.getEditMode();
-			var widgetName = "StockTicker";
-            Akumina.Digispace.WidgetPropertyViews.AddViewForProperty(widgetName, "DisplayTemplateUrl", "TemplatePicker");
-			
-            _cur.Prerender();
-        };
-		
-		this.Prerender = function () {
-            var targetDiv = this.StockTickerRequest.SenderId;
-            $("#" + targetDiv).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
-            Akumina.Digispace.AppPart.Eventing.Subscribe('/loader/completed/', _cur.Render);
-			Akumina.Digispace.AppPart.Eventing.Subscribe('/widget/updated/', _cur.RefreshWidget);
-        };
-		
-		this.Render = function () {
-            
-            var stocklist = _cur.StockTickerRequest.StockList;
-			
-			$.getJSON('https://finance.google.com/finance/info?client=ig&q=' + stocklist + '&callback=?', function (response) {
-						_cur.Success(response);
-			});
-		};
-		
-		this.RefreshWidget = function (newProps) {
-		
-			if (newProps["id"] == _cur.StockTickerRequest.SenderId) {
-				_cur.StockTickerRequest = _cur.SetDefaultsProperties(newProps);
-				_cur.Render();
-			}
-		
-		};
-		
-		this.Success = function(response)
-		{
-			var data = {};
-		    data.Items = [];
-			data.SenderId = _cur.StockTickerRequest.SenderId;
-			for (i = 0; i < response.length; i++) {
-				var stockInfo = response[i];	
-				var title = stockInfo.t;
-				var url = "http://finance.yahoo.com/q?s=" + stockInfo.t;
-				var chart = "http://chart.finance.yahoo.com/z?s=" + stockInfo.t + "&t=1d";
-				var changeValue = parseFloat(stockInfo.c);
-				var changeIsPositive = changeValue >= 0;
-				var stockPrice = stockInfo.l;
-				var differential = stockInfo.c;
-				var percent = stockInfo.cp;
-				var time = stockInfo.lt;
-					
-					
-				var stockItem = {
-					"Title": title,
-					"StockTitle": title, 
-					"Url": url,
-					"Positive": changeIsPositive,
-					"Price": stockPrice,
-					"Differential": differential,
-					"Percent": percent,
-					"Time": time,
-					"Chart": chart
-
-				};                    
-				data.Items.push(stockItem);
-		    }				
-			
-		    if (!_cur.StockTickerRequest.EditMode) {
-				_cur.BindTemplate(_cur.StockTickerRequest.DisplayTemplateUrl, data, _cur.StockTickerRequest.SenderId);
-		    }		
-		};
-            
-		this.BindTemplate = function (templateUri, data, targetDiv) {
-			new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
-			    $("#" + targetDiv).html(html);
-		    });
-		};
-	}
-};
-```
-### if ((typeof Akumina.AddIn.StockTickerWidget) === ‘undefined’)
-We define the Stock Ticker widget with this line.
-
-### this.GetPropertyValue
-Helper method to get properties
-
-### this.SetDefaultProperties
-We set the default values to properties if nothing is passed in for them.
-
-### this.Init
-this.Init calls the functions to render the widget. We also specify the widget name that we will use for the Widget Class step and we subscribe the widget to the Template Picker.
-
-### this.Prerender
-this.Prerender defines what will show while the widget is rendering. We use subscriptions to call the this.Render function when loading is complete and this.RefreshWidget when the widget is updated.
-
-### this.Render
-We make a GET call to google finance with our stocklist values as paramters. Upon successful query we call the Success function
-
-### this.Success
-We assign the results from our GET to values to be used in our template
-
-### this.BindTemplate
-We bind our data to our template and render
-
-### this.RefreshWidget
-this.RefreshWidget resets the properties and calls this.Render
+1. In the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/Search” for the folder path. Click “Choose File”, navigate to your custom template (Typeahead.html). Click “Save”.
+2. In the Management Apps tab of AppManager, click on the Widget Manager app. In the Manage Widgets window, find GenericSearchList and click the ‘Edit’ button. Add the view in the previous step to the widget definition. Click Save & Exit
+3. In the Manage Widgets window, find GenericSearchList and click its ‘View Widget Definitions’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
+4. Copy the Widget Snippet of your Widget Instance.
 
 ## Template
 Create a file called StockTicker.html and paste the following markup within
@@ -341,7 +196,7 @@ In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on 
 In the default master page, add in the following (where bb73a843-0970-4ce0-82f2-7d0c7e6cf41f is the instance id):
 
     <div class="ak-search-typeahead-container" style="display:none;">
-      <div rel="Search Results" class="ak-widget" id="bb73a843-0970-4ce0-82f2-7d0c7e6cf41f"></div>
+      <div rel="TypeAhead" class="ak-widget" id="bb73a843-0970-4ce0-82f2-7d0c7e6cf41f"></div>
     </div>
 
 In the default master page, this would be placed in the div with class "ak-search-sites-fields", after the line:
