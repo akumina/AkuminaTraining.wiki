@@ -335,25 +335,7 @@ In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on 
 <insert image here>
 <insert image here>
 
-## Adding to the Dashboard
 
-### How to Deploy
-1. In the Management Apps Tab of AppManager, click on the Dashboard Widget Manager. Then Click Add New. Add the instance of the StockTickerWidget we just created. Use the Dashboard Widget Manager for reference. Click Save & Exit
-2. Navigate to the Dashboard.aspx page of your site. Click Customize, check StockTickerDashboard. Click Save.
-3. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-4. Refresh the page. You will see your StockTickerWidget
-
-### Dashboard
-![image 15](https://akumina.azureedge.net/wiki/training/images/custom_widget/image15.png)
-
-#### Title
-StockTickerDashboard
-
-#### Widget Instance
-Stock Ticker 1
-
-#### IsEnabled
-Checked
 
 
 
@@ -398,6 +380,109 @@ Next, we add in our steps as shown below.
     // We first declare our object to house our steps.
     var DevTrainingSteps = DevTrainingSteps || {};
     
+    if ((typeof DevTrainingSteps.BindSearchBox) === 'undefined') {
+    	DevTrainingSteps.BindSearchBox = {
+    		Init: function () {
+    			var searchBox = $(Akumina.Digispace.ConfigurationContext.SearchBox);
+    			var searchButton = $(Akumina.Digispace.ConfigurationContext.SearchButton);
+    
+    			// orig/dir
+    			$('.ia-search-directory-btn').click(function (event) {
+    				event.preventDefault();
+    				ShippedSteps.InitializeSearchFields.NavigateToPeopleDirectory();
+    			});
+    			$('.ak-search-directory-icon ').click(function () {
+    				$('.ak-search-sites-fields').removeClass('ak-active');
+    				$('.ak-search-directory-fields').toggleClass('ak-active');
+    				$('.ia-languagepicker-active').removeClass('active');
+    				$('.ia-languagepicker-languages').hide();
+    
+    			});
+    			$('.ak-search-sites-icon ').click(function () {
+    				$('.ak-search-directory-fields').removeClass('ak-active');
+    				$('.ak-search-sites-fields').toggleClass('ak-active');
+    				$('.ia-languagepicker-active').removeClass('active');
+    				$('.ia-languagepicker-languages').hide();
+    
+    			});
+    			$(document).on('click', function (event) {
+    				if (!$(event.target).closest('.ak-header').length) {
+    					$('.ak-search-directory-fields').removeClass('ak-active');
+    					$('.ak-search-sites-fields').removeClass('ak-active');
+    				}
+    			});
+    			$('.interAction .ia-search-combo-site-list').click(function (e) {
+    				e.preventDefault();
+    				$(this).children('.ia-search-combo-site-list-dropdown').slideToggle();
+    				$('.ia-search-combo-site-list-icon').toggleClass('fa-caret-down');
+    				$('.ia-search-combo-site-list-icon').toggleClass('fa-caret-up');
+    			});
+    			$('.interAction .ia-search-combo-site-list-dropdown a').click(function () {
+    				var title = $(this).html();
+    				$('.ia-search-combo-site-name').html(title);
+    			});
+    			// orig/dir
+    
+    
+    			$(searchButton).click(function (event) {
+    				event.preventDefault();
+    				iRobotSteps.BindSearchBox.SiteSearch();
+    			});
+    
+    			$(searchBox).keypress(function (e) {
+    				if (e.which == 13) {
+    					e.preventDefault();
+    					iRobotSteps.BindSearchBox.SiteSearch();
+    				}
+    			});
+    
+    			$(searchBox).on("input", function () {
+    				var term = this.value;
+    				iRobotSteps.BindSearchBox.SetHashValue(term);
+    				var typeahead = Akumina.Digispace.ConfigurationContext.SearchTypeAheadContainer;
+    				if (term.length > 2) {
+    					$(typeahead).show();
+    					RenderChildWidgetsInContainer(typeahead);
+    				} else {
+    					$(typeahead).hide();
+    				}
+    			});
+    
+    			Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+    		},
+    		SetHashValue: function (searchTerm) {
+    			if (searchTerm == '') {
+    				window.location.hash = '';
+    			} else {
+    				window.location.hash = '#term=' + searchTerm;
+    			}
+    		},
+    		SiteSearch: function () {
+    			var searchBox = $(Akumina.Digispace.ConfigurationContext.SearchBox);
+    			var searchText = $(searchBox).val();
+    
+    			var searchUrl = '';
+    			var searchCurrentSite = true;
+    			var scopeCondition = '';
+    			var searchPage = window.location.pathname.toLowerCase().endsWith(Akumina.Digispace.ConfigurationContext.SearchPage.toLowerCase());
+    
+    			searchUrl = Akumina.Digispace.ConfigurationContext.SearchPage;
+    
+    			var searchObj = {
+    				"k": searchText,
+    				"l": 1033
+    			};
+    			var searchObjJSON = JSON.stringify(searchObj);
+    			var searchUrlParam = '#Default=' + encodeURIComponent(searchObjJSON);
+    			location.href = searchUrl + searchUrlParam;
+    
+    			if (searchPage) {
+    				location.reload();
+    			}
+    		},
+    	}
+    };
+
     if ((typeof DevTrainingSteps.SetSearchVariablesInContext) === 'undefined') {
         DevTrainingSteps.SetSearchVariablesInContext= {
             Init: function () {   
