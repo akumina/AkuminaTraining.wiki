@@ -19,7 +19,7 @@ The default step assumes the following elements:
 In order to override this functionality, it is necessary to do the following:
 * Disable the default steps from running
 * Add a new GenericSearchList control instance for the typeahead
-* Add that instance to the master page
+* Add the GenericSearchList instance to the master page
 * Use your own steps to replace the functionality
 
 ## Disable the default steps
@@ -337,8 +337,16 @@ In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on 
 <insert image here>
 
 
+## Add the GenericSearchList instance to the master page
+In the default master page, add in the following (where bb73a843-0970-4ce0-82f2-7d0c7e6cf41f is the instance id):
 
+    <div class="ak-search-typeahead-container" style="display:none;">
+      <div rel="Search Results" class="ak-widget" id="bb73a843-0970-4ce0-82f2-7d0c7e6cf41f"></div>
+    </div>
 
+In the default master page, this would be placed in the div with class "ak-search-sites-fields", after the line:
+
+    <!-- end .interaction -->
 
 ## Use your own steps to replace the functionality
 We must add in steps to replace the functionality of the type ahead. We must add in 2 steps:
