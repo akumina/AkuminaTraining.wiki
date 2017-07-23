@@ -8,7 +8,11 @@ The Akumina Foundation Site uses SharePoint for search within the typeahead in t
 The type ahead search function is enabled by the following step within the Akumina framework:
 * ShippedSteps.InitializeSearchFields - this binds the type ahead to the search box on the site. It handles the mechanics of getting and rendering search results from the API.
 
-The 
+The default step assumes the following elements:
+* A button with the class "ia-search-site-btn" - This element when pressed will initiate the site search.
+* A button with the class "ia-search-directory-btn" - This element when pressed will initiate the directory search.
+* A text field with the class "ia-search-combo-box" that sits inside an element with the class "ak-search-sites-fields" - This text box is what the type ahead is bound to.
+* A text field with the class "ia-search-combo-site-name" - This controls whether the type ahead searches all sites or just the current. When the value of this element is "current" then the search will look to the current site only.
 
 ## Overriding the default functionality: Overview
 
