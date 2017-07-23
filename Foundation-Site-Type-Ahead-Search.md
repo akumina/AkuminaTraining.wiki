@@ -17,7 +17,7 @@ In order to override this functionality, it is necessary to do the following:
 * Use your own steps to replace the functionality
 
 ## Disable the default steps
-_For more information, please see [Page Life Cycle framework: execution steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+_For more information, please see [Page Life Cycle framework: execution steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)_
 
 Turning off the type ahead required suppressing the INITSEARCHFIELDS step, which is done via the following property:
 
