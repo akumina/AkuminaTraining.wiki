@@ -26,7 +26,7 @@ In order to override this functionality, it is necessary to do the following:
 ## Add in required functions
 We need to add in the function *RenderChildWidgetsInContainer* in order for the type ahead to function.
 
-/*    ak:Widget in widget  */
+    /*    ak:Widget in widget  */
     function RenderChildWidgetsInContainer(selector){
       if (!Array.prototype.includes) {
         Object.defineProperty(Array.prototype, "includes", {
