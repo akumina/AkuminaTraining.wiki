@@ -137,3 +137,16 @@ Akumina.AddIn.HelloWorldListWidget
 Hello World List
 ##### Relative Template Url
 /Style Library/DigitalWorkPlace/Content/Templates/helloworld3.html
+
+## Widget Manager - Widget Instance
+Most of the fields here will be auto generated
+<insert image here>
+
+### Title
+Hello World List
+### WidgetOptions
+#### Hello World List
+#### Display View
+Checked
+#### Selected View
+Selected
