@@ -17,10 +17,70 @@ The default step assumes the following elements:
 ## Overriding the default functionality: Overview
 
 In order to override this functionality, it is necessary to do the following:
+* Add in required functions
 * Disable the default steps from running
 * Add a new GenericSearchList control instance for the typeahead
 * Add the GenericSearchList instance to the master page
 * Use your own steps to replace the functionality
+
+## Add in required functions
+We need to add in the function *RenderChildWidgetsInContainer* in order for the type ahead to function.
+
+/*    ak:Widget in widget  */
+    function RenderChildWidgetsInContainer(selector){
+      if (!Array.prototype.includes) {
+        Object.defineProperty(Array.prototype, "includes", {
+          enumerable: false,
+          value: function(obj) {
+            var newArr = this.filter(function(el) {
+            return el == obj;
+            });
+            return newArr.length > 0;
+          }
+        });
+      }
+    
+    
+      var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+      var innerWidgets = $(selector + " .ak-widget");
+      var pageWidgets = [];
+      var finalWidgets = [];
+      
+      try{
+        Akumina.AddIn.Logger.WriteInfoLog('RenderChildWidgetsSample: Found (' + innerWidgets.length + ') widgets to load');
+        //loop through all potential widgets based on selector
+        for (var i = 0; i < innerWidgets.length; i++) {
+          var widget = innerWidgets[i];
+          var widgetId = $(widget).attr('id');
+          Akumina.AddIn.Logger.WriteInfoLog('RenderChildWidgetsSample: Found Widget Id: ' + widgetId);
+          pageWidgets.push(widgetId);
+        }
+        //get all isntances based on array of widgetids (from cache)
+        widgetManager.GetWidgetInstances().then(function (items) {
+          for(var j = 0; j < items.length; j++){
+          
+                var w = items[j];
+                if(pageWidgets.includes(w.widgetId)){
+                      finalWidgets.push(w);
+                }
+          
+          }
+          //initialize the widgets - .Init()
+          Akumina.AddIn.Logger.WriteInfoLog('RenderChildWidgetsSample: Calling Init() on widgets');
+          widgetManager.InitializeWidgets(finalWidgets);
+          //loop through them all and call "update" -- this will be made eassier in future versions
+          for(var k = 0; k < finalWidgets.length; k++){
+              var widgetProps = JSON.parse(finalWidgets[k].widgetprops);
+              widgetProps.id = finalWidgets[k].widgetId;
+               Akumina.AddIn.Logger.WriteInfoLog('RenderChildWidgetsSample: Publishing Update Event on Widget Id: ' + widgetProps.id);
+              Akumina.Digispace.AppPart.Eventing.Publish('/widget/updated/', widgetProps);
+          }
+        });
+      } catch (ex){
+           Akumina.AddIn.Logger.WriteErrorLog('ERROR IN RenderChildWidgetsSample:' + ex);
+      }
+    }
+    /*    ak:Widget in widget  */
 
 ## Disable the default steps
 _For more information, please see [Page Life Cycle framework: execution steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)_
