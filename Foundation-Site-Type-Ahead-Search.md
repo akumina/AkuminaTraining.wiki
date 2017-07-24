@@ -116,40 +116,29 @@ This control will provide the search results while allowing the easy changing of
 4. Copy the Widget Snippet of your Widget Instance.
 
 ## Template
-Create a file called StockTicker.html and paste the following markup within
+We will leverage the markup for the important dates to achieve the effect of a circle around the result icon.
+
+Create a file called TypeAhead.html and paste the following markup within:
 ```html
-<style>
-    .ia-announcement-wrapper
-    {
-        background-color:white; 
-		padding:10px;
-    }
-</style>
-<div class="interAction">
-    <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
-        <div class="ia-announcements">
-            <ul>
-                {{#Items}}
-                <li>
-                    <h4 class="ia-announcement-title"><a href="{{Url}}">{{StockTitle}}</a></h4>
-					{{#if Positive}}
-                    <p class="ia-annoucement-summary">{{Price}} <font color="green"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{else}}
-					<p class="ia-annoucement-summary">{{Price}} <font color="red"> {{Differential}} ({{Percent}}%)</font>
-					<br/>
-					{{Time}}</p>
-					{{/if}}
-                </li>
-                {{/Items}}
-            </ul>
-        </div>
+<div class="large-12 medium-11 small-12 columns columns-no-padding ak-main-col">
+  <div class="ak-interAction">
+    <div class="ak-event-list ak-module">
+      <h4 class="ak-module-header">{{WebPartTitle}}</h4>
+      <ul>
+        {{#Items}}
+        <li>
+          <span class="ak-events-date">
+            <span class="ak-events-day">
+              <img src="{{{Image}}}" alt="{{{Title}}}" style="padding-top: 10px;">
+            </span>
+          </span>
+          <h5 class="ak-events-title"><a href="{{Url}}" style="color: #338200;">{{Title}}</a></h5>
+          <p class="ak-events-description">{{{Summary}}}</p>
+        </li>
+        {{/Items}}
+      </ul>
     </div>
+  </div>
 </div>
 ```
 ## Widget Manager - Widget Definition
