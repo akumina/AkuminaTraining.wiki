@@ -113,3 +113,21 @@ if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
     }
 }
 ```
+## Template
+### helloworld3.html
+```html
+<div class="interAction">
+{{#Items}}
+   <h3 style="color:blue;">View 3: This is the view 3! {{Title}} - {{Value}}</h1>
+{{/Items}}
+</div>
+```
+## Widget Manager - Widget Definition
+<insert image here>
+### WidgetName
+HelloWorldList
+
+### WidgetClass
+Akumina.AddIn.HelloWorldListWidget
+
+### WidgetViews
