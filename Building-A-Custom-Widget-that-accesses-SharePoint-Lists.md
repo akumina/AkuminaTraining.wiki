@@ -150,3 +150,6 @@ Hello World List
 Checked
 #### Selected View
 Selected
+
+### Widget Manager - Widget Snippet
+<insert image here>
