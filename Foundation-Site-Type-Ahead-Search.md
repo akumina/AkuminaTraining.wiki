@@ -92,90 +92,49 @@ Create a file called StockTicker.html and paste the following markup within
     </div>
 </div>
 ```
-Create a file called StockTickerChart.html and paste the following markup within
-```html
-<style>
-    .ia-announcement-wrapper
-    {
-        background-color:white; 
-		padding:10px;
-    }
-</style>
-<div class="interAction">
-    <div class="ia-announcement-wrapper">
-        <div class="ia-control-header">
-            <span class="ia-control-header-icon fa fa-{{WebPartIcon}}"></span>
-            <h3 class="ia-control-header-heading">{{WebPartTitle}}</h3>
-        </div>
-        <div class="ia-announcements">
-		{{#Items}}
-            <img class="stockticker-chart" src="{{Chart}}">
-		{{/Items}}
-        </div>
-    </div>
-</div>
-```
 ## Widget Manager - Widget Definition
-![image 11](https://akumina.azureedge.net/wiki/training/images/custom_widget/image11.png)
 
 ### WidgetName
-StockTicker
+GenericSearchList
 
 ### WidgetClass
-Akumina.AddIn.StockTickerWidget
-
-### WidgetProperties
-
-##### Property Name
-Stocklist
-
-##### Property Value
-MSFT,APPL,ATVI,AMZN,GOOG
-
-##### Property Type
-Text
+Akumina.AddIn.GenericSearchListWidget
 
 ###WidgetViews
-![image 12](https://akumina.azureedge.net/wiki/training/images/custom_widget/image12.png)
 
-#### View 1
-
-##### View Name
-View 1
-
-##### Relative Template Url
-/Style Library/DigitalWorkplace/Content/Templates/StockList.html
-
-#### View 2
+#### Type Ahead
 
 ##### View Name
-View 2
+Type Ahead
 
 ##### Relative Template Url
-/Style Library/DigitalWorkplace/Content/Templates/StockListChart.html
+/Style Library/DigitalWorkplace/Content/Templates/Search/TypeAhead.html
 
 ## Widget Manager – Widget Instance
-![image 13](https://akumina.azureedge.net/wiki/training/images/custom_widget/image13.png)
 
 ### Title
-Stock Ticker 1
+TypeAhead
 
 ### WidgetProperties
 
-#### Stocklist – Property Value
-MSFT,AAPL,ATVI,AMZN,GOOG
+#### selectfields – Property Value
+HitHighlightedSummary,Title,Path,ContentType,SiteTitle,ListID,PageDataTitle,PageDataSiteId
+
+#### Enable Paging – Property Value
+false
+
+#### Items/Page – Property Value
+5
+
+#### Query – Property Value
+*{searchboxquery}* (SPSiteURL:{SiteCollection} (((FileExtension:zip OR FileExtension:txt OR FileExtension:doc OR FileExtension:docx OR FileExtension:xls OR FileExtension:xlsx OR FileExtension:ppt OR FileExtension:pptx OR FileExtension:pdf)(IsDocument:"True")) OR (contentclass:"STS_ListItem" Path:"{SiteCollection}/Lists/PageData_AK/*" {AkLanguageId:{Site.LanguageId}})))   XRANK(cb=100) ContentType=Item
+
+#### Cache Interval – Property Value
+0
 
 ### WidgetOptions
 
-#### View 1
-
-##### Display View
-Checked
-
-##### Selected View
-Selected
-
-#### View 2
+#### Type Ahead
 
 ##### Display View
 Checked
