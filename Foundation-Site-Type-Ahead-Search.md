@@ -142,15 +142,6 @@ Checked
 ##### Selected View
 Selected
 
-## Widget Manager - Widget Snippet
-![image 14](https://akumina.azureedge.net/wiki/training/images/custom_widget/image14.png)
-
-## Widget Manager – Change the View and Property Value
-In your Digital Workplace Site, click on the Akumina Icon in the Rail, click on the pencil, then click on your StockTickerWidget to bring up the Widget Manager. Change the view to View 2. Add TSLA to the stocklist. Click Update. The new view will be showing daily charts for all of the stocks and the TSLA stock info will now appear
-<insert image here>
-<insert image here>
-
-
 ## Add the GenericSearchList instance to the master page
 In the default master page, add in the following (where bb73a843-0970-4ce0-82f2-7d0c7e6cf41f is the instance id):
 
