@@ -124,6 +124,7 @@ if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
 ```
 ## Widget Manager - Widget Definition
 <insert image here>
+
 ### WidgetName
 HelloWorldList
 
@@ -131,3 +132,8 @@ HelloWorldList
 Akumina.AddIn.HelloWorldListWidget
 
 ### WidgetViews
+#### Hello World List
+##### View Name
+Hello World List
+##### Relative Template Url
+/Style Library/DigitalWorkPlace/Content/Templates/helloworld3.html
