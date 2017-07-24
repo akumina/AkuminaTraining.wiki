@@ -3,3 +3,113 @@ Akumina Foundation 3.3.0.0 and later
 
 ## Overview
 Although the [Generic List Control](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Generic-List-Control-Widget) is often sufficient for widgets that draw data from SharePoint, situations may arise when the best solution is to have a Custom Widget draw data from SharePoint. In this document, we will create a Custom Widget and retrieve list data via the [GetList functionality](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM).
+
+# Hello World List Widget
+
+## Screenshot
+<insert image here>
+
+## How to Deploy
+
+## HelloWorldList_AK
+
+## Widget Definition
+```javascript
+if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
+    Akumina.AddIn.HelloWorldListWidget = function () {
+        var _cur = this;
+        this.GetPropertyValue = function (requestIn, key, defaultValue) {
+            var propertyValue = "";
+            for (var prop in requestIn) {
+                if (key.toLowerCase() == prop.toLowerCase()) {
+                    propertyValue = requestIn[prop];
+                    break;
+                }
+            }
+            return (propertyValue == undefined || propertyValue.toString().trim() == "") ? defaultValue : propertyValue;
+        };
+        this.SetDefaultsProperties = function (requestIn) {
+            var requestOut = requestIn
+            requestOut.SenderId = _cur.GetPropertyValue(requestIn, "id", "");
+            requestOut.DisplayTemplateUrl = _cur.GetPropertyValue(requestIn,
+            "displaytemplateurl", "");
+            //requestOut.Test = _cur.GetPropertyValue(requestIn, "test", "");
+            return requestOut;
+        };
+        //"Init" is the main function called from the framework, everything else is specific to this widget
+        this.Init = function (HelloWorldRequest) {
+            _cur.HelloWorldRequest = _cur.SetDefaultsProperties(HelloWorldRequest);
+            _cur.HelloWorldRequest.EditMode = Akumina.AddIn.Utilities.getEditMode();
+            //Widget Framework
+            var widgetName = "HelloWorldList";
+            Akumina.Digispace.WidgetPropertyViews.AddViewForProperty(widgetName,"DisplayTemplateUrl", "TemplatePicker");
+           
+           _cur.Prerender();
+        };
+        this.Prerender = function () {
+            var targetDiv = this.HelloWorldRequest.SenderId;
+            $("#" + targetDiv).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
+            //subscribe to loader completed event, this is fired at the end of the DWP page lifecycle
+            Akumina.Digispace.AppPart.Eventing.Subscribe('/loader/completed/', _cur.Render);
+            //subscribe to refresh event, called by Widget Manager on DWP
+            Akumina.Digispace.AppPart.Eventing.Subscribe('/widget/updated/', _cur.RefreshWidget);
+        };
+        this.Render = function () {
+            var request = {}
+            //data.Test = _cur.HelloWorldRequest.Test;
+			request.listName = "HelloWorldList_AK";
+			request.isRoot = true;
+			request.SelectFields = ["Title","Value"];
+			
+			//Create instance of Akumina.Digispace.Data.SharePoint
+			var spcaller = new Akumina.Digispace.Data.SharePoint();
+			
+			//Call GetList
+			spcaller.GetList(request).then(function (data) {
+				//retrieve response from the object returned
+				var response = data.response;
+				
+				//pass response data to Success Handler
+				_cur.onQuerySucceeded(response);
+				
+			},
+			function (error) {
+				_cur.onQueryFailed(error.sender, error.args);
+			});
+           
+        };
+		this.onQuerySucceeded = function(response) {
+			var listItemInfo = '';
+			var listItemEnumerator = response.listItems.getEnumerator();
+			var data = {};
+			data.Items = [];
+			
+			while (listItemEnumerator.moveNext()) {
+				var oListItem = listItemEnumerator.get_current();
+				var returnItem = {};
+				
+				//Populate item object with field values
+				returnItem.Title = oListItem.get_item('Title');
+				returnItem.Value = oListItem.get_item('Value');
+				
+				//Push item
+				data.Items.push(returnItem);
+			}
+			if (!_cur.HelloWorldRequest.EditMode) {
+				_cur.BindTemplate(_cur.HelloWorldRequest.DisplayTemplateUrl, data, _cur.HelloWorldRequest.SenderId);
+			}
+		};
+        this.RefreshWidget = function (newProps) {
+            if (newProps["id"] == _cur.HelloWorldRequest.SenderId) {
+                _cur.HelloWorldRequest = _cur.SetDefaultsProperties(newProps);
+                _cur.Render();
+            }
+        };
+        this.BindTemplate = function (templateUri, data, targetDiv) {
+            new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).done(function (html) {
+                $("#" + targetDiv).html(html);
+            });
+        };
+    }
+}
+```
