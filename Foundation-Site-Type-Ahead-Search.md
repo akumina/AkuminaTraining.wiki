@@ -170,7 +170,7 @@ To add our custom steps, we create objects in the AdditionalSteps namespace.
           var steps = [];
 
           steps.push({
-            stepName: "Parallels",
+            stepName: "Event Subscription",
             additionalSteps: [
               {
                   name: "SetSearchVariablesInContext",
