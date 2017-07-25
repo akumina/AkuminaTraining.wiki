@@ -67,7 +67,18 @@
 * [People Sync: Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
 * [People Sync: Creating a Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
 * [People Sync: Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
-
+# Deployment
+* [Akumina Foundation Launch Checklist](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Launch-Checklist)
+* [AppManager: Enabling Load Balancing](https://github.com/akumina/AkuminaTraining/wiki/AppManager:-Enabling-Load-Balancing)
+* [Deployment Manager: Overview](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
+* [Deployment Manager: Adding A Custom Site Definition](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
+* [Deployment Manager: Core Step Classes](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Core-Step-Classes)
+* [Deployment Manager: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)
+* [Deployment Manager: Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)
+* [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
+* [Deployment Manager: Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
+* [Deployment Manager: Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
+* [Production Settings: Disabling debug mode](https://github.com/akumina/AkuminaTraining/wiki/Production-Settings:-Disabling-debug-mode)
 
 
 
