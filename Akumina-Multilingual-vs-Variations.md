@@ -9,7 +9,7 @@ AppManager has taken a very unique approach to the support of multilingual. As y
 With just one front end site, and one site collection, it makes the management and tracking of all the information, data, lists etc much more simple than other approaches. In addition, the interchange multilingual approach handles both managed content,  and static content.
 
 # Static content approach
-![Token Files](https://akumina.azureedge.net/wiki/training/images/multilingual/TokenFiles.png)
+![Token Files](https://akumina.azureedge.net/wiki/training/images/multilingual/tokenfiles.png)
 
 In the left rail of our site, we have a number of different functions available, each of which has its own label, my events or my colleague etc. What we would like to have happen, is when we change from English to Spanish, I would not only like the managed content to change, but we would like the labels to change as well to the appropriate labels in the Spanish language.
 
