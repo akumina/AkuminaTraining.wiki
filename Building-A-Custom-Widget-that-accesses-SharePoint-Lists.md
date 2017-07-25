@@ -10,6 +10,17 @@ Although the [Generic List Control](https://github.com/akumina/AkuminaTraining/w
 <insert image here>
 
 ## How to Deploy
+1. Create the Sample_AK list within your Akumina Foundation site. The Sample_AK list will need an additional text field called ‘Value’
+2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+3. Paste the Callback within digitalworkplace.custom.js
+4. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+5. In the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (ListItems.html). Click “Save”. Repeat for ListItems2.html.
+6. In the Management Apps tab of AppManager, click on the Widget Manager app. Then in the list of Widgets find the GenericList widget. Click Edit. Add our newly added templates to the WidgetViews field. Refer to the values in the Widget Manager – Widget Definition section 
+7. In the Manage Widgets window, find the GenericList widget and click its ‘View Widget Definitions’ button. Then click on ‘Add New’. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
+8. Copy the Widget Snippet of your Widget Instance.
+9. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
+10. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+11. Refresh the page. You will see your GLC List Items Widget
 
 ## HelloWorldList_AK
 
