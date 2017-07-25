@@ -136,7 +136,7 @@ if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
 </div>
 ```
 ## Widget Manager - Widget Definition
-![image4](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image4.png)
+![image3](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image3.png)
 
 ### WidgetName
 HelloWorldList
@@ -153,7 +153,7 @@ Hello World List
 
 ## Widget Manager - Widget Instance
 Most of the fields here will be auto generated
-![image5](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image5.png)
+![image4](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image4.png)
 
 ### Title
 Hello World List
@@ -165,4 +165,4 @@ Checked
 Selected
 
 ### Widget Manager - Widget Snippet
-![image6](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image6.png)
+![image5](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image5.png)
