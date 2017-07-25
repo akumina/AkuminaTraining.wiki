@@ -96,7 +96,8 @@
 * [Foundation Site Type Ahead Search](https://github.com/akumina/AkuminaTraining/wiki/Foundation-Site-Type-Ahead-Search)
 * [Search: Akumina Framework Strategy](https://github.com/akumina/AkuminaTraining/wiki/Search:-Akumina-Framework-Strategy)
 * [Troubleshooting AppManager](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
-
+# CAML
+* [CAML Query Builder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
 
 
 
