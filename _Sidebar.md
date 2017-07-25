@@ -37,4 +37,37 @@
 * [Widget Development Process: Widget Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
 * [Widget Development Process: Widget Design Use Cases](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases)
 
+## Core Development
+* [Eventing: OOB Digital Workplace Events](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-OOB-Digital-Workplace-Events)
+* [Eventing: Overview](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
+* [Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
+* [Framework: ConfigurationContext](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
+* [Framework: UserContext](https://github.com/akumina/AkuminaTraining/wiki/Framework:-UserContext)
+* [Generating a HAR file for troubleshooting performance](https://github.com/akumina/AkuminaTraining/wiki/Generating-a-HAR-file-for-troubleshooting-performance)
+* [Getting List Items with JSOM](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
+* [Masterpage: Enabling a Custom Masterpage to work with the Akumina Widget Framework](https://github.com/akumina/AkuminaTraining/wiki/Masterpage:-Enabling-a-Custom-Masterpage-to-work-with-the-Akumina-Widget-Framework)
+* [Multilingual tokens](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
+* [Multilingual: Akumina Framework language awareness](https://github.com/akumina/AkuminaTraining/wiki/Multilingual:-Akumina-Framework-language-awareness)
+* [Page Life Cycle: Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
+* [Page Life Cycle framework: execution steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
+* [Page Life Cycle: Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)
+* [Page Life Cycle: Accessing a List (3.3.0.0)](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List-(3.3.0.0))
+* [Page Life Cycle: Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)
+* [Page Life Cycle: Accessing UserContext (3.3.0.0)](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext-(3.3.0.0))
+* [Page Life Cycle: Adding Custom Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
+* [Page Life Cycle: Adding Custom Steps (3.3.0.0)](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps-(3.3.0.0))
+* [Page Life Cycle: Akumina Foundation Shipped Site Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Akumina-Foundation-Shipped-Site-Steps)
+* [Page Life Cycle: Appending Additional Markup](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Appending-Additional-Markup)
+* [Page Life Cycle: Appending Additional Markup (3.3.0.0)](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Appending-Additional-Markup-(3.3.0.0))
+* [Page Life Cycle: Core Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Core-Steps)
+* [Page Life Cycle: Hello World Step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Hello-World-Step)
+* [Page Life Cycle: Hello World Step (3.3.0.0)](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Hello-World-Step-(3.3.0.0))
+* [Page Life Cycle: Optimizing Page Load Performance](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Optimizing-Page-Load-Performance)
+* [People Sync: Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
+* [People Sync: Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
+* [People Sync: Creating a Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
+* [People Sync: Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
+
+
+
 
