@@ -37,7 +37,7 @@
 * [Widget Development Process: Widget Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
 * [Widget Development Process: Widget Design Use Cases](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases)
 
-## Core Development
+## Development Concepts
 * [Eventing: OOB Digital Workplace Events](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-OOB-Digital-Workplace-Events)
 * [Eventing: Overview](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
 * [Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
