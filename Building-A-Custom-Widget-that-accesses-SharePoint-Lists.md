@@ -7,7 +7,7 @@ Although the [Generic List Control](https://github.com/akumina/AkuminaTraining/w
 # Hello World List Widget
 
 ## Screenshot
-<insert image here>
+![image1](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image1.png)
 
 ## How to Deploy
 1. Create the HelloWorldList_AK list within your Akumina Foundation site. The HelloWorldList_AK list will need an additional text field called ‘Value’
@@ -24,7 +24,7 @@ Although the [Generic List Control](https://github.com/akumina/AkuminaTraining/w
 
 ## HelloWorldList_AK
 Create a new custom list called 'HelloWorldList_AK'. Add an additional column called 'Value' with the type 'Single Line of Text'. Add the following values to the list.
-<insert image here>
+![image2](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image2.png)
 
 ## Widget Definition
 ```javascript
@@ -136,7 +136,7 @@ if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
 </div>
 ```
 ## Widget Manager - Widget Definition
-<insert image here>
+![image4](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image4.png)
 
 ### WidgetName
 HelloWorldList
@@ -153,7 +153,7 @@ Hello World List
 
 ## Widget Manager - Widget Instance
 Most of the fields here will be auto generated
-<insert image here>
+![image5](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image5.png)
 
 ### Title
 Hello World List
@@ -165,4 +165,4 @@ Checked
 Selected
 
 ### Widget Manager - Widget Snippet
-<insert image here>
+![image6](https://akumina.azureedge.net/wiki/training/images/custom_widget_list/image6.png)
