@@ -4,6 +4,17 @@
 [Akumina Developer Training](https://github.com/akumina/AkuminaTraining/wiki)
 
 [Akumina Learning Center](http://akumina.com/learning-center/)
+# Custom Widgets
+* [Building a Custom Widget: Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
+* [Building A Custom Widget: Hello World Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
+* [Building A Custom Widget that accesses SharePoint Lists](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
+* [Building A Generic List Control Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Generic-List-Control-Widget)
+* [Custom Widget: SP Sites List](https://github.com/akumina/AkuminaTraining/wiki/Custom-Widget:-SP-Sites-List)
+* [Building A Custom Widget: Angular Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Angular-Stock-Ticker-Widget)
+* [Building A Custom Widget: Flickr Image Library](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
+* [Building A Custom Widget: Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
+* [Building A Custom Widget: Stub Widget to query Sharepoint Data using CAML](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stub-Widget-to-query-Sharepoint-Data-using-CAML)
+* [Building A Custom Widget: Yammer Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Yammer-Widget)
 
 # Implementing Akumina
 ## Widget Development
