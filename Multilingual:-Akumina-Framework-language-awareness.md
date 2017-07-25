@@ -20,7 +20,7 @@ There are 3 columns in the list (using the important dates_AK list as an example
 | AkLanguageId  | Number              | Default: 1         | The language id code for the language of the item, example 1033 for English (US) or 1034 for Spanish (ES)  |
 
 # Language Neutral List
-![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_LanguageNeutralList.png)
+![Language Neutral List](https://akumina.azureedge.net/wiki/training/images/multilingual/multilingual_languageneutrallist.png)
 
 By default, when multilingual is on, the framework assumes all Lists and Libraries to be multilingual. If a list is not multilingual, then it is possible to override the setting by adding the list name to the **Language Neutral List** property in the site creator.
 
