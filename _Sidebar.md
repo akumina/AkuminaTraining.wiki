@@ -79,6 +79,24 @@
 * [Deployment Manager: Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
 * [Deployment Manager: Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
 * [Production Settings: Disabling debug mode](https://github.com/akumina/AkuminaTraining/wiki/Production-Settings:-Disabling-debug-mode)
+# Administration
+* [Akumina Foundation Site](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
+* [Akumina Multilingual vs Variations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
+* [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
+* [Caching: Modifying Widget Caching Settings](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Widget-Caching-Settings)
+* [Theme: Adding a New Rail Icon](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
+* [Theme: Changing the Theme of an Akumina Foundation Site](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Changing-the-Theme-of-an-Akumina-Foundation-Site)
+* [Theme: Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
+* [Theme: Modifying an Akumina Foundation Theme](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
+# Developing Solutions
+* [The Akumina Frameworks](https://github.com/akumina/AkuminaTraining/wiki/The-Akumina-Frameworks)
+* [Akumina and SPFx](https://github.com/akumina/AkuminaTraining/wiki/Akumina-and-SPFx)
+* [AppManager Content SDK: Main Components](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Main-Components)
+* [AppManager Content SDK: Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Starter-Content-Apps)
+* [Foundation Site Type Ahead Search](https://github.com/akumina/AkuminaTraining/wiki/Foundation-Site-Type-Ahead-Search)
+* [Search: Akumina Framework Strategy](https://github.com/akumina/AkuminaTraining/wiki/Search:-Akumina-Framework-Strategy)
+* [Troubleshooting AppManager](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
+
 
 
 
