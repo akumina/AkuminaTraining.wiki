@@ -4,7 +4,7 @@
 1. [Introduction](#introduction)
 2. [Widget Definition](#widget-definition)
 3. [View Markup](#view-markup)
-4. [Deployment](#deployment)
+4. [Deployment][#deployment)
 
 ![SP Sites List View](https://akumina.azureedge.net/wiki/training/images/custom_widget/spsites-view.png)
 
@@ -200,6 +200,7 @@ The view markup displays the result set in an unordered list, iterating over eac
     <h2>No Items</h2>
 {{/if}}
 ```
+
 ## Deployment
 
 Follow the steps below to create the widget definition, widget view, and then upload and utilize your new widget in the system.
