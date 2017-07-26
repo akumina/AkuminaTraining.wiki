@@ -6,6 +6,8 @@
 3. [View Markup](#view-markup)
 4. [Deployment](#deployment)
 
+![SP Sites List View](https://akumina.azureedge.net/wiki/training/images/custom_widget/spsites-view.png)
+
 ## Introduction
 
 **Version: Akumina Foundation 3.3.0.0+**
