@@ -200,6 +200,7 @@ The view markup displays the result set in an unordered list, iterating over eac
     <h2>No Items</h2>
 {{/if}}
 ```
+Next we will focus on deploying our custom widget to Akumina.
 
 ## Deployment
 
