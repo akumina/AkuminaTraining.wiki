@@ -4,7 +4,7 @@
 1. [Introduction](#introduction)
 2. [Widget Definition](#widget-definition)
 3. [View Markup](#view-markup)
-4. [Deployment](#deployment)
+4. [Deploying](#deploying)
 
 ![SP Sites List View](https://akumina.azureedge.net/wiki/training/images/custom_widget/spsites-view.png)
 
@@ -202,7 +202,7 @@ The view markup displays the result set in an unordered list, iterating over eac
 ```
 Next we will focus on deploying our custom widget to Akumina.
 
-## Deployment
+## Deploying
 
 Follow the steps below to create the widget definition, widget view, and then upload and utilize your new widget in the system.
 
