@@ -4,7 +4,7 @@
 1. [Introduction](#introduction)
 2. [Widget Definition](#widget-definition)
 3. [View Markup](#view-markup)
-4. [Deployment][#deployment)
+4. [Deployment](#deployment)
 
 ![SP Sites List View](https://akumina.azureedge.net/wiki/training/images/custom_widget/spsites-view.png)
 
