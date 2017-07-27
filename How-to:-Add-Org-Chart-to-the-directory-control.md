@@ -4,7 +4,7 @@
 1. [Introduction](#introduction)
 2. [Validate Data](#validate-data)
 3. [Edit View](#edit-view)
-3. [Edit Javascript](#edit-javascript)
+3. [Edit JavaScript](#edit-javascript)
 4. [Deploying](#deploying)
 
 ![Profile card org chart](https://akumina.azureedge.net/wiki/training/images/custom_widget/profile-card-orgchart.png)
@@ -19,24 +19,71 @@ NOTE: validate the data exists.
 
 ## Validate Data
 
-Below is the
+In order for the solution to display properly, there must be data in the "directreports" property of the user being viewed. You can verify this by looking in the aadusers.xml file for a given record. Below is an example of the attribute:
 
 ![Validate Data](https://akumina.azureedge.net/wiki/training/images/custom_widget/data-direct-reports.png)
 
+See also 
+* [People Sync: Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
+
 ## Edit View
 
-It is necessary to edit the people directory display.
+It is necessary to edit the people directory display. As a best practive, we will create a new view that is based on the existing view.
 
-##Edit Javascript
 
-TBD
 
-## View Markup
+## Edit JavaScript
 
 TBD
+
+
 
 ```HTML
-<hr/>
+function RenderOrgChartForUser(uniqueId){
+	// google API
+	google.charts.load('current', {packages:["orgchart"]});
+	var data = GetOrgChartDataForUser(uniqueId);
+	
+	var chart = new google.visualization.OrgChart(document.getElementById('orgchart_div'));
+	chart.draw(data, {allowHtml:true});
+}
+
+function GetOrgChartDataForUser(uniqueId){
+	var data = new google.visualization.DataTable();
+	data.addColumn('string', 'Name');
+	data.addColumn('string', 'Manager');
+	data.addColumn('string', 'ToolTip');
+
+	var profileElement = $(".ia-profile-details .ia-profile-email a:contains('" + uniqueId + "')").parents('.ia-profile-details');
+	var displayName = $(profileElement).find('.ia-profile-name').text();
+	var jobTitle = $(profileElement).find('.ia-profile-title').text();
+	
+	var directReportsData = $(profileElement).find('input#direct-reports').val();
+	if (directReportsData != null && directReportsData != ''){
+		// add current user
+		data.addRows([
+		  [{v:uniqueId, f:displayName},
+		   '', jobTitle]
+		]);
+		
+		var directReports = jQuery.parseJSON(directReportsData);
+		for (var i = 0; i < directReports.length; i++) {
+			var directReport = directReports[i];
+			
+			var directReportDisplayName = directReport.a;
+			var directReportJobTitle = directReport.i;
+			
+			// add reports
+			data.addRows([
+			  [{v:directReportDisplayName, 
+			    f:directReportDisplayName},
+			   uniqueId, directReportJobTitle]
+			]);
+		}
+	}
+	
+	return data;
+}
 ```
 
 ## Deploying
