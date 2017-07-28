@@ -30,24 +30,15 @@ It is necessary to edit the people directory display. As a best practice, we wil
 
 The following must be added to the end of the element **div class="ia-profile-full"**, as shown below.
 
-```HTML
-<div id="orgchart_div"></div>
-<script>
-	RenderOrgChartForUser('{ {userprincipalname} }');
-</script>
-```HTML
+
+    <div id="orgchart_div"></div>
+    <script>
+      RenderOrgChartForUser('{ {userprincipalname} }');
+    </script>
 
 When added to the view:
 
-```HTML
-<div class="ia-profile-full">
-    ...
-    <div id="orgchart_div"></div>
-    <script>
-    	RenderOrgChartForUser('{ {userprincipalname} }');
-    </script>
-</div>
-```HTML
+IMAGE HERE
 
 ## Edit JavaScript
 
