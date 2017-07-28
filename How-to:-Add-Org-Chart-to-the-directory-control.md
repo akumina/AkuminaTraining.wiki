@@ -1,4 +1,4 @@
-# How to: Add Org Chart to the directory control
+![Profile card org chart](https://akumina.azureedge.net/wiki/training/images/people_sync/profile-card-orgchart.png)
 
 # Table of Contents
 1. [Introduction](#introduction)
@@ -6,8 +6,6 @@
 3. [Edit View](#edit-view)
 3. [Edit JavaScript](#edit-javascript)
 4. [Deploying](#deploying)
-
-![Profile card org chart](https://akumina.azureedge.net/wiki/training/images/people_sync/profile-card-orgchart.png)
 
 ## Introduction
 
