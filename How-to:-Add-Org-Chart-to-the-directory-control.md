@@ -38,7 +38,7 @@ The following must be added to the end of the element **div class="ia-profile-fu
 
 When added to the view:
 
-IMAGE HERE
+![People Directory Orgchart View](https://akumina.azureedge.net/wiki/training/images/people_sync/people-directory-orgchart-view.png)
 
 ## Edit JavaScript
 
