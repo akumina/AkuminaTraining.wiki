@@ -7,7 +7,7 @@
 3. [Edit JavaScript](#edit-javascript)
 4. [Deploying](#deploying)
 
-![Profile card org chart](https://akumina.azureedge.net/wiki/training/images/custom_widget/profile-card-orgchart.png)
+![Profile card org chart](https://akumina.azureedge.net/wiki/training/images/people_sync/profile-card-orgchart.png)
 
 ## Introduction
 
@@ -21,7 +21,7 @@ We must first validate that the data exists that we will use.
 
 In order for the solution to display properly, there must be data in the "directreports" property of the user being viewed. You can verify this by looking in the aadusers.xml file for a given record. Below is an example of the attribute:
 
-![Validate Data](https://akumina.azureedge.net/wiki/training/images/custom_widget/data-direct-reports.png)
+![Validate Data](https://akumina.azureedge.net/wiki/training/images/people_sync/data-direct-reports.png)
 
 See also 
 * [People Sync: Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
