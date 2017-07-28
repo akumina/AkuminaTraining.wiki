@@ -28,7 +28,7 @@ See also
 
 It is necessary to edit the people directory display. As a best practice, we will create a new view that is based on the existing view instead of editing the default view (see deploying section for details).
 
-The following must be added to the end of the element <div class="ia-profile-full">, as shown below.
+The following must be added to the end of the element **div class="ia-profile-full"**, as shown below.
 
 ```HTML
 <div id="orgchart_div"></div>
