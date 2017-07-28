@@ -28,6 +28,14 @@ See also
 
 It is necessary to edit the people directory display. As a best practive, we will create a new view that is based on the existing view.
 
+The followin must be added 
+
+```HTML
+<div id="orgchart_div"></div>
+<script>
+	RenderOrgChartForUser('{ {userprincipalname} }');
+</script>
+```HTML
 
 
 ## Edit JavaScript
@@ -38,26 +46,73 @@ TBD
 
 ```HTML
 function RenderOrgChartForUser(uniqueId){
+	if (uniqueId =='{{userprincipalname}}')
+		return;
+	
+	// check for google charts
+	if (google != null && google.charts != null){
+		GetUserData(uniqueId, GetOrgChartForUser);
+	} else {
+		// load google charts file
+		$.getScript( "https://www.gstatic.com/charts/loader.js", function( data, textStatus, jqxhr ) {
+			GetUserData(uniqueId, GetOrgChartForUser);
+		});
+	}
+}
+
+function GetUserData(uniqueId, callback){
+	var apiUrl = Akumina.Digispace.ConfigurationContext.InterchangeURL + '/api/connector/users?pageSize=1&pageNumber=1&orderBy=givenName&interchangeQueryKey=' + Akumina.Digispace.ConfigurationContext.InterchangeQueryKey;
+	var queryData = { "filters":[]};
+	var filter = {
+		"property": "userprincipalname", "values": [uniqueId], "operator": "starts-with"
+	};
+
+	queryData.filters.push(filter);
+	
+	$.ajax({
+		type: "POST",
+		url: apiUrl,
+		data: queryData.filters,
+		dataType: "json",
+		xhrFields: {
+			withCredentials: true
+		}
+	}).done(function (response) {
+		if (response.Users.length > 0){
+			var userInfo = response.Users[0];
+			if (callback != null){
+				callback(userInfo);
+			}
+		} else {
+			alert( ' No users!' );
+		}
+	}).fail(function () {
+		alert( ' Error!' );
+	});
+}
+
+function GetOrgChartForUser(userInfo){
 	// google API
 	google.charts.load('current', {packages:["orgchart"]});
-	var data = GetOrgChartDataForUser(uniqueId);
+	
+	var data = GetOrgChartDataForUser(userInfo);
 	
 	var chart = new google.visualization.OrgChart(document.getElementById('orgchart_div'));
 	chart.draw(data, {allowHtml:true});
 }
 
-function GetOrgChartDataForUser(uniqueId){
+function GetOrgChartDataForUser(userInfo){
 	var data = new google.visualization.DataTable();
 	data.addColumn('string', 'Name');
 	data.addColumn('string', 'Manager');
 	data.addColumn('string', 'ToolTip');
 
-	var profileElement = $(".ia-profile-details .ia-profile-email a:contains('" + uniqueId + "')").parents('.ia-profile-details');
-	var displayName = $(profileElement).find('.ia-profile-name').text();
-	var jobTitle = $(profileElement).find('.ia-profile-title').text();
+	var uniqueId = userInfo.Properties.userprincipalname;
+	var displayName = userInfo.Properties.displayname;
+	var jobTitle = userInfo.Properties.jobtitle;
 	
-	var directReportsData = $(profileElement).find('input#direct-reports').val();
-	if (directReportsData != null && directReportsData != ''){
+	var directReportsData = userInfo.Properties.directreports;
+	if (directReportsData != null \&& directReportsData != ''){
 		// add current user
 		data.addRows([
 		  [{v:uniqueId, f:displayName},
@@ -82,6 +137,7 @@ function GetOrgChartDataForUser(uniqueId){
 	
 	return data;
 }
+
 ```
 
 ## Deploying
