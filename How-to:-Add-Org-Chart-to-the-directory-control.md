@@ -26,9 +26,9 @@ See also
 
 ## Edit View
 
-It is necessary to edit the people directory display. As a best practive, we will create a new view that is based on the existing view.
+It is necessary to edit the people directory display. As a best practice, we will create a new view that is based on the existing view instead of editing the default view (see deploying section for details).
 
-The followin must be added 
+The following must be added to the end of the element <div class="ia-profile-full">, as shown below.
 
 ```HTML
 <div id="orgchart_div"></div>
@@ -37,12 +37,21 @@ The followin must be added
 </script>
 ```HTML
 
+When added:
+
+```HTML
+<div class="ia-profile-full">
+    ...
+    <div id="orgchart_div"></div>
+    <script>
+    	RenderOrgChartForUser('{ {userprincipalname} }');
+    </script>
+</div>
+```HTML
 
 ## Edit JavaScript
 
-TBD
-
-
+The following JavaScript must be added to the digitalworkplace.custom.js file.
 
 ```HTML
 function RenderOrgChartForUser(uniqueId){
@@ -112,7 +121,7 @@ function GetOrgChartDataForUser(userInfo){
 	var jobTitle = userInfo.Properties.jobtitle;
 	
 	var directReportsData = userInfo.Properties.directreports;
-	if (directReportsData != null \&& directReportsData != ''){
+	if (directReportsData != null && directReportsData != ''){
 		// add current user
 		data.addRows([
 		  [{v:uniqueId, f:displayName},
