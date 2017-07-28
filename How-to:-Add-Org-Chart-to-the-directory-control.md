@@ -72,7 +72,7 @@ function GetUserData(uniqueId, callback){
 	$.ajax({
 		type: "POST",
 		url: apiUrl,
-		data: queryData.filters,
+		data: queryData,
 		dataType: "json",
 		xhrFields: {
 			withCredentials: true
