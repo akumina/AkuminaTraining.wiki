@@ -37,7 +37,7 @@ The following must be added to the end of the element <div class="ia-profile-ful
 </script>
 ```HTML
 
-When added:
+When added to the view:
 
 ```HTML
 <div class="ia-profile-full">
