@@ -8,7 +8,7 @@ In this document we will go through an example of using the Generic Search List 
 * The template, which displays the data
 
 ## Example
-![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
+![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/documentsearch.png)
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the "/Style Library/DigitalWorkplace/JS" folder within SharePoint
@@ -85,11 +85,11 @@ function DocumentSearchCallback(data) {
 ## Widget Manager - Widget Definition
 As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager.
 
-![GenericSearchList entry - edit highlighted](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20entry%20-%20edit%20highlighted.png)
+![GenericSearchList entry - edit highlighted](https://akumina.azureedge.net/wiki/training/images/search/genericsearchList%20entry%20-%20edit%20highlighted.png)
 
 We will only be adding our new view to the WidgetViews section
 
-![GenericSearchList edit - views](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20edit%20-%20views.png)
+![GenericSearchList edit - views](https://akumina.azureedge.net/wiki/training/images/search/genericsearchlist%20edit%20-%20views.png)
 
 ### Widget View
 | View Name     | Relative Template Url                                                       |
@@ -99,7 +99,7 @@ We will only be adding our new view to the WidgetViews section
 ## Widget Manager - Widget Instance
 We will create a new widget instance, using the following properties.
 
-![GenericSearchList instance](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance.png)
+![GenericSearchList instance](https://akumina.azureedge.net/wiki/training/images/search/genericsearchlist%20instance.png)
 
 | Property Name | Property Value| 
 | ------------- |---------------|
@@ -126,4 +126,4 @@ We will create a new widget instance, using the following properties.
 ![GenericSearchList instance snippet](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance%20snippet.png)
 
 ## Result
-![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/DocumentSearch.png)
+![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/documentsearch.png)
