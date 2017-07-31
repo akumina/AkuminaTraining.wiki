@@ -158,7 +158,11 @@ Follow the steps below to Deploy the solution
 1. In the Management Apps tab of Interchange, click on the Widget Manager app. In the Manage Widgets window, find PeopleDirectory and click its ‘Edit’ button. Add the view created in the previous section to the widget's views. Click Save & Exit button.
 2. In the Manage Widgets window, find PeopleDirectory and click its ‘View Instances’ button. Then click on ‘Edit’ for the only item there, which should be the default. In the "WidgetOptions" section, select the new view as the display and the selected view. Click Save & Exit
 
-
+## Additional Articles
+* [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
+* [Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
+* [Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
+* [Advanced PeopleDirectory View Customization](https://github.com/akumina/AkuminaTraining/wiki/How-to:-Add-Org-Chart-to-the-directory-control
 
 
 
