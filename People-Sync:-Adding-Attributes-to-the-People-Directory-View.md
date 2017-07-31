@@ -48,7 +48,7 @@ The above line will be inserted within the **template-userpopup** script tag
 Follow the steps below to Deploy the solution
 
 ### Validate Data
-1. Navigate to your **[aadusers.xml](link)** file. Edit it with a text editor.
+1. Navigate to your **[aadusers.xml](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview#aadusersxml)** file. Edit it with a text editor.
 2. If the **aboutme** property does not exist within any user tags, just manually add it via the text editor so the example will work for the user that has it.
 
 ### Edit the Widget View
