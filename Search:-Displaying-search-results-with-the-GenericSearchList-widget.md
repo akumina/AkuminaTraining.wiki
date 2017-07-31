@@ -123,7 +123,7 @@ We will create a new widget instance, using the following properties.
 | DocumentSearch |/Style Library/DigitalWorkPlace/Content/Templates/Search/DocumentsSearch.html|  x  |  x  |
 
 ## Widget Manager - Widget Snippet
-![GenericSearchList instance snippet](https://akumina.azureedge.net/wiki/training/images/search/GenericSearchList%20instance%20snippet.png)
+![GenericSearchList instance snippet](https://akumina.azureedge.net/wiki/training/images/search/genericsearchlist%20instance%20snippet.png)
 
 ## Result
 ![DocumentSearch](https://akumina.azureedge.net/wiki/training/images/search/documentsearch.png)
