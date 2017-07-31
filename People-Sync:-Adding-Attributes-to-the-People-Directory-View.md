@@ -13,6 +13,7 @@ The Akumina People Directory Widget is shipped to display the following attribut
 * mobilephone
 * facsimiletelephonenumber
 * mail
+
 However, it can easily tailored to display additional user attributes. In we will following document we will display the  **aboutme** within the People Directory Widget View.
 
 ## Displaying AboutMe Property
