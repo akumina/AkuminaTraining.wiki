@@ -24,7 +24,15 @@ We will need to edit the view to include the **aboutme** property that we want t
 ```html
 {{aboutme}}
 ```
+
 In this example we will need to create a new view based off of the existing People Directory view and paste the following lines within.
+```html
+{{#if aboutme}}<p class="ia-profile-dept">About Me:  {{aboutme}}</p>{{/if}}
+```
+
+```html
+<!--{ {#if aboutme} }--><p class="ia-profile-fax"><span class="ia-label">About Me:</span><span class="ia-data">{ {aboutme} }</span></p><!--{ {/if} }-->
+```
 
 ## Additional Articles
 * [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
