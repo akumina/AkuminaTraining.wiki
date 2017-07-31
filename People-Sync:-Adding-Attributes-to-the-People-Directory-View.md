@@ -46,7 +46,7 @@ The above line will be inserted twice, within the two **ia-people-results-grid**
 ```
 The above line will be inserted within the **template-userpopup** script tag
 
-![popup view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-popup.png)
+![popup view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-popup-view.png)
 
 ## Deploying
 Follow the steps below to Deploy the solution
