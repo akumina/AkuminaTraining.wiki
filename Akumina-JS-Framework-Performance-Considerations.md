@@ -1,1 +1,4 @@
 # Thought Process
+
+
+# CDN
