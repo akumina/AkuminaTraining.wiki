@@ -64,4 +64,4 @@ Follow the steps below to Deploy the solution
 * [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
 * [Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
 * [Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
-* [Advanced PeopleDirectory View Customization](https://github.com/akumina/AkuminaTraining/wiki/How-to:-Add-Org-Chart-to-the-directory-control
+* [Advanced PeopleDirectory View Customization](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Add-Org-Chart-to-the-directory-control)
