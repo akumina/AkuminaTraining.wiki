@@ -17,7 +17,7 @@ The following must be added inside the end of the element **div class="ia-profil
 
 The 
 
-    <a data-id="{{Id}}" href="__/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}__">
+<a data-id="{{Id}}" href="__/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}__">
 
 The following in the example in the view html file:
 
