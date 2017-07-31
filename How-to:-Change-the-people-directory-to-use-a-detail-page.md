@@ -15,12 +15,18 @@ To have a entry in the people directory go to a new page, it is necessary to edi
 
 The following must be added inside the end of the element **div class="ia-profile-avatar"**, as shown below. Note, there are 2 locations in the view where this must be done.
 
+The 
+
+    <a data-id="{{Id}}" href="__/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}__">
+
+The following in the example in the view html file:
+
 ```HTML
  {{#each People}}
    <li>
      <div class="ia-profile-avatar">
        <!--a data-id="{{Id}}" href="#user-popup" class="ia-modal-inline-trigger"><img src="{{pictureurl}}" data-user="{{userprincipalname}}" alt="User Name" /></a-->
-       <a data-id="{{Id}}" href="/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}"><img src="{{pictureurl}}" data-user="{{userprincipalname}}" alt="User Name" /></a>
+       <a data-id="{{Id}}" href="__/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}__"><img src="{{pictureurl}}" data-user="{{userprincipalname}}" alt="User Name" /></a>
      </div>
      <div class="ia-profile-details">
      ...
