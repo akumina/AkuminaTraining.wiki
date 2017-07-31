@@ -85,7 +85,7 @@ function DocumentSearchCallback(data) {
 ## Widget Manager - Widget Definition
 As this is a Generic Search List Widget we will be editing the GenericSearchList widget within the Widget Manager.
 
-![GenericSearchList entry - edit highlighted](https://akumina.azureedge.net/wiki/training/images/search/genericsearchList%20entry%20-%20edit%20highlighted.png)
+![GenericSearchList entry - edit highlighted](https://akumina.azureedge.net/wiki/training/images/search/genericsearchlist%20entry%20-%20edit%20highlighted.png)
 
 We will only be adding our new view to the WidgetViews section
 
