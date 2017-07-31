@@ -15,7 +15,7 @@ To have a entry in the people directory go to a new page, it is necessary to edi
 
 The following must be added inside the end of the element **div class="ia-profile-avatar"**, as shown below. Note, there are 2 locations in the view where this must be done.
 
-The 
+The **href** attribute of the anchor tag needs to be changed, in the example we will send the user to the employeedetail.aspx page.
 
 \<a data-id="{{Id}}" href="__/sites/Discover16/pages/employeedetail.aspx?email={{userprincipalname}}__">
 
