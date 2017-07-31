@@ -29,10 +29,32 @@ In this example we will need to create a new view based off of the existing Peop
 ```html
 {{#if aboutme}}<p class="ia-profile-dept">About Me:  {{aboutme}}</p>{{/if}}
 ```
+The above line will be inserted twice, within the two **ia-people-results-grid** lists in the view
+
+<insert grid view>
 
 ```html
 <!--{ {#if aboutme} }--><p class="ia-profile-fax"><span class="ia-label">About Me:</span><span class="ia-data">{ {aboutme} }</span></p><!--{ {/if} }-->
 ```
+The above line will be inserted within the **template-userpopup** script tag
+
+<insert popup view>
+
+## Deploying
+Follow the steps below to Deploy the solution
+
+### Validate Data
+1. Navigate to your **[aadusers.xml](link)** file. Edit it with a text editor.
+2. If the **aboutme** property does not exist within any user tags, just manually add it via the text editor so the example will work for the user that has it.
+
+### Edit the Widget View
+1. Download the **/Style Library/DigitalWorkPlace/Content/Templates/PeopleDirectory/Default.html** file.
+2. Copy the file as **custom-default.html**.
+3. In the Management Apps tab of Interchange, click on the View Manager. Click ""Add New". In the left pane navigate to **/DigitalWorkplace/Content/Templates/PeopleDirectory" for the folder path. Click **Choose File**, navigate to your custom template (custom-default.html). Click "Save".
+
+### Edit the Directory widget properties
+1. In the Management Apps tab of Interchange, click on the Widget Manager app. In the Manage Widgets window, find the PeopleDirectory and click its 'Edit' button. Add the view created in the previous section to the widget's views. Click "Save & Exit" button.
+2. In the Manage Widgets window, find PeopleDirectory and click its "View Instances" button. Then click on "Edit" for the only item there, which should be the default. In the "WidgetOptions" section, select the new view as the display and the selected view. Click "Save & Exit".
 
 ## Additional Articles
 * [Overview](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Overview)
