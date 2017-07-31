@@ -3,13 +3,16 @@ Akumina Foundation 3.3.0.0 and later
 
 ## Overview
 The Akumina People Directory Widget is shipped to display the following attributes
-* GivenName
-* LastName
-* Title
-* Department
-* OfficeLocation
-* WorkPhone
-* Email
+* givenname
+* surname
+* jobtitle
+* department
+* officelocation
+* usageLocation
+* businessphones
+* mobilephone
+* facsimiletelephonenumber
+* mail
 However, it can easily tailored to display additional user attributes. In we will following document we will display the  **aboutme** within the People Directory Widget View.
 
 ## Displaying AboutMe Property
