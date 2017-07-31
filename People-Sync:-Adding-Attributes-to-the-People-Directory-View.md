@@ -19,13 +19,13 @@ However, it can easily tailored to display additional user attributes. In we wil
 ## Displaying AboutMe Property
 
 ### Screenshot
-<insert image of grid>
-<insert image of popup>
+![grid view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-tile.png)
+![popup view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-popup.png)
 
 ### Validate Data
 First, we will need to ensure the **aboutme** attribute must exist within the user tags inside of the **aadusers.xml** file.
 
-<insert image of aadusers.xml here>
+![aadusers.xml](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-xml.png)
 
 ### Edit View
 We will need to edit the view to include the **aboutme** property that we want to be displayed. Fortunately, the property is easily incorporated into the view by simply referring to the property name as it appears in the aadusers.xml surrounded by handlebars, as shown below.
@@ -39,14 +39,14 @@ In this example we will need to create a new view based off of the existing Peop
 ```
 The above line will be inserted twice, within the two **ia-people-results-grid** lists in the view
 
-<insert grid view>
+![grid view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-grid-view.png)
 
 ```html
 <!--{ {#if aboutme} }--><p class="ia-profile-fax"><span class="ia-label">About Me:</span><span class="ia-data">{ {aboutme} }</span></p><!--{ {/if} }-->
 ```
 The above line will be inserted within the **template-userpopup** script tag
 
-<insert popup view>
+![popup view](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-popup.png)
 
 ## Deploying
 Follow the steps below to Deploy the solution
