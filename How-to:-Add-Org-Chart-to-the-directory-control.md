@@ -11,7 +11,7 @@
 
 **Version: Akumina Foundation 3.3.0.0+**
 
-The Akumina People Directory widget is very flexible and can be extended in anumber of ways. In our example we would like to add in an organization chart based on the user's direct reports.
+The Akumina People Directory widget is very flexible and can be extended in a number of ways. In our example we would like to add in an organization chart based on the user's direct reports.
 
 We must first validate that the data exists that we will use.
 
