@@ -25,7 +25,7 @@ However, it can easily tailored to display additional user attributes. In we wil
 ### Validate Data
 First, we will need to ensure the **aboutme** attribute must exist within the user tags inside of the **aadusers.xml** file.
 
-![aadusers.xml](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-xml.png)
+![aadusers.xml](https://akumina.azureedge.net/wiki/training/images/people_sync/aboutme-xml1.png)
 
 ### Edit View
 We will need to edit the view to include the **aboutme** property that we want to be displayed. Fortunately, the property is easily incorporated into the view by simply referring to the property name as it appears in the aadusers.xml surrounded by handlebars, as shown below.
