@@ -18,6 +18,10 @@ However, it can easily tailored to display additional user attributes. In we wil
 
 ## Displaying AboutMe Property
 
+### Screenshot
+<insert image of grid>
+<insert image of popup>
+
 ### Validate Data
 First, we will need to ensure the **aboutme** attribute must exist within the user tags inside of the **aadusers.xml** file.
 
