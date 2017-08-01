@@ -24,5 +24,8 @@ To Disable: run the following command
 
 * Set-SPOTenantCdnEnabled -CdnType Public -Enable $false
 
+If you want to support more libraries, run the following command:
+
+* Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/MyCustomLibrary"
 
 
