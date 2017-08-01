@@ -7,3 +7,22 @@ We have taken the time to outline every list that gets queried in the page life 
 # CDN
 
 The Akumina team has experienced various latency throughout the day trying to access resources coming out of the Style Library.  This includes requests to images / javascript and css files.  We have found that off loading these requests to a CDN has increased performance across the board.  Lucky for us, Sharepoint provides us an OOB / Free of charge (as of 8/1/17) automatic syncing and routing to a public CDN.  Not to mention, there is a browser restriction on how many requests can go out to the same TLD (Top Level Domain) at the same time.  This restriction can range anywhere from 6-20 depending on the browser and can be attributed too "Stalled" requests.  Making the requests come from a CDN URL allows this request limit to be avoided, ie,  10 requests go out to tenanturl.sharepoint.com and another 10 requests can go out to publiccdn.sharepointonline.com/tenanturl
+
+You can find all the information on public and private CDN's on the [MS website](https://support.office.com/en-us/article/Use-the-Office-365-content-delivery-network-with-SharePoint-Online-bebb285f-1d54-4f79-90a5-94985afc6af8)
+
+We have done this work often, so here is a quick step by step on how to enable the public CDN on your tenant 
+*Note: This enable the CDN across all your site collections and apply the the "Style Library" and "MasterPages" library automatically
+
+* Set-SPOTenantCdnEnabled -CdnType Public -Enable $true 
+* Get-SPOTenantCdnOrigins -CdnType Public
+You should see the following:
+` Get-SPOTenantCdnOrigins -CdnType Public
+*/MASTERPAGE
+*/STYLE LIBRARY`
+
+To Disable: run the following command
+
+* Set-SPOTenantCdnEnabled -CdnType Public -Enable $false
+
+
+
