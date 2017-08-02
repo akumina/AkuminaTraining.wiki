@@ -5,6 +5,42 @@ The Akumina framework ships and executes by default in 'Pre-Implementation' mode
 We have taken the time to outline every list that gets queried in the page life cycle of the Akumina Framework.
 
 # Debugging the current performance of the framework
+In order to determine which direction to go in terms of tweaking the page lifecycle, you first must determine which steps may be acting up, or not as performant as expected.  These timings can vary based on tenant, site collection, time of day, o365 performance, internet connection, etc..
+`Akumina Loader Executing LOAD SP.ClientContext: 0.64892578125ms
+digitalworkplace.min.js:569 Akumina Loader Executing on ExecuteOrDelayUntilBodyLoaded: 37.611083984375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Auto Clear Local Cache(id-krc3hy8a1hq): 1.612060546875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Custom SetConfig(id-krc3hy8a1hq): 0.304931640625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Custom LoadWidgetTypes(id-krc3hy8a1hq): 1.090087890625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Custom LoadLanguages(id-krc3hy8a1hq): 0.578857421875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Display Loader(id-krc3hy8a1hq): 1.743896484375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Fetching Digispace Configuration(id-krc3hy8a1hq): 0.10498046875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Get Extra LanguageNeutral Lists(id-krc3hy8a1hq): 0.071044921875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Fetching Async Lists(id-krc3hy8a1hq): 1806.72998046875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Detect Multiple SiteVisible Languages(id-krc3hy8a1hq): 1.48681640625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Load User Language Settings(id-krc3hy8a1hq): 0.155029296875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Getting Async HTML(id-krc3hy8a1hq): 0.417724609375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Event Subscription(id-krc3hy8a1hq): 12.212158203125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step SetSearchVariablesInContext(id-krc3hy8a1hq): 0.093017578125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step BindSearchBox(id-krc3hy8a1hq): 0.832275390625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Set Site Theme(id-krc3hy8a1hq): 1.06005859375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Validating Interchange Query Key(id-krc3hy8a1hq): 0.074951171875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Index Page Data(id-krc3hy8a1hq): 0.055908203125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Fetching Page Permissions(id-krc3hy8a1hq): 0.51806640625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Getting Footer Markup template(id-krc3hy8a1hq): 0.104248046875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Display Site Logo(id-krc3hy8a1hq): 0.35595703125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Initialize Search Page(id-krc3hy8a1hq): 0.054931640625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Initializing Rail(id-krc3hy8a1hq): 0.085205078125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Initialize Search Fields(id-krc3hy8a1hq): 0.055908203125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Set Department Site Color(id-krc3hy8a1hq): 0.0771484375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Prepare Widgets List(id-krc3hy8a1hq): 2.806884765625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Initialize Widgets(id-krc3hy8a1hq): 11.45703125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Initialize Generic Controls(id-krc3hy8a1hq): 2.865966796875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Load Dashboard Widgets(id-krc3hy8a1hq): 0.11181640625ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Display Sharepoint Bar(id-krc3hy8a1hq): 2.079833984375ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Debug Info(id-krc3hy8a1hq): 0.26611328125ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Init Tray(id-krc3hy8a1hq): 1.623779296875ms
+digitalworkplace.min.js:569 Akumina Loader Executing Step Resume Main Window Loader(id-krc3hy8a1hq): 0.200927734375ms
+`
 
 # Integration points
 
