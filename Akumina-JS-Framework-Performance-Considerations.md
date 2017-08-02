@@ -33,6 +33,24 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
 ````
 
+* Fetch dashboard widgets for use on the dashboard (this step is not needed if the dashboard is not in use)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
+````
+
+* Initialize the rail (this step is not needed if the OOB foundation site RAIL is not used)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
+````
+
+* Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list (this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT = false;
+````
+
 
 # CDN
 
