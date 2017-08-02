@@ -130,6 +130,84 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLAN
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUAGES = false;
 ````
 
+# Replacement Step Code
+As always, if you are going to disable a step required by the framework, make sure that you are adding a replacement step using the following integration point - [creating a custom step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
+
+````Javascript
+//You can also create multiples, ie  AdditionalSteps.MyAdvancedSteps, AdditionalSteps.SomethingElse, it will always run  AdditionalSteps.XXYY.Init()
+if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+    AdditionalSteps.MoreSteps = {
+        Init: function () {
+            var steps = [];
+            //console.log('AdditionalSteps.MoreSteps.Init');
+            steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "My Custom Step", callback: AdditionalSteps.MoreSteps.MyCustomStep }] });
+          
+            return steps;
+        }
+     }
+}
+
+````
+## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
+You can get the values for the following keys directly from the DigispaceConfigurationIDS_AK list
+````Javascript
+
+if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+    AdditionalSteps.MoreSteps = {
+        Init: function () {
+            var steps = [];
+            steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "Custom SetConfig", callback: AdditionalSteps.MoreSteps.SetConfig }] });
+            return steps;
+        },
+        SetConfig: function () {
+
+            Akumina.Digispace.ConfigurationContext.GraphSubscriptionId = "";
+            Akumina.Digispace.ConfigurationContext.GraphClientId = "";
+            Akumina.Digispace.ConfigurationContext.SkypeApiKey = "";
+            Akumina.Digispace.ConfigurationContext.SkypeApiKeyCC = "";
+            Akumina.Digispace.ConfigurationContext.AADClientSecret = "NOTNEEDEDONFRONTEND";
+            Akumina.Digispace.ConfigurationContext.AADTenantName = "NOTNEEDEDONFRONTEND";
+            Akumina.Digispace.ConfigurationContext.InterchangeURL = "";
+            Akumina.Digispace.ConfigurationContext.InterchangeQueryKey = "";
+            Akumina.Digispace.ConfigurationContext.SiteLogoObj = '{"default": "/Style%20Library/DigitalWorkPlace/img/site-logo.png","en-us": "/Style Library/DigitalWorkPlace/Images/GE Johnson Logo.png"}';
+            Akumina.Digispace.ConfigurationContext.CachingStrategy = "medium";
+            Akumina.Digispace.ConfigurationContext.SiteDepartmentMap = '[{"SiteId":"","SiteName":"","Department":""}]';
+            Akumina.Digispace.ConfigurationContext.GoogleMapKey = "";
+            Akumina.Digispace.ConfigurationContext.EnableAzureAD = true;
+            Akumina.Digispace.ConfigurationContext.EnableDebugMode = true;
+            Akumina.Digispace.ConfigurationContext.Theme = "white";
+            Akumina.Digispace.ConfigurationContext.SearchPageExclusionList = "pages/search.aspx,pages/discussnew.aspx,pages/pagenotfoundError.aspx,pages/Logout.aspx";
+            Akumina.Digispace.ConfigurationContext.TemplateFolderName = "DigitalWorkPlace";
+            Akumina.Digispace.ConfigurationContext.IsMultiLingualEnabled = false;
+            Akumina.Digispace.ConfigurationContext.LanguageNeutralLists = JSON.parse('{"siteneutral": ["VideoGallery_AK", "Favorites_AK", "IDS_AK", "AppDisplayOrder_AK", "Comments_AK", "WorkflowApproval_AK", "Forms_AK", "FormSubmissions_AK", "Apps_AK", "MyDashboard_AK", "Widgets_AK", "WidgetViews_AK", "DigispaceConfigurationIDS_AK", "DashboardWidgets_AK", "DashboardWidgetProperties_AK", "Languages_AK", "Banner_AK","DeptNews_AK"]}');
+
+
+            Akumina.Digispace.ConfigurationContext.InterchangeLoginURL = __getTemplatePrefix() + "/_layouts/15/appredirect.aspx?instance_id=";
+            Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml = "<div>Loading...</div>";
+
+            Akumina.Digispace.ConfigurationContext.GraphRedirectUrl = Akumina.Digispace.SiteContext.SiteAbsoluteUrl;
+            Akumina.Digispace.ConfigurationContext.TemplateURLPrefix = Akumina.Digispace.SiteContext.SiteAbsoluteUrl;
+			Akumina.Digispace.ConfigurationContext.WidgetInstanceSiteUrl = Akumina.Digispace.SiteContext.SiteAbsoluteUrl;
+			Akumina.Digispace.ConfigurationContext.RemoteListSiteUrl = Akumina.Digispace.SiteContext.SiteAbsoluteUrl;
+			Akumina.Digispace.ConfigurationContext.DashboardInstanceSiteUrl = Akumina.Digispace.SiteContext.SiteAbsoluteUrl;
+
+            var miniConfiguration = {};
+            miniConfiguration['clientid'] = Akumina.Digispace.ConfigurationContext.GraphClientId;
+            miniConfiguration['subscriptionid'] = Akumina.Digispace.ConfigurationContext.GraphSubscriptionId;
+            miniConfiguration['enableazuread'] = Akumina.Digispace.ConfigurationContext.EnableAzureAD.toString();
+
+            Akumina.AddIn.Cache.Set(Akumina.Digispace.ConfigurationContext.getCacheKeyLanguageNeutral('configurationcontext'), miniConfiguration, Akumina.AddIn.Constants.HOUR_CACHE_EXPIRATION);
+
+            Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+        }
+    }
+}
+
+
+````
+
+
+
 
 # CDN
 
