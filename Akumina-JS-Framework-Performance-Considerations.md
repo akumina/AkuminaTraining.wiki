@@ -17,7 +17,7 @@ var iRobotSteps = iRobotSteps || {}
 if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 	//Add shipped steps to loader
 	LoaderConfiguration.Custom = {
-`
+````
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
