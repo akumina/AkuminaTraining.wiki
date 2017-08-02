@@ -6,6 +6,18 @@ We have taken the time to outline every list that gets queried in the page life 
 
 # Debugging the current performance of the framework
 
+# Integration points
+
+## Using LoaderConfiguration
+`javascript 
+var LoaderConfiguration = LoaderConfiguration || {}
+var AdditionalSteps = AdditionalSteps || {}
+var iRobotSteps = iRobotSteps || {}
+
+if ((typeof LoaderConfiguration.Custom) === 'undefined') {
+	//Add shipped steps to loader
+	LoaderConfiguration.Custom = {
+`
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
