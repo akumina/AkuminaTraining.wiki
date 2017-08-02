@@ -149,7 +149,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 
 ````
 ## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
-<a name="#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT"></a>
+<a name="LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT"></a>
 You can get the values for the following keys directly from the DigispaceConfigurationIDS_AK list
 ````Javascript
 
