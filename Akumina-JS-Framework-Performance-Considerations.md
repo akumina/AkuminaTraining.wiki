@@ -102,7 +102,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = 
 ````
 
 * Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list (this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
-  * Replacement step code
+  * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT = false;
@@ -149,6 +149,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 
 ````
 ## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
+<a name="#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT"></a>
 You can get the values for the following keys directly from the DigispaceConfigurationIDS_AK list
 ````Javascript
 
