@@ -6,7 +6,15 @@ We have taken the time to outline every list that gets queried in the page life 
 
 # Debugging the current performance of the framework
 In order to determine which direction to go in terms of tweaking the page lifecycle, you first must determine which steps may be acting up, or not as performant as expected.  These timings can vary based on tenant, site collection, time of day, o365 performance, internet connection, etc..
-`
+
+Perform the following tasks in the browser to get the following sample output.
+* Developer Tools
+* Console Tab
+* CTRL+UP arrow, Refresh All (localStorage.clear())
+* Reload the page
+* Filter your console for the keyword 'executing'
+
+```
 Akumina Loader Executing LOAD SP.ClientContext: 0.64892578125ms
 Akumina Loader Executing on ExecuteOrDelayUntilBodyLoaded: 37.611083984375ms
 Akumina Loader Executing Step Auto Clear Local Cache(id-krc3hy8a1hq): 1.612060546875ms
@@ -41,7 +49,7 @@ Akumina Loader Executing Step Display Sharepoint Bar(id-krc3hy8a1hq): 2.07983398
 Akumina Loader Executing Step Debug Info(id-krc3hy8a1hq): 0.26611328125ms
 Akumina Loader Executing Step Init Tray(id-krc3hy8a1hq): 1.623779296875ms
 Akumina Loader Executing Step Resume Main Window Loader(id-krc3hy8a1hq): 0.200927734375ms
-`
+```
 
 # Integration points
 
