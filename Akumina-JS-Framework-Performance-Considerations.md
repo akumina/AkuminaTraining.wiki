@@ -9,7 +9,7 @@ We have taken the time to outline every list that gets queried in the page life 
 # Integration points
 
 ## Using LoaderConfiguration
-`javascript 
+```Javascript
 var LoaderConfiguration = LoaderConfiguration || {}
 var AdditionalSteps = AdditionalSteps || {}
 var iRobotSteps = iRobotSteps || {}
