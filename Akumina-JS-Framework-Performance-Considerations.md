@@ -50,6 +50,20 @@ Akumina Loader Executing Step Debug Info(id-krc3hy8a1hq): 0.26611328125ms
 Akumina Loader Executing Step Init Tray(id-krc3hy8a1hq): 1.623779296875ms
 Akumina Loader Executing Step Resume Main Window Loader(id-krc3hy8a1hq): 0.200927734375ms
 ```
+To get the overall Akumina Framework load time, perform the following steps
+* Developer Tools
+* Console Tab
+* CTRL+UP arrow, Refresh All (localStorage.clear())
+* Reload the page
+* Filter your console for the keyword 'framework'
+
+```
+Akumina Info:  Akumina Framework Start
+Akumina Akumina Framework: 1856.167724609375ms
+Akumina Info:  Akumina Framework End
+Akumina Info:  Akumina Framework "Official" LoadTime :) (1856.2800000000002ms) - (NavStart:5873ms) - ADAL JS flow included (false)
+```
+
 
 # Integration points
 
