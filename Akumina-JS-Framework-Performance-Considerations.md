@@ -18,9 +18,6 @@ Perform the following tasks in the browser to get the following sample output.
 Akumina Loader Executing LOAD SP.ClientContext: 0.64892578125ms
 Akumina Loader Executing on ExecuteOrDelayUntilBodyLoaded: 37.611083984375ms
 Akumina Loader Executing Step Auto Clear Local Cache(id-krc3hy8a1hq): 1.612060546875ms
-Akumina Loader Executing Step Custom SetConfig(id-krc3hy8a1hq): 0.304931640625ms
-Akumina Loader Executing Step Custom LoadWidgetTypes(id-krc3hy8a1hq): 1.090087890625ms
-Akumina Loader Executing Step Custom LoadLanguages(id-krc3hy8a1hq): 0.578857421875ms
 Akumina Loader Executing Step Display Loader(id-krc3hy8a1hq): 1.743896484375ms
 Akumina Loader Executing Step Fetching Digispace Configuration(id-krc3hy8a1hq): 0.10498046875ms
 Akumina Loader Executing Step Get Extra LanguageNeutral Lists(id-krc3hy8a1hq): 0.071044921875ms
