@@ -9,6 +9,7 @@ We have taken the time to outline every list that gets queried in the page life 
 # Integration points
 
 ## Using LoaderConfiguration
+The LoaderConfiguration class allows a developer to set the ConfigurationContext before the rest of the steps in the page lifecycle execute.  The LoaderConfiguration is automatically detected by the framework.  This is the best spot to turn on and off steps, or enable logging
 You can name the .Custom anything you wish.  The framework will execute the Init() method on anything in the namespace 'LoaderConfiguration' ... ie LoaderConfiguration.ClientName would also be fine
 
 ```Javascript
