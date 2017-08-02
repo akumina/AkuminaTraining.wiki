@@ -27,6 +27,11 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
+* Validate Interchange query key (this step is not needed once the query key is functioning)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
+````
 
 
 # CDN
