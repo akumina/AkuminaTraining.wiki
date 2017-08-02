@@ -9,14 +9,19 @@ We have taken the time to outline every list that gets queried in the page life 
 # Integration points
 
 ## Using LoaderConfiguration
+You can name the .Custom anything you wish.  The framework will execute the Init() method on anything in the namespace 'LoaderConfiguration' ... ie LoaderConfiguration.ClientName would also be fine
+
 ```Javascript
 var LoaderConfiguration = LoaderConfiguration || {}
-var AdditionalSteps = AdditionalSteps || {}
-var iRobotSteps = iRobotSteps || {}
 
 if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 	//Add shipped steps to loader
 	LoaderConfiguration.Custom = {
+		Init: function (config) {
+			Akumina.AddIn.Logger.WriteInfoLog('LoaderConfiguration.Custom.Init');
+		}
+	}
+}
 ````
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
