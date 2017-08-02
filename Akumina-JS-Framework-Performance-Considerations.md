@@ -85,32 +85,37 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
-### Validate Interchange query key (this step is not needed once the query key is functioning)
+### Validate Interchange query key
+(this step is not needed once the query key is functioning)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
 ````
 
-### Fetch dashboard widgets for use on the dashboard (this step is not needed if the dashboard is not in use)
+### Fetch dashboard widgets for use on the dashboard
+(this step is not needed if the dashboard is not in use)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS = false;
 ````
 
-### Initialize the rail (this step is not needed if the OOB foundation site RAIL is not used)
+### Initialize the rail
+(this step is not needed if the OOB foundation site RAIL is not used)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
 ````
 
-### Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list (this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+### Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list
+(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
   * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT = false;
 ````
 
-### Fetching the InterchangeLoginURL - this queries the App Catalog and pulls back the App found in the site collection that contains the name 'Interchange' (this step can be disabled, but you MUST supply the correct Variable in the Configuration Context so that widgets / features that use this will not break)
+### Fetching the InterchangeLoginURL - this queries the App Catalog and pulls back the App found in the site collection that contains the name 'Interchange'
+(this step can be disabled, but you MUST supply the correct Variable in the Configuration Context so that widgets / features that use this will not break)
   * [Replacement step code](#LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL)
 
 ````Javascript
