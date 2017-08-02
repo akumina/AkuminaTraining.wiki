@@ -109,7 +109,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIG
 ````
 
 * Fetching the InterchangeLoginURL - this queries the App Catalog and pulls back the App found in the site collection that contains the name 'Interchange' (this step can be disabled, but you MUST supply the correct Variable in the Configuration Context so that widgets / features that use this will not break)
-  * Replacement step code
+  * [Replacement step code](#LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL = false;
@@ -148,7 +148,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 }
 
 ````
-## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
+## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT step
 <a name="LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT"></a>
 You can get the values for the following keys directly from the DigispaceConfigurationIDS_AK list
 ````Javascript
@@ -203,8 +203,13 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         }
     }
 }
+````
 
-
+## Replace the LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL step
+<a name="LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL"></a>
+You can get the instanceid of your interchange app by clicking on the App in the site contents of the site collection, you can take the instanceid off of the querystring (it will always be a guid)
+````Javascript
+Akumina.Digispace.ConfigurationContext.InterchangeLoginURL = __getTemplatePrefix() + "/_layouts/15/appredirect.aspx?instance_id={}";
 ````
 
 
