@@ -131,7 +131,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLAN
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUAGES = false;
 ````
-
+***
 # Replacement Step Code
 As always, if you are going to disable a step required by the framework, make sure that you are adding a replacement step using the following integration point - [creating a custom step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
 
