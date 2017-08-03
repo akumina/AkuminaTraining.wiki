@@ -9,7 +9,7 @@ We have taken the time to outline every list that gets queried in the page life 
 # Debugging the current performance of the framework
 In order to determine which direction to go in terms of tweaking the page lifecycle, you first must determine which steps may be acting up, or not as performant as expected.  These timings can vary based on tenant, site collection, time of day, o365 performance, internet connection, etc..
 
-Perform the following tasks in the browser to get the following sample output.
+Perform the following tasks in the browser to get the following sample output.(We typically like to disable the Graph feature in the DigispaceConfigurationIDS_AK by setting EnableAzureAD to false, this will help with reading the console more clearly)
 * Developer Tools
 * Console Tab
 * CTRL+UP arrow, Refresh All (localStorage.clear())
@@ -17,37 +17,35 @@ Perform the following tasks in the browser to get the following sample output.
 * Filter your console for the keyword 'executing'
 
 ```
-Akumina Loader Executing LOAD SP.ClientContext: 0.64892578125ms
-Akumina Loader Executing on ExecuteOrDelayUntilBodyLoaded: 37.611083984375ms
-Akumina Loader Executing Step Auto Clear Local Cache(id-krc3hy8a1hq): 1.612060546875ms
-Akumina Loader Executing Step Display Loader(id-krc3hy8a1hq): 1.743896484375ms
-Akumina Loader Executing Step Fetching Digispace Configuration(id-krc3hy8a1hq): 0.10498046875ms
-Akumina Loader Executing Step Get Extra LanguageNeutral Lists(id-krc3hy8a1hq): 0.071044921875ms
-Akumina Loader Executing Step Fetching Async Lists(id-krc3hy8a1hq): 1806.72998046875ms
-Akumina Loader Executing Step Detect Multiple SiteVisible Languages(id-krc3hy8a1hq): 1.48681640625ms
-Akumina Loader Executing Step Load User Language Settings(id-krc3hy8a1hq): 0.155029296875ms
-Akumina Loader Executing Step Getting Async HTML(id-krc3hy8a1hq): 0.417724609375ms
-Akumina Loader Executing Step Event Subscription(id-krc3hy8a1hq): 12.212158203125ms
-Akumina Loader Executing Step SetSearchVariablesInContext(id-krc3hy8a1hq): 0.093017578125ms
-Akumina Loader Executing Step BindSearchBox(id-krc3hy8a1hq): 0.832275390625ms
-Akumina Loader Executing Step Set Site Theme(id-krc3hy8a1hq): 1.06005859375ms
-Akumina Loader Executing Step Validating Interchange Query Key(id-krc3hy8a1hq): 0.074951171875ms
-Akumina Loader Executing Step Index Page Data(id-krc3hy8a1hq): 0.055908203125ms
-Akumina Loader Executing Step Fetching Page Permissions(id-krc3hy8a1hq): 0.51806640625ms
-Akumina Loader Executing Step Getting Footer Markup template(id-krc3hy8a1hq): 0.104248046875ms
-Akumina Loader Executing Step Display Site Logo(id-krc3hy8a1hq): 0.35595703125ms
-Akumina Loader Executing Step Initialize Search Page(id-krc3hy8a1hq): 0.054931640625ms
-Akumina Loader Executing Step Initializing Rail(id-krc3hy8a1hq): 0.085205078125ms
-Akumina Loader Executing Step Initialize Search Fields(id-krc3hy8a1hq): 0.055908203125ms
-Akumina Loader Executing Step Set Department Site Color(id-krc3hy8a1hq): 0.0771484375ms
-Akumina Loader Executing Step Prepare Widgets List(id-krc3hy8a1hq): 2.806884765625ms
-Akumina Loader Executing Step Initialize Widgets(id-krc3hy8a1hq): 11.45703125ms
-Akumina Loader Executing Step Initialize Generic Controls(id-krc3hy8a1hq): 2.865966796875ms
-Akumina Loader Executing Step Load Dashboard Widgets(id-krc3hy8a1hq): 0.11181640625ms
-Akumina Loader Executing Step Display Sharepoint Bar(id-krc3hy8a1hq): 2.079833984375ms
-Akumina Loader Executing Step Debug Info(id-krc3hy8a1hq): 0.26611328125ms
-Akumina Loader Executing Step Init Tray(id-krc3hy8a1hq): 1.623779296875ms
-Akumina Loader Executing Step Resume Main Window Loader(id-krc3hy8a1hq): 0.200927734375ms
+Akumina Loader Executing LOAD SP.ClientContext: 105.229248046875ms
+Akumina Loader Executing on ExecuteOrDelayUntilBodyLoaded: 143.449951171875ms
+Akumina Loader Executing Step Auto Clear Local Cache(id-49ztgw2i7jy): 0.875ms
+Akumina Loader Executing Step Display Loader(id-49ztgw2i7jy): 1.14892578125ms
+Akumina Loader Executing Step Fetching Digispace Configuration(id-49ztgw2i7jy): 472.97705078125ms
+Akumina Loader Executing Step Get Extra LanguageNeutral Lists(id-49ztgw2i7jy): 0.0498046875ms
+Akumina Loader Executing Step Fetching Async Lists(id-49ztgw2i7jy): 1067.14892578125ms
+Akumina Loader Executing Step Detect Multiple SiteVisible Languages(id-49ztgw2i7jy): 0.06201171875ms
+Akumina Loader Executing Step Load User Language Settings(id-49ztgw2i7jy): 248.154052734375ms
+Akumina Loader Executing Step Getting Async HTML(id-49ztgw2i7jy): 196.277099609375ms
+Akumina Loader Executing Step Event Subscription(id-49ztgw2i7jy): 0.072998046875ms
+Akumina Loader Executing Step Set Site Theme(id-49ztgw2i7jy): 0.858154296875ms
+Akumina Loader Executing Step Validating Interchange Query Key(id-49ztgw2i7jy): 110.068115234375ms
+Akumina Loader Executing Step Index Page Data(id-49ztgw2i7jy): 0.0419921875ms
+Akumina Loader Executing Step Fetching Page Permissions(id-49ztgw2i7jy): 0.423095703125ms
+Akumina Loader Executing Step Getting Footer Markup template(id-49ztgw2i7jy): 238.807861328125ms
+Akumina Loader Executing Step Display Site Logo(id-49ztgw2i7jy): 0.42529296875ms
+Akumina Loader Executing Step Initialize Search Page(id-49ztgw2i7jy): 0.052734375ms
+Akumina Loader Executing Step Initializing Rail(id-49ztgw2i7jy): 163.06494140625ms
+Akumina Loader Executing Step Initialize Search Fields(id-49ztgw2i7jy): 2.178955078125ms
+Akumina Loader Executing Step Set Department Site Color(id-49ztgw2i7jy): 0.090087890625ms
+Akumina Loader Executing Step Prepare Widgets List(id-49ztgw2i7jy): 3.256103515625ms
+Akumina Loader Executing Step Initialize Widgets(id-49ztgw2i7jy): 11.791015625ms
+Akumina Loader Executing Step Initialize Generic Controls(id-49ztgw2i7jy): 2.423095703125ms
+Akumina Loader Executing Step Load Dashboard Widgets(id-49ztgw2i7jy): 313.876953125ms
+Akumina Loader Executing Step Display Sharepoint Bar(id-49ztgw2i7jy): 1.787109375ms
+Akumina Loader Executing Step Debug Info(id-49ztgw2i7jy): 0.17919921875ms
+Akumina Loader Executing Step Init Tray(id-49ztgw2i7jy): 1.3681640625ms
+Akumina Loader Executing Step Resume Main Window Loader(id-49ztgw2i7jy): 0.118896484375ms
 ```
 To get the overall Akumina Framework load time, perform the following steps
 * Developer Tools
@@ -57,10 +55,7 @@ To get the overall Akumina Framework load time, perform the following steps
 * Filter your console for the keyword 'framework'
 
 ```
-Akumina Info:  Akumina Framework Start
-Akumina Akumina Framework: 1856.167724609375ms
-Akumina Info:  Akumina Framework End
-Akumina Info:  Akumina Framework "Official" LoadTime :) (1856.2800000000002ms) - (NavStart:5873ms) - ADAL JS flow included (false)
+Akumina Framework: 2883.177978515625ms
 ```
 ***
 
