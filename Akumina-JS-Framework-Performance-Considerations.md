@@ -116,7 +116,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUA
 
 ### Fetching the Enabled Widget Definitions from the 'Widgets_AK' list
 (this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
-  * Replace step code
+  * [Replace step code](#LOADER_STEPS_ENABLE_LOADWIDGETSTYPES)
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADWIDGETSTYPES = false;
 ````
@@ -212,7 +212,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 ````
 ## Replace the LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT step
 <a name="LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT"></a>
-You can get the values for the following keys directly from the DigispaceConfigurationIDS_AK list
+You can get the values for the following keys directly from the 'DigispaceConfigurationIDS_AK' list
 ````Javascript
 
 if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
@@ -268,7 +268,8 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
 ````
 
 ## Replace the LOADER_STEPS_ENABLE_LOADWIDGETSTYPES step
-
+<a name="LOADER_STEPS_ENABLE_LOADWIDGETSTYPES"></a>
+You can get the values for the following keys directly from the 'Widgets_AK' list
 ````Javascript
 
 if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
