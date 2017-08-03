@@ -63,7 +63,7 @@ The 'heaviest' calls of the framework are done in the step 'Fetching Async Lists
 * Fetches UserProperties from SP or Graph
 * Fetches Widget definitions from 'Widgets_AK'
 * Fetches Widget instances from 'WidgetProperties_AK'
-* Fetches available languages from 'Languages_AK'
+* Fetches available languages from 'Languages_AK' (if Multilingual is enabled)
 
 In the below section we cover how to 'offline' these queries, or put them in a 'post-implementation' mode. For example, the 'Languages_AK' list and 'Widgets_AK' list rarely update after go live, as they normally take an implementation cycle when adding or modifying them.  Either way, these changes can be done 'post-live', they are done by modifying a few lines of JS code.
 
@@ -108,7 +108,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIG
 
 ### Fetching the Enabled Languages from the 'Languages_AK' list
 (this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
-  * Replace step code
+  * [Replace step code](#LOADER_STEPS_ENABLE_FETCHLANGUAGES)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUAGES = false;
@@ -325,6 +325,41 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         GetWidgetTypesCacheKey: function () {
             return Akumina.Digispace.ConfigurationContext.getCacheKeyLanguageNeutral('widgets_ak');
         },
+    }
+}
+
+
+## Replace the LOADER_STEPS_ENABLE_FETCHLANGUAGES step
+<a name="LOADER_STEPS_ENABLE_FETCHLANGUAGES"></a>
+You can get the values for the following keys directly from the 'Languages_AK' list
+````Javascript
+
+if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+    AdditionalSteps.MoreSteps = {
+        Init: function () {
+            var steps = [];
+            steps.push({ stepName: "Auto Clear Local Cache", additionalSteps: [{ name: "Custom LoadLanguages", callback: AdditionalSteps.MoreSteps.LoadWidgetTypes}] });
+            return steps;
+        },
+       LoadLanguages: function () {
+            var languages = [];
+
+            languages.push({ title: "English (U.S.)", languageId: 1033, languageCode: "en-US", direction: "ltr", isDefault: true, isActive: true, isSiteVisible: true, fallbackLanguageId: null });
+
+            Akumina.AddIn.Cache.Set(AdditionalSteps.MoreSteps.GetLanguagesCacheKey(), languages, AdditionalSteps.MoreSteps.GetCacheInterval());
+
+            var userlang = { languageCode: "en-US", languageId: 1033, fallbackLanguageId: 1033 };
+            Akumina.Digispace.UserContext.SetLanguage(userlang);
+
+
+            Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
+        },
+        GetCacheInterval: function () {
+            return Akumina.AddIn.Constants.HOUR_CACHE_EXPIRATION;
+        },
+        GetLanguagesCacheKey: function () {
+            return Akumina.Digispace.ConfigurationContext.getCacheKeyLanguageNeutral('languages_ak');
+        }
     }
 }
 
