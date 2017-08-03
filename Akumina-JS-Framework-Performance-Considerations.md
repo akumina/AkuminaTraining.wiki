@@ -389,9 +389,11 @@ We have done this work often, so here is a quick step by step on how to enable t
 * Set-SPOTenantCdnEnabled -CdnType Public -Enable $true 
 * Get-SPOTenantCdnOrigins -CdnType Public
 You should see the following:
-` Get-SPOTenantCdnOrigins -CdnType Public
+```
+Get-SPOTenantCdnOrigins -CdnType Public
 */MASTERPAGE
 */STYLE LIBRARY`
+```
 
 To Disable: run the following command
 
