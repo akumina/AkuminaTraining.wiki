@@ -327,7 +327,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         },
     }
 }
-
+````
 
 ## Replace the LOADER_STEPS_ENABLE_FETCHLANGUAGES step
 <a name="LOADER_STEPS_ENABLE_FETCHLANGUAGES"></a>
@@ -362,7 +362,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
         }
     }
 }
-
+````
 
 
 ## Replace the LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL step
