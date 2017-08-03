@@ -66,6 +66,8 @@ The step performs the following queries (in parallel)
 * Fetches Widget instances from 'WidgetProperties_AK'
 * Fetches available languages from 'Languages_AK'
 
+In the below section we cover how to 'offline' these queries, or put them in a 'post-implementation' mode. For example, the 'Languages_AK' list and 'Widgets_AK' list rarely update after go live, as they normally take an implementation cycle when adding or modifying them.  Either way, these changes can be done 'post-live', they are done by modifying a few lines of JS code.
+
 ***
 
 # Integration points
@@ -96,6 +98,39 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
 ````
 
+
+### Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list
+(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+  * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT = false;
+````
+
+### Fetching the Enabled Languages from the 'Languages_AK' list
+(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+  * Replace step code
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUAGES = false;
+````
+
+### Fetching the Enabled Widget Definitions from the 'Widgets_AK' list
+(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+  * Replace step code
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADWIDGETSTYPES = false;
+````
+
+
+### Fetching the InterchangeLoginURL - this queries the App Catalog and pulls back the App found in the site collection that contains the name 'Interchange'
+(this step can be disabled, but you MUST supply the correct Variable in the Configuration Context so that widgets / features that use this will not break)
+  * [Replacement step code](#LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL = false;
+````
+
 ### Fetch dashboard widgets for use on the dashboard
 (this step is not needed if the dashboard is not in use)
 
@@ -108,22 +143,6 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADDASHBOA
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_INITRAIL = false;
-````
-
-### Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list
-(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
-  * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
-
-````Javascript
-Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT = false;
-````
-
-### Fetching the InterchangeLoginURL - this queries the App Catalog and pulls back the App found in the site collection that contains the name 'Interchange'
-(this step can be disabled, but you MUST supply the correct Variable in the Configuration Context so that widgets / features that use this will not break)
-  * [Replacement step code](#LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL)
-
-````Javascript
-Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL = false;
 ````
 
 ### For NON MULTI-LINGUAL sites - Fetching the en-us.js TOKEN file
