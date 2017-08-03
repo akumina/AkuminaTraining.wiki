@@ -139,8 +139,30 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLAN
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUAGES = false;
 ````
 
+### Download the Core/Loading.html template step
+(this dynamically downloads the template and sets the LoadingTemplateHtml propery of the ConfigurationContext, there is no need for this step if post launch, as it will be rarely changed)
+  * Replacement step code
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETLOADINGTEMPLATE = false;
+````
 
 
+
+### Download the Core/AdditionalMasterMarkup.html template step
+(this dynamically downloads the template and throws it and the end of the <body> tag, there is no need for this step if post launch, as it will be rarely changed)
+  * Replacement step code
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETADDITIONALMARKUP = false;
+````
+
+
+
+### Download the FooterMarkup.html template step
+(this dynamically downloads the template and throws it and the end of the <body> tag, there is no need for this step if post launch, as it will be rarely changed)
+  * Replacement step code
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETFOOTERMARKUP = false;
+````
 
 
 
