@@ -336,7 +336,7 @@ Next, we add in our steps as shown below.
     				"l": 1033
     			};
     			var searchObjJSON = JSON.stringify(searchObj);
-    			var searchUrlParam = '#Default=' + encodeURIComponent(searchObjJSON);
+    			var searchUrlParam = '#term=' + encodeURIComponent(searchText);
     			location.href = searchUrl + searchUrlParam;
     
     			if (searchPage) {
