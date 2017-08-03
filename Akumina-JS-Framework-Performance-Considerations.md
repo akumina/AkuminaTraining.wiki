@@ -141,7 +141,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHLANGUA
 
 ### Download the Core/Loading.html template step
 (this dynamically downloads the template and sets the LoadingTemplateHtml propery of the ConfigurationContext, there is no need for this step if post launch, as it will be rarely changed)
-  * Replacement step code
+  * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETLOADINGTEMPLATE = false;
@@ -151,7 +151,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETLOADINGT
 
 ### Download the Core/AdditionalMasterMarkup.html template step
 (this dynamically downloads the template and throws it and the end of the >body< tag, there is no need for this step if post launch, as it will be rarely changed)
-  * Replacement step code
+  * Take the contents of this file and put in the master page right before the end of the closing >body< tag
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETADDITIONALMARKUP = false;
@@ -161,7 +161,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETADDITION
 
 ### Download the FooterMarkup.html template step
 (this dynamically downloads the template and throws it and the end of the >body< tag, there is no need for this step if post launch, as it will be rarely changed)
-  * Replacement step code
+  * Take the contents of this file and put in the master page right before the end of the closing >body< tag
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETFOOTERMARKUP = false;
