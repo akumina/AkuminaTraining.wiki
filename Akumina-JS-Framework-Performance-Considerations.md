@@ -122,7 +122,8 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_FETCHCONFIG
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL = false;
 ````
 
-### For NON MULTI-LINGUAL sites - Fetching the en-us.js TOKEN file - (this step can be disabled if your site is only going be in English, the en-us.js contents can be brought into the custom.js file, or a file of your choice, instead of the framework dynamically loading this file, you MUST supply the contents of this file or the tokens in the OOB views will not 
+### For NON MULTI-LINGUAL sites - Fetching the en-us.js TOKEN file
+(this step can be disabled if your site is only going be in English, the en-us.js contents can be brought into the custom.js file, or a file of your choice, instead of the framework dynamically loading this file, you MUST supply the contents of this file or the tokens in the OOB views will not 
 be properly replaced)
   * Replacement step code
 
@@ -130,7 +131,8 @@ be properly replaced)
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 ````
 
-### For MULTI-LINGUAL sites - Fetching the enabled languages from the 'Languages_AK' list (this step can be disabled if you are done configuring the languages that will be used on the site, there is no need to query this list, you MUST supply a new step that sets the enabled languages or the framework will fail to function)
+### For MULTI-LINGUAL sites - Fetching the enabled languages from the 'Languages_AK' list
+(this step can be disabled if you are done configuring the languages that will be used on the site, there is no need to query this list, you MUST supply a new step that sets the enabled languages or the framework will fail to function)
   * Replacement step code
 
 ````Javascript
