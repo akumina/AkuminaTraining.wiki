@@ -59,8 +59,7 @@ Akumina Framework: 2883.177978515625ms
 ```
 
 
-The 'heaviest' calls of the framework are done in the step 'Fetching Async Lists'
-The step performs the following queries (in parallel)
+The 'heaviest' calls of the framework are done in the step 'Fetching Async Lists'. This step performs the following queries (in parallel)
 * Fetches UserProperties from SP or Graph
 * Fetches Widget definitions from 'Widgets_AK'
 * Fetches Widget instances from 'WidgetProperties_AK'
