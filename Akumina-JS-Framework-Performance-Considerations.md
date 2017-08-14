@@ -232,7 +232,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
             Akumina.Digispace.ConfigurationContext.AADTenantName = "NOTNEEDEDONFRONTEND";
             Akumina.Digispace.ConfigurationContext.InterchangeURL = "";
             Akumina.Digispace.ConfigurationContext.InterchangeQueryKey = "";
-            Akumina.Digispace.ConfigurationContext.SiteLogoObj = '{"default": "/Style%20Library/DigitalWorkPlace/img/site-logo.png","en-us": "/Style Library/DigitalWorkPlace/Images/GE Johnson Logo.png"}';
+            Akumina.Digispace.ConfigurationContext.SiteLogoObj = '{"default": "/Style%20Library/DigitalWorkPlace/img/site-logo.png","en-us": "/Style Library/DigitalWorkPlace/Images/Client.png"}';
             Akumina.Digispace.ConfigurationContext.CachingStrategy = "medium";
             Akumina.Digispace.ConfigurationContext.SiteDepartmentMap = '[{"SiteId":"","SiteName":"","Department":""}]';
             Akumina.Digispace.ConfigurationContext.GoogleMapKey = "";
