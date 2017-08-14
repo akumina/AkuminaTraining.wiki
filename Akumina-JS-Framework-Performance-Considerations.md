@@ -130,6 +130,12 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADWIDGETS
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL = false;
 ````
 
+### Load Widgets from Interchange (this step is great to do POST live, as it caches all of your widget properties)
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.WIDGET_OPTIONS_LOADFROMAPPMANAGER = true;
+````
+
+
 ### Fetch dashboard widgets for use on the dashboard
 (this step is not needed if the dashboard is not in use)
 
