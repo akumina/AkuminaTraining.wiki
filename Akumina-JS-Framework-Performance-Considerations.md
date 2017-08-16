@@ -381,6 +381,45 @@ Akumina.Digispace.ConfigurationContext.InterchangeLoginURL = __getTemplatePrefix
 ***
 # Script file ordering in the Master Page
 
+We have found that moving the Akumina JS script references outside of the >head< tag and to the bottom of the >body< tag seem to help the "perceived" page load times.  This is a common practice used on Public facing websites.  The browser actually downloads browser resources sequentially, in order, so any SCRIPT tag needs to be executed (or downloaded) before completing the rest of the rendering process.
+
+Open up the digitalworkspace.html file in the Master Page Gallery of sharepoint.
+
+Remove the following lines:
+
+````Html
+    <!-- DIGITALWORKPLACE JS FILES -->
+    <!--MS:<SharePoint:ScriptLink ID="ScriptLink1099" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.vendor.min.js" runat="server">-->
+    <!--ME:</SharePoint:ScriptLink>-->
+    <!--MS:<SharePoint:ScriptLink ID="ScriptLink103" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.vendor-nomin.js" runat="server">-->
+    <!--ME:</SharePoint:ScriptLink>-->
+    <!--MS:<SharePoint:ScriptLink ID="ScriptLink1098" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.min.js" runat="server">-->
+    <!--ME:</SharePoint:ScriptLink>-->
+    <!--MS:<SharePoint:ScriptLink ID="ScriptLink10942" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.shippedsite.min.js" runat="server">-->
+    <!--ME:</SharePoint:ScriptLink>-->
+    <!--MS:<SharePoint:ScriptLink ID="ScriptLink10943" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.custom.js" runat="server">-->
+    <!--ME:</SharePoint:ScriptLink>-->
+
+
+````
+
+Add the following lines just before the closing >body< tag:
+
+````Html
+ <script src="https://TENANT.sharepoint.com/style%20library/digitalworkplace/js/digitalworkplace.vendor.min.js">//<![CDATA[//]]>
+        </script>
+        <script src="https://TENANT.sharepoint.com/style%20library/digitalworkplace/js/digitalworkplace.vendor-nomin.js">//<![CDATA[//]]>
+        </script>
+        <script src="https://TENANT.sharepoint.com/style%20library/digitalworkplace/js/digitalworkplace.min.js">//<![CDATA[//]]>
+        </script>
+        <script src="https://TENANT.sharepoint.com/style%20library/digitalworkplace/js/digitalworkplace.shippedsite.min.js">//<![CDATA[//]]>
+        </script>
+        <script src="https://TENANT.sharepoint.com/style%20library/digitalworkplace/js/digitalworkplace.custom.js">//<![CDATA[//]]>
+        </script>
+
+
+````
+
 
 
 ***
