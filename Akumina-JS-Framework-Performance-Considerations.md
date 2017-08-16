@@ -378,6 +378,9 @@ You can get the instanceid of your interchange app by clicking on the App in the
 Akumina.Digispace.ConfigurationContext.InterchangeLoginURL = __getTemplatePrefix() + "/_layouts/15/appredirect.aspx?instance_id={}";
 ````
 
+***
+# Script file ordering in the Master Page
+
 
 
 ***
