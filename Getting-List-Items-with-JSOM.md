@@ -73,7 +73,7 @@ function retrieveListItems() {
 	var request = {};
 	request.listName = "CompanyNews_AK";	
         request.isRoot = true;
-	request.selectFields = ["Title","Body","Id"].join(",");;
+	request.selectFields = ["Title","Body","Id"].join(",");
 	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 	request.queryFilter = (exp);
 	
