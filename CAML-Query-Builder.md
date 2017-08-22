@@ -12,7 +12,7 @@ In our first example, we query on an item by AkId as well as which matches a tit
 ```javascript
 var q = new Akumina.CamlQueryCriteria();
 q.ListName = "CompanyNews_AK";
-q.SelectFields = ["Title","Summary"];
+q.SelectFields = ["ID","Title","Summary"];
 var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 var exp2 = new Akumina.PropertyExpression("AkId").EqualTo(1);
 q.Filter = (exp.And(exp2));
