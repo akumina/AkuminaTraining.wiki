@@ -14,9 +14,10 @@ function retrieveListItems() {
 	var request = {};
 	request.listName = "CompanyNews_AK";
 	request.isRoot = true;
+	request.selectFields = ["Title","Body","Id"].join(",");
 	//Construct the entire query through Caml Query Builder
 	var q = new Akumina.CamlQueryCriteria();
-	q.SelectFields = ["Title","Body", "Id"];
+	q.SelectFields = ["Title","Body", "Id"].join(",");
 	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
 	q.Filter = (exp);
 	var query = Akumina.CamlQueryBuilder.Build(q, 5);
