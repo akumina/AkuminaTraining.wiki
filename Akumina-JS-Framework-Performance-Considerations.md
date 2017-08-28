@@ -188,7 +188,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_GETADDITION
 
 
 ### Download the FooterMarkup.html template step
-(this dynamically downloads the template and throws it and the end of the >body< tag, there is no need for this step if post launch, as it will be rarely changed)
+(this dynamically downloads the template and throws it inbetween the >footer< tag, there is no need for this step if post launch, as it will be rarely changed)
   * Take the contents of this file and put in the master page right before the end of the closing >body< tag
 
 ````Javascript
