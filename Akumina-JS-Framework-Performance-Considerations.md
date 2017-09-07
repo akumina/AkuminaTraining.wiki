@@ -248,6 +248,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
             Akumina.Digispace.ConfigurationContext.SearchPageExclusionList = "pages/search.aspx,pages/discussnew.aspx,pages/pagenotfoundError.aspx,pages/Logout.aspx";
             Akumina.Digispace.ConfigurationContext.TemplateFolderName = "DigitalWorkPlace";
             Akumina.Digispace.ConfigurationContext.IsMultiLingualEnabled = false;
+            // We use the value as an object;
             Akumina.Digispace.ConfigurationContext.LanguageNeutralLists = {"siteneutral": ["VideoGallery_AK", "Favorites_AK", "IDS_AK", "AppDisplayOrder_AK", "Comments_AK", "WorkflowApproval_AK", "Forms_AK", "FormSubmissions_AK", "Apps_AK", "MyDashboard_AK", "Widgets_AK", "WidgetViews_AK", "DigispaceConfigurationIDS_AK", "DashboardWidgets_AK", "DashboardWidgetProperties_AK", "Languages_AK", "Banner_AK","DeptNews_AK"]};
 
 
