@@ -138,7 +138,7 @@ Create a file called Yammer.html and paste the following markup within
 </script>
 ```
 ## Widget Manager - Widget Definition
-![image 11](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetDefinition.png)
+![image 11](https://akumina.azureedge.net/wiki/training/images/yammer/yammerwidgetdefinition.png)
 
 ### WidgetName
 Yammer
@@ -177,7 +177,7 @@ View 1
 /Style Library/DigitalWorkplace/Content/Templates/Yammer.html
 
 ## Widget Manager – Widget Instance
-![Widget Instance](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetInstance.png)
+![Widget Instance](https://akumina.azureedge.net/wiki/training/images/yammer/yammerwidgetinstance.png)
 
 ### Title
 Company Yammer
@@ -201,7 +201,7 @@ Checked
 Selected
 
 ## Widget Manager - Widget Snippet
-![Widget Snippet](https://akumina.azureedge.net/wiki/training/images/yammer/YammerWidgetSnippet.png)
+![Widget Snippet](https://akumina.azureedge.net/wiki/training/images/yammer/yammerwidgetsnippet.png)
 
 ## References
 For more info on Custom Widgets see the following articles
