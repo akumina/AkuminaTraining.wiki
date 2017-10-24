@@ -2,7 +2,13 @@
 The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about Akumina Foundation Site. As of 4.0.0.0, the Configuration Context object draws its data from an AppManager endpoint.
 
 ## Initializing the Configuration Cache
-The 
+The settings that are placed in the Configuration Cache are initialized when the Digital Workplace Core Site is run from the SiteCreator. Data stored in 3 places and pushed to the AppManager Endpoint upon the execution of **Caching Events**
+### Data Locations
+* DigispaceConfigurationIDS_AK List
+* digitalworkplace.custom.js
+* Azure Table
+
+### Caching Events
 
 
 ## Viewing your Configuration Context object
