@@ -42,8 +42,13 @@ Within the Front End Widget Manager there are now two additional Jump Points to 
 Within the Dashboard Page, the Page Builder Interface has been added to enable easy customization of Dashboard Widgets. This feature is also available within Workspaces.
 <insert image of Page Builder>
 
-### Widget Import and Export
+### Widget Store
+Within the Widget Manager, the Widget Store has been added. The Widget Store enables developers to Share **Custom Widget Definitions** and **Widget Instances** across different AppManager instances.
+<insert image of Widget Store Here>
+
 ### AutoTranslate for Multilingual
+TBD upon completion of Learning Center Article
+
 ## Changes from 3.4.0.0
 ### Information Now Cached to AppManager Endpoint
 ### Values moved out DigispaceConfigurationIDS_AK list
