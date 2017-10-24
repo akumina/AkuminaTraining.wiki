@@ -59,6 +59,14 @@ The following pieces of data have been moved to a Cached AppManager Endpoint.
 * Azure AD User Properties
 This reduces the number of calls to be made during page load and provides a boost to front end performance. However, as we are accessing **AppManager** for this data now, it should be noted that AppManager needs to be active for these endpoints to work. Ensure that any updates to AppManager files are done outside of working hours as the front end will not have access to these endpoints during this time.
 
+#### Caching
+The AppManager Endpoint Cache will refresh upon the execution of the following events.
+* A Widget's properties are edited on the front end
+* A Widget's properties are edited on the back end
+* The **Cache Widget Instances** button is clicked within the Widget Manager
+* The SiteCreator **Update Configuration Settings** action is run
+* **Refresh Configuration Cache** is clicked within the Debug Panel
+
 ### Values moved out DigispaceConfigurationIDS_AK list
 Specific values have been moved out of the DigispaceConfigurationIDS_AK list. These are all populated in their respective locations upon _initial deploy_ of SiteCreator.
 * **InterChangeURL** - now stored within digitalworkplace.custom.js
