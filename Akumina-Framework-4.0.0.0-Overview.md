@@ -24,11 +24,10 @@ The Digital Workplace Foundation Site sets site specific options including
 * Google Map Key
 As well as deploying Digital Workplace Foundation Site specific pages, widget instances, and content. NOTE - _If the core site is not yet deployed, it will run as part of the Digital Workplace Foundation Site_
 
-Information on installing the Digital Workplace Core and Foundation Sites can be found at [The Akumina Learning Center](http://akumina.com/learning-center/#!Documents/deployingtheakuminafoundationsite1.htm).
-
 #### Add Workspaces to Existing Site
 If an instance of AppManager is licensed to support Workspaces, a **Workspaces Featured Enabled** option will appear within the **Digital Workplace Foundation Site** Deployment view.
-<insert image of Workspaces Feature>
+
+Information on installing the Digital Workplace Core and Foundation Sites can be found at [The Akumina Learning Center](http://akumina.com/learning-center/#!Documents/deployingtheakuminafoundationsite1.htm).
 
 ### Configuration Context
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
