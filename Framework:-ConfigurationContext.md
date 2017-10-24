@@ -1,5 +1,15 @@
 ## Overview
-The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about the configuration of the Akumina Foundation Site. Data for the ConfigurationContext is drawn from the DigispaceConfigurationIDS_AK and is initialized when the Akumina Foundation Site is deployed.
+The **ConfigurationContext** is an object accessible throughout the Akumina Foundation Site that stores information about Akumina Foundation Site. As of 4.0.0.0, the Configuration Context object draws its data from an AppManager endpoint.
+
+## Initializing the Configuration Cache
+The 
+
+
+## Viewing your Configuration Context object
+To view all properties currently stored within your ConfigurationContext simply type the following object into your console on a site with Digital Workplace Core deployed. A JSON Object will be returned.
+```javascript
+Akumina.Digispace.ConfigurationContext
+```
 
 ### Retrieving Data
 We can retrieve data from a ConfigurationContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
@@ -24,26 +34,3 @@ Akumina.Digispace.ConfigurationContext.OurProperty = customProperty;
 //Display in console
 console.log(Akumina.Digispace.ConfigurationContext.OurProperty);
 ```
-
-## Out-Of-The-Box Properties
-The ConfigurationContext object comes with multiple out-of-the-box properties. We list them below.
-* Settings
-* TemplateFolderName
-* TemplateCoreFolderName
-* GraphClientId
-* GraphSubscriptionId
-* SiteLogoObj
-* InterchangeURL
-* InterchangeLoginURL
-* CachingStrategyInterval
-* DepartmentSiteMap
-* GoogleMapKey
-* SkypeApiKey
-* SkypeApiKeyCC
-* TenantUrl
-* EnableAzureAD
-* EnableDebugMode
-* InterchangeQueryKey
-* Theme
-* SearchPageExclusionList
-* IsMultiLingualEnabled
