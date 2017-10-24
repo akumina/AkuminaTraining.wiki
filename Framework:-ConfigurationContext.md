@@ -12,10 +12,11 @@ The settings that are placed in the Configuration Cache are initialized when the
 
 
 ## Viewing your Configuration Context object
-To view all properties currently stored within your ConfigurationContext simply type the following object into your console on a site with Digital Workplace Core deployed. A JSON Object will be returned.
+To view all properties currently stored within your ConfigurationContext simply type the following javascript line into your console on a site with Digital Workplace Core deployed. 
 ```javascript
 Akumina.Digispace.ConfigurationContext
 ```
+A JSON Object will be returned with your Configuration Context properties
 
 ### Retrieving Data
 We can retrieve data from a ConfigurationContext property by calling the **Akumina.Digispace.ConfigurationContext** object followed by the name of the desired property. Use the example below as a model:
