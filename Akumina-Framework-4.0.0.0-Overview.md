@@ -77,6 +77,6 @@ Specific values have been moved out of the DigispaceConfigurationIDS_AK list. Th
 After initial deployment, **InterChangeURL** and **InterChangeQueryKey** must be modified manually within **digitalworkplace.custom.js**
 
 ### Page Life Cycle Core steps now controlled by DigispaceConfigurationIDS_AK
-
+Page Life Cycle Core steps are no longer suppressed/enabled in the **LoaderConfiguration** object within the **digitalworkplace.custom.js**. They are controlled by adding an entry to the **DigispaceConfigurationIDS_AK** list. For more information see [Page Life Cycle Document](to do link)
 
 
