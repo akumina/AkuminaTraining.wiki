@@ -51,7 +51,22 @@ TBD upon completion of Learning Center Article
 
 ## Changes from 3.4.0.0
 ### Information Now Cached to AppManager Endpoint
+The following pieces of data have been moved to a Cached AppManager Endpoint.
+* Digispace Configuration Data
+* Widget Instances & Properties
+* Page LifeCycle data
+* Azure AD User Properties
+This reduces the number of calls to be made during page load and provides a boost to front end performance. However, as we are accessing **AppManager** for this data now, it should be noted that AppManager needs to be active for these endpoints to work. Ensure that any updates to AppManager files are done outside of working hours as the front end will not have access to these endpoints during this time.
+
 ### Values moved out DigispaceConfigurationIDS_AK list
+Specific values have been moved out of the DigispaceConfigurationIDS_AK list. These are all populated in their respective locations upon _initial deploy_ of SiteCreator.
+* **InterChangeURL** - now stored within digitalworkplace.custom.js
+* **InterChangeQueryKey** - now stored within digitalworkplace.custom.js
+* **AADClientSecret** - now stored in Azure Table.
+* **ClientID** - now stored in Azure Table.
+
+After initial deployment, **InterChangeURL** and **InterChangeQueryKey** must be modified manually within **digitalworkplace.custom.js**
+
 ### Page Life Cycle Core steps now controlled by DigispaceConfigurationIDS_AK
 
 
