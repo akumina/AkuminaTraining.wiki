@@ -29,10 +29,12 @@ If an instance of AppManager is licensed to support Workspaces, a **Workspaces F
 
 Information on installing the Digital Workplace Core and Foundation Sites can be found at [The Akumina Learning Center](http://akumina.com/learning-center/#!Documents/deployingtheakuminafoundationsite1.htm).
 
+Information on the Core Framework see [Core Framework Overview](link to do)
+
 ### Configuration Context
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
 <insert image of Configuration Cache here>
-
+For more information see [Configuration Context Article](link to do)
 ### New AppManager Jump Points
 Within the Front End Widget Manager there are now two additional Jump Points to App Manager.
 * **Manage Widget Instance** - Jumps user to the Widget Manager's Widget Instance
@@ -46,6 +48,7 @@ Within the Dashboard Page, the Page Builder Interface has been added to enable e
 ### Widget Store
 Within the Widget Manager, the Widget Store has been added. The Widget Store enables developers to Share **Custom Widget Definitions** and **Widget Instances** across different AppManager instances.
 <insert image of Widget Store Here>
+For more information see [Widget Store Article](to do link)
 
 ### AutoTranslate for Multilingual
 TBD upon completion of Learning Center Article
