@@ -8,6 +8,9 @@ The settings that are placed in the Configuration Cache are initialized when the
 * digitalworkplace.custom.js
 * Azure Table
 
+#### A note about digitalworkplace.custom.js
+
+
 ### Caching Events
 
 
