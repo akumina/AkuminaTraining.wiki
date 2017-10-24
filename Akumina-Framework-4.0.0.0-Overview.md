@@ -15,7 +15,18 @@ The Digital Workplace Core Site deployment only deploys the core framework archi
    * Debug Mode
    * Search Page Exclusion List
    * Language Neutral List
+When upgrading for versions past 4.0.0.0, the upgrade process is run via the Digital Workplace Core Site Deployment.
+#### Digital Workplace Foundation Site
+The Digital Workplace Foundation Site sets site specific options including
+* Logo Image
+* Theme
+* Google Map Key
+As well as deploying Digital Workplace Foundation Site specific pages, widget instances, and content. NOTE - _If the core site is not yet deployed, it will run as part of the Digital Workplace Foundation Site_
+#### Add Workspaces to Existing Site
+If an instance of AppManager is licensed to support Workspaces, a **Workspaces Featured Enabled** option will appear within the **Digital Workplace Foundation Site** Deployment view.
+<insert image of Workspaces Feature>
 ### Configuration Context
+
 ### New AppManager Jump Points
 ### Click and Drag Dashboard Page Builder Interface
 ### Widget Import and Export
