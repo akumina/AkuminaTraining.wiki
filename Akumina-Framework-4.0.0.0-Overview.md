@@ -16,15 +16,18 @@ The Digital Workplace Core Site deployment only deploys the core framework archi
    * Search Page Exclusion List
    * Language Neutral List
 When upgrading for versions past 4.0.0.0, the upgrade process is run via the Digital Workplace Core Site Deployment.
+
 #### Digital Workplace Foundation Site
 The Digital Workplace Foundation Site sets site specific options including
 * Logo Image
 * Theme
 * Google Map Key
 As well as deploying Digital Workplace Foundation Site specific pages, widget instances, and content. NOTE - _If the core site is not yet deployed, it will run as part of the Digital Workplace Foundation Site_
+
 #### Add Workspaces to Existing Site
 If an instance of AppManager is licensed to support Workspaces, a **Workspaces Featured Enabled** option will appear within the **Digital Workplace Foundation Site** Deployment view.
 <insert image of Workspaces Feature>
+
 ### Configuration Context
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
 <insert image of Configuration Cache here>
@@ -34,7 +37,11 @@ Within the Front End Widget Manager there are now two additional Jump Points to 
 * **Manage Widget Instance** - Jumps user to the Widget Manager's Widget Instance
 * **Related Apps** - Jumps user to the Widget's associated Content App if one exists.
 <insert image of Jump Points here>
+
 ### Click and Drag Dashboard Page Builder Interface
+Within the Dashboard Page, the Page Builder Interface has been added to enable easy customization of Dashboard Widgets. This feature is also available within Workspaces.
+<insert image of Page Builder>
+
 ### Widget Import and Export
 ### AutoTranslate for Multilingual
 ## Changes from 3.4.0.0
