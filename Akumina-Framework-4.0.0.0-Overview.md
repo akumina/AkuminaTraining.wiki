@@ -26,8 +26,14 @@ As well as deploying Digital Workplace Foundation Site specific pages, widget in
 If an instance of AppManager is licensed to support Workspaces, a **Workspaces Featured Enabled** option will appear within the **Digital Workplace Foundation Site** Deployment view.
 <insert image of Workspaces Feature>
 ### Configuration Context
+Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
+<insert image of Configuration Cache here>
 
 ### New AppManager Jump Points
+Within the Front End Widget Manager there are now two additional Jump Points to App Manager.
+* **Manage Widget Instance** - Jumps user to the Widget Manager's Widget Instance
+* **Related Apps** - Jumps user to the Widget's associated Content App if one exists.
+<insert image of Jump Points here>
 ### Click and Drag Dashboard Page Builder Interface
 ### Widget Import and Export
 ### AutoTranslate for Multilingual
