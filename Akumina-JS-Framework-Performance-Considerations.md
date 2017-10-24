@@ -245,7 +245,7 @@ if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
             Akumina.Digispace.ConfigurationContext.EnableAzureAD = true;
             Akumina.Digispace.ConfigurationContext.EnableDebugMode = true;
             Akumina.Digispace.ConfigurationContext.Theme = "white";
-            Akumina.Digispace.ConfigurationContext.SearchPageExclusionList = "pages/search.aspx,pages/discussnew.aspx,pages/pagenotfoundError.aspx,pages/Logout.aspx";
+            Akumina.Digispace.ConfigurationContext.SearchPageExclusionList = "pages/search.aspx,pages/discussnew.aspx,pages/pagenotfoundError.aspx,pages/Logout.aspx".split(',');
             Akumina.Digispace.ConfigurationContext.TemplateFolderName = "DigitalWorkPlace";
             Akumina.Digispace.ConfigurationContext.IsMultiLingualEnabled = false;
             // We use the value as an object;
