@@ -33,21 +33,22 @@ Information on the Core Framework see [Core Framework Overview](link to do)
 
 ### Configuration Context
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
-<insert image of Configuration Cache here>
+![Configuration Context](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/configuration_cache.png)
+
 For more information see [Configuration Context Article](link to do)
 ### New AppManager Jump Points
 Within the Front End Widget Manager there are now two additional Jump Points to App Manager.
 * **Manage Widget Instance** - Jumps user to the Widget Manager's Widget Instance
 * **Related Apps** - Jumps user to the Widget's associated Content App if one exists.
-<insert image of Jump Points here>
+![Jump Points](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/jump_points.png)
 
 ### Click and Drag Dashboard Page Builder Interface
 Within the Dashboard Page, the Page Builder Interface has been added to enable easy customization of Dashboard Widgets. This feature is also available within Workspaces.
-<insert image of Page Builder>
+![Page Builder](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/dashboard_page_builder.png)
 
 ### Widget Store
 Within the Widget Manager, the Widget Store has been added. The Widget Store enables developers to Share **Custom Widget Definitions** and **Widget Instances** across different AppManager instances.
-<insert image of Widget Store Here>
+![Widget Store](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/widget_store.png)
 For more information see [Widget Store Article](to do link)
 
 ### AutoTranslate for Multilingual
