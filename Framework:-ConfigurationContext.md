@@ -10,7 +10,7 @@ The settings that are placed in the Configuration Cache are initialized when the
 
 #### A note about digitalworkplace.custom.js
 The **InterchangeURL** and **InterchangeQueryKey** properties are provisioned initially inside of the **LoaderConfiguration.Custom** object by the SiteCreator. However, additional changes need to be made manually.
-<insert image of configuration keys here>
+![digitalworkplace custom js](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/interchangeurl_edit.png)
 
 ### Caching Events
 The AppManager Endpoint Cache will refresh upon the execution of the following events.
