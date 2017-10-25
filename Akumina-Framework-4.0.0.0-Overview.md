@@ -35,6 +35,8 @@ Information on the Core Framework see [Core Framework Overview](link to do)
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
 ![Configuration Context](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/configuration_cache.png)
 
+For more information on the Configuration Context see the following [article](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
+
 For more information see [Configuration Context Article](link to do)
 ### New AppManager Jump Points
 Within the Front End Widget Manager there are now two additional Jump Points to App Manager.
