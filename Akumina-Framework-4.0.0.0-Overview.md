@@ -37,7 +37,6 @@ Site Configuration Settings are now cached separately and made available on an A
 
 For more information on the Configuration Context see the following [article](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
 
-For more information see [Configuration Context Article](link to do)
 ### New AppManager Jump Points
 Within the Front End Widget Manager there are now two additional Jump Points to App Manager.
 * **Manage Widget Instance** - Jumps user to the Widget Manager's Widget Instance
