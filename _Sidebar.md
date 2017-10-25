@@ -20,6 +20,9 @@
 
 # Implementing Akumina
 ## Building out a Custom Site from the Digital Workplace Core Site
+* [What's in the Core Site?](https://todo)
+* [Troubleshooting in the Core Site](https://todo)
+* [Building your first widget](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Development:-Building-your-First-Widget)
 ## Widget Development
 * [Widget Manager: Overview](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
 * [Widget Manager: Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons)
