@@ -9,10 +9,16 @@ The settings that are placed in the Configuration Cache are initialized when the
 * Azure Table
 
 #### A note about digitalworkplace.custom.js
-
+The **InterchangeURL** and **InterchangeQueryKey** properties are provisioned initially inside of the **LoaderConfiguration.Custom** object by the SiteCreator. However, additional changes need to be made manually.
+<insert image of configuration keys here>
 
 ### Caching Events
-
+The AppManager Endpoint Cache will refresh upon the execution of the following events.
+* A Widget's properties are edited on the front end
+* A Widget's properties are edited on the back end
+* The **Cache Widget Instances** button is clicked within the Widget Manager
+* The SiteCreator **Update Configuration Settings** action is run
+* **Refresh Configuration Cache** is clicked within the Debug Panel
 
 ## Viewing your Configuration Context object
 To view all properties currently stored within your ConfigurationContext simply type the following javascript line into your console on a site with Digital Workplace Core deployed. 
