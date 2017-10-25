@@ -79,12 +79,14 @@ Specific values have been moved out of the DigispaceConfigurationIDS_AK list. Th
 * **AADClientSecret** - now stored in Azure Table.
 * **ClientID** - now stored in Azure Table.
 
-#### New Values in DigispaceConfigurationIDS_AK
+After initial deployment, **InterChangeURL** and **InterChangeQueryKey** must be modified manually within **digitalworkplace.custom.js**
+
+### New Values in DigispaceConfigurationIDS_AK
 * **AkTokenDuration**
    * Value is a number set in minutes. Will validate the AK Token only after interval expires. 
 
 
-After initial deployment, **InterChangeURL** and **InterChangeQueryKey** must be modified manually within **digitalworkplace.custom.js**
+
 
 ### Page Life Cycle Core steps now controlled by DigispaceConfigurationIDS_AK
 Page Life Cycle Core steps are no longer suppressed/enabled in the **LoaderConfiguration** object within the **digitalworkplace.custom.js**. They are controlled by adding an entry to the **DigispaceConfigurationIDS_AK** list. For more information see [Page Life Cycle Document](to do link)
