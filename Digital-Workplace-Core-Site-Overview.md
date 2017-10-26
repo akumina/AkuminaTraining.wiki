@@ -39,7 +39,8 @@ The following lists are updated with content
    * Dashboard Container registered with Dashboard Widget
    * Page Layout Containers registered with Page Builder Widget
 
-### The following Configuration Properties are set
+### Configuration Properties
+The following Configuration Properties are set upon initial deployment
 * Multilingual Feature Enabled
 * Interchange URL
 * Interchange Query Key
@@ -53,3 +54,7 @@ The following lists are updated with content
 * Search Page Exclusion List
 * Language Neutral List
 
+### Masterpage
+The following Masterpage is deployed to the site, but _not_ applied as the Default master page.
+* **DigitalWorkplaceCore/empty**
+   * This is a blank Masterpage that contains all Framework references. We recommend cloning this page when creating a custom master page with the framework.
