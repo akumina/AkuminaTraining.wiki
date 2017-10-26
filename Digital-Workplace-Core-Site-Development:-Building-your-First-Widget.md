@@ -54,15 +54,18 @@ Afterwards, on the front end site, navigate to the page you want to add the widg
 
 ### Adding Widget to Page - Sandbox.aspx
 If you are adding you Widget to **SitePages/Sandbox.aspx** you will be able to add widgets via the Page Builder. While on **SitePages/Sandbox.aspx**, you can access that page builder by clicking on the tab appearing on the right side of your browser.
+
 ![page builder tab](https://akumina.azureedge.net/wiki/training/images/core%20site/page_builder_tab.png)
 
 Once you open the page builder window, click **Edit Page** to begin adding widgets.
+
 ![page builder edit](https://akumina.azureedge.net/wiki/training/images/core%20site/edit_page.png)
 
 Once you are editing the page, you can add widgets to the page by click on them in the page builder window. Afterwards you can arrange them on the page or delete them. When in Edit Page mode, widgets will be surrounded by a green box. Click and drag the widget to relocate it on the page. Click on the **x** icon to remove that widget from the page. Once you are satisfied with your edits click **Save** to preserve your page edits.
 ![page builder](https://akumina.azureedge.net/wiki/training/images/core%20site/page_builder.png)
 
-Your widget will render.
+Your widget is added.
+
 ![config_widget](https://akumina.azureedge.net/wiki/training/images/core%20site/config_widget.png)
 
 ### Adding Widget to Page - Publishing Page
