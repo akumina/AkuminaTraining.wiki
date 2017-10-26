@@ -30,3 +30,13 @@ The following lists are deployed
 * **Favorites_AK**
    * Supports Favorites App in the Dashboard feature
 
+The following lists are updated with content
+* **WidgetProperties_AK**
+   * Instance of the Page Builder Widget added for use in Sandbox.aspx
+* **WidgetViews_AK**
+   * Blank View registered with the GenericList widget
+   * Banner View registered with Banner Widget
+   * Dashboard Container registered with Dashboard Widget
+   * Page Layout Containers registered with Page Builder Widget
+
+
