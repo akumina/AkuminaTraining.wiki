@@ -75,13 +75,17 @@ Once you have a publishing page to add your widget to, navigate back to the Widg
 ![copy widget snippet](https://akumina.azureedge.net/wiki/training/images/core%20site/copy_widget_snippet.png)
 
 Navigate to your publishing page. Click on the top right gear in the SharePoint ribbon, select **Edit Page** from the dropdown. Click inside of the zone on the page. Click **Edit Source** in the the top ribbon.
+
 ![editing a page](https://akumina.azureedge.net/wiki/training/images/core%20site/editing_a_page.png)
 
 Inside of the Html Source window, paste the snippet you just copied. Click **OK**.
+
 ![edit html source](https://akumina.azureedge.net/wiki/training/images/core%20site/edit_html_source.png)
 
 Checkin or publish the page.
+
 ![checkin or publish](https://akumina.azureedge.net/wiki/training/images/core%20site/checkin_publish.png)
 
 Your widget will appear.
+
 ![config_widget](https://akumina.azureedge.net/wiki/training/images/core%20site/config_widget.png)
