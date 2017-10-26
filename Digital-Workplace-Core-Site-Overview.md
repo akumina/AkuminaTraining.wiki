@@ -58,3 +58,8 @@ The following Configuration Properties are set upon initial deployment
 The following Masterpage is deployed to the site, but _not_ applied as the Default master page.
 * **DigitalWorkplaceCore/empty**
    * This is a blank Masterpage that contains all Framework references. We recommend cloning this page when creating a custom master page with the framework.
+
+### Pages
+The following Page is deployed to the SitePages library of the site
+* **Sandbox.aspx**
+   * This is a blank site page with the page builder widget applied to it. Widgets can be tested here.
