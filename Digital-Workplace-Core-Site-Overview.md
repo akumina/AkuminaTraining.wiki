@@ -55,7 +55,7 @@ The following Configuration Properties are set upon initial deployment
 * Language Neutral List
 
 ### Masterpage
-The following Masterpage is deployed to the site, but _not_ applied as the Default master page.
+The following Masterpage is deployed and applied as the default Masterpage to the site.
 * **DigitalWorkplaceCore/empty**
    * This is a blank Masterpage that contains all Framework references. We recommend cloning this page when creating a custom master page with the framework.
 
