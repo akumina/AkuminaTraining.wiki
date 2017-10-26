@@ -19,10 +19,14 @@
 * [Building A Custom Widget: Yammer Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Yammer-Widget)
 
 # Implementing Akumina
-## Building out a Custom Site from the Digital Workplace Core Site
+## Digital Workplace Core Site Quick Start
 * [What's in the Core Site?](https://todo)
 * [Troubleshooting in the Core Site](https://todo)
 * [Building your first widget](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Development:-Building-your-First-Widget)
+* [Building a Custom Masterpage](https://todo)
+* [Building a Page Layout](https://todo)
+* [Applying Custom Styles](https://todo)
+
 ## Widget Development
 * [Widget Manager: Overview](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
 * [Widget Manager: Retrieving View Icons](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Retrieving-View-Icons)
