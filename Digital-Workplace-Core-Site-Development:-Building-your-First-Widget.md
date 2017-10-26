@@ -4,4 +4,8 @@ Adding a Widget to a site with only the Digital Workplace Core Site deployed fol
 ## Walkthrough
 
 ### Creating Widget Instance
+![Find Widget Manager](https://akumina.azureedge.net/wiki/training/images/core%20site/find_widget_manager.png)
 
+### Adding Widget to Page - Sandbox.aspx
+
+### Adding Widget to Page - Publishing Page
