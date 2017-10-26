@@ -29,7 +29,7 @@ If an instance of AppManager is licensed to support Workspaces, a **Workspaces F
 
 Information on installing the Digital Workplace Core and Foundation Sites can be found at [The Akumina Learning Center](http://akumina.com/learning-center/#!Documents/deployingtheakuminafoundationsite1.htm).
 
-Information on the Core Framework see the [Core Framework Overview Article](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
+Information on the Core Site can be found in the [Core Site Overview Article](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
 
 ### Configuration Context
 Site Configuration Settings are now cached separately and made available on an AppManager Endpoint. We can refresh the Configuration Cache from within the debug panel.
