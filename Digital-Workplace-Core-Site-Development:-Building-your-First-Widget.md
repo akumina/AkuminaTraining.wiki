@@ -12,7 +12,7 @@ Find the GenericList Widget in the Widget Definition view. Click **View Instance
 
 Click **+ Add Widget Instance**
 
-#### Widget Instance Properties
+### Widget Instance Properties
 Fill in the properties as shown below
 ![widget instance properties](https://akumina.azureedge.net/wiki/training/images/core%20site/widget_instance_properties.png)
 * **Title**
