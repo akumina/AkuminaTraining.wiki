@@ -1,5 +1,5 @@
 ## Overview
-Adding a Widget to a site with only the Digital Workplace Core Site deployed follows the same process as adding widgets on an Akumina Foundation Site. In the following walkthrough, we are going to deploy a simple Generic List Widget that will display values from the DigiConfigurationIDS_AK list.
+Adding a Widget to a site with only the Digital Workplace Core Site deployed follows a similar process as adding widgets on an Akumina Foundation Site. In the following walkthrough, we are going to deploy a simple Generic List Widget that will display values from the DigiConfigurationIDS_AK list.
 
 ## Walkthrough
 
@@ -69,6 +69,7 @@ Your widget is added.
 ![config_widget](https://akumina.azureedge.net/wiki/training/images/core%20site/config_widget.png)
 
 ### Adding Widget to Page - Publishing Page
+If you are adding your widget to a Publishing Page, we will use the same process as on publishing pages within the Digital Workplace Foundation Site. The Digital Workplace Core Site does not provision publishing pages out of the box so you will have to add them. Publishing pages can be added by navigating to the **Pages** library from Site Contents
 ![copy widget snippet](https://akumina.azureedge.net/wiki/training/images/core%20site/copy_widget_snippet.png)
 
 ![editing a page](https://akumina.azureedge.net/wiki/training/images/core%20site/editing_a_page.png)
