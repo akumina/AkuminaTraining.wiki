@@ -69,13 +69,19 @@ Your widget is added.
 ![config_widget](https://akumina.azureedge.net/wiki/training/images/core%20site/config_widget.png)
 
 ### Adding Widget to Page - Publishing Page
-If you are adding your widget to a Publishing Page, we will use the same process as on publishing pages within the Digital Workplace Foundation Site. The Digital Workplace Core Site does not provision publishing pages out of the box so you will have to add them. Publishing pages can be added by navigating to the **Pages** library from Site Contents
+If you are adding your widget to a Publishing Page, we will use the same process as on publishing pages within the Digital Workplace Foundation Site. The Digital Workplace Core Site does not provision publishing pages out of the box so you will have to add them. Publishing pages can be added by navigating to the **Pages** library from Site Contents, clicking **Files** on the ribbon and then clicking **New Document**. Once you select the name and layout for the page, click **Create**.
+
+Once you have a publishing page to add your widget to, navigate back to the Widget Instances of the **GenericList** widget. Find the DigispaceConfigurationIDS_AK Widget Instance. Click its associated **Copy** button.
 ![copy widget snippet](https://akumina.azureedge.net/wiki/training/images/core%20site/copy_widget_snippet.png)
 
+Navigate to your publishing page. Click on the top right gear in the SharePoint ribbon, select **Edit Page** from the dropdown. Click inside of the zone on the page. Click **Edit Source** in the the top ribbon.
 ![editing a page](https://akumina.azureedge.net/wiki/training/images/core%20site/editing_a_page.png)
 
+Inside of the Html Source window, paste the snippet you just copied. Click **OK**.
 ![edit html source](https://akumina.azureedge.net/wiki/training/images/core%20site/edit_html_source.png)
 
+Checkin or publish the page.
 ![checkin or publish](https://akumina.azureedge.net/wiki/training/images/core%20site/checkin_publish.png)
 
+Your widget will appear.
 ![config_widget](https://akumina.azureedge.net/wiki/training/images/core%20site/config_widget.png)
