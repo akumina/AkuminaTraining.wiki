@@ -19,3 +19,14 @@ The core files that support the Framework itself. They are provisioned to the fo
 * **/Style Library/DigitalWorplace/JS**
    * Contains the core javascript files that power the Akumina Framework
 
+### Lists
+The following lists are deployed 
+* **Theme_AK**
+* **ThemeImages_AK**
+* **Rail_AK**
+   * Supports the Rail feature
+* **Images_AK**
+   * Extra Image Gallery
+* **Favorites_AK**
+   * Supports Favorites App in the Dashboard feature
+
