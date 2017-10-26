@@ -35,6 +35,8 @@ Fill in the properties as shown below
    * -1
 * **{genericlist.friendlyname_orderdirection}**
    * ASC
+
+
 For the **WidgetOptions**, ensure **Blank** view is checked and selected.
 
 ### Refreshing Widget Cache
