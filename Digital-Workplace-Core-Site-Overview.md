@@ -39,4 +39,17 @@ The following lists are updated with content
    * Dashboard Container registered with Dashboard Widget
    * Page Layout Containers registered with Page Builder Widget
 
+### The following Configuration Properties are set
+* Multilingual Feature Enabled
+* Interchange URL
+* Interchange Query Key
+* Enable Azure AD
+* Client ID
+* AAD Client Secret
+* SkypeApiKeyCC
+* SkypeApiKey
+* Caching Strategy
+* Enable Debug Mode
+* Search Page Exclusion List
+* Language Neutral List
 
