@@ -5,16 +5,20 @@ Adding a Widget to a site with only the Digital Workplace Core Site deployed fol
 
 ### Creating Widget Instance
 First, log into AppManager on your site with the Digital Workplace Core Site deployed. Click on the Management Apps tab. Click on the Widget Manager App.
+
 ![Find Widget Manager](https://akumina.azureedge.net/wiki/training/images/core%20site/find_widget_manager.png)
 
 Find the GenericList Widget in the Widget Definition view. Click **View Instances**
+
 ![View Instances](https://akumina.azureedge.net/wiki/training/images/core%20site/view_instances.png)
 
 Click **+ Add Widget Instance**
 
 ### Widget Instance Properties
 Fill in the properties as shown below
+
 ![widget instance properties](https://akumina.azureedge.net/wiki/training/images/core%20site/widget_instance_properties.png)
+
 * **Title**
    * DigispaceConfigurationIDS_AK
 * **WidgetDescription**
@@ -40,7 +44,11 @@ Fill in the properties as shown below
 For the **WidgetOptions**, ensure **Blank** view is checked and selected.
 
 ### Refreshing Widget Cache
+In order to ensure the Widget is cached on the endpoint we need to navigate to the **Widget Manager - Manage Widgets** page and click **Cache Widget Instances**.
+
 ![cache widget instances](https://akumina.azureedge.net/wiki/training/images/core%20site/cache_widget_instances.png)
+
+Afterwards, on the front end site, navigate to the page you want to add the widget to. Bring up the **Debug Window** (CTRL + UP ARROW). Click **Refresh All Cache**
 
 ![refresh cache](https://akumina.azureedge.net/wiki/training/images/core%20site/refresh_cache.png)
 
