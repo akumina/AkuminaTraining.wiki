@@ -33,6 +33,8 @@ Internet Explorer requires the following ```<meta>``` tags between the ```<head>
 The Digital Workplace Core Site deploys a masterpage named **empty.html**. You can locate it within the DigitalWorkplaceCore folder inside of the site's **Master Page Gallery**. The Master Page Gallery can be navigated to by clicking on the gear in the SharePoint ribbon, selecting **Site Settings** from the dropdown, and clicking the **Master pages and page layouts** link in the **Site Settings** page.
 <insert image of file location here>
 
+Once you locate **empty.html**, click the down arrow to the right of the file name and select **Download** from the dropdown menu.
+
 ### Making Edits
 Edit the masterpage to add elements to the site that you want to appear universally across your site. Common examples of masterpage additions are:
 * Embedding an image within the markup to act as a site logo
@@ -85,4 +87,11 @@ Custom masterpages should be verified in the Design Manager before being set as 
 You can preview you master page by selecting its name. If your Masterpage's status is **Warnings and Errors** you can see which line is breaking your Masterpage by selecting its name.
 
 ### Setting the Masterpage
-Once your
+Once you've verified your Masterpage has converted successfully you can publish it and apply it to the site. In order to publish your Masterpage, navigate back to the DigitalWorkplaceCore folder within the Master Page Gallery. Click the down arrow next to **my-custom.html** and select **Publish a Major Version** form the dropdown menu.
+
+
+Now you can apply your masterpage to the site. Click on the gear in the SharePoint ribbon, select **Site Settings** from the dropdown, and click the **Master page** link in the **Site Settings** page. This will take you to the **Site Master Page Settings** page. Select your masterpage from the dropdown menu of the **Site Master Page** row. Click **OK**.
+<insert image here>
+
+Your masterpage will be applied
+<insert image here>
