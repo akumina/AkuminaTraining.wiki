@@ -15,6 +15,7 @@ The page layout can be found in the **Master Page Gallery**, which can be naviga
 
 ### Editing the Page Layout
 Within the **Master Page Gallery**, download the **.html** file. Make edits within a text editor. When uploading the updated file back to the **Master Page Gallery** ensure **Html Page Layout** is set for the Content Type and **Associated File** is checked.
+
 ![Layout Content Type](https://akumina.azureedge.net/wiki/training/images/core%20site/layout_content_type.png)
 
 ![Masterpage Associated File](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_associated.png)
