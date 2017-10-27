@@ -20,6 +20,13 @@ What enables a Masterpage to to support the Akumina Framework are a series of sc
 
 When making Masterpage edits **do not** remove any of these links. They are required for the Akumina Framework to work on a site.
 
+### Note for Custom Masterpages in IE
+Internet Explorer requires the following ```<meta>``` tags between the ```<head></head>``` tags of your masterpage in order to load properly. _Do not remove these._
+```html
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<meta http-equiv="X-UA-Compatible" content="IE=10" />
+```
+
 ## Walkthrough
 
 ### Finding the Deployed Masterpage
