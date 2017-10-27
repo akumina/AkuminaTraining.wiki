@@ -29,6 +29,7 @@ Internet Explorer requires the following ```<meta>``` tags between the ```<head>
 
 ### Finding the Deployed Masterpage
 The Digital Workplace Core Site deploys a masterpage named **empty.html**. You can locate it within the DigitalWorkplaceCore folder inside of the site's **Master Page Gallery**. The Master Page Gallery can be navigated to by clicking on the gear in the SharePoint ribbon, selecting **Site Settings** from the dropdown, and clicking the **Master pages and page layouts** link in the **Site Settings** page.
+
 ![Masterpage Location](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_location.png)
 
 Once you locate **empty.html**, click the down arrow to the right of the file name and select **Download** from the dropdown menu.
@@ -66,20 +67,24 @@ After edits are made, save your file as **my-custom.html**
 
 ### Uploading your Masterpage
 Navigate back to the DigitalWorkplaceCore Folder of the Masterpage gallery. Click **Files** on the top ribbon, then click **Upload Document**.
+
 ![Masterpage Upload](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_upload.png)
 
 In the following popup, select the **my-custom.html** file from your local storage. Click **OK**.
 
 On the following popup, ensure your Content Type is **Html Master Page**
+
 ![Masterpage Content Type](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_content_type.png)
 
 and the **Associated File** checkbox is selected.
+
 ![Masterpage Associated File](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_associated.png)
 
 Click **Save**.
 
 ### Verifying your Masterpage is compliant
 Custom masterpages should be verified in the Design Manager before being set as the site Masterpage. Navigate to the Design Manager by clicking the gear in the SharePoint ribbon and selecting **Design Manager** from the Dropdown Menu. In the left column of the Design Manager, select **4. Edit Master Pages**. You will see your custom masterpage and its status in the window.
+
 ![Masterpage Design Manager](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_design_manager.png)
 
 You can preview you master page by selecting its name. If your Masterpage's status is **Warnings and Errors** you can see which line is breaking your Masterpage by selecting its name.
@@ -89,7 +94,9 @@ Once you've verified your Masterpage has converted successfully you can publish 
 
 
 Now you can apply your masterpage to the site. Click on the gear in the SharePoint ribbon, select **Site Settings** from the dropdown, and click the **Master page** link in the **Site Settings** page. This will take you to the **Site Master Page Settings** page. Select your masterpage from the dropdown menu of the **Site Master Page** row. Click **OK**.
+
 ![Masterpage Set Default](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_set_default.png)
 
 Your masterpage will be applied
+
 ![Masterpage Applied](https://akumina.azureedge.net/wiki/training/images/core%20site/masterpage_applied.png)
