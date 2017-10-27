@@ -1,7 +1,7 @@
 ## Overview
 
-## Framework links in the MasterPage
-What enables a MasterPage to to support the Akumina Framework are a series of script links to the files that support the Framework Architecture. They are as follows:
+## Framework links in the Masterpage
+What enables a Masterpage to to support the Akumina Framework are a series of script links to the files that support the Framework Architecture. They are as follows:
 ```html
 <!-- DIGITALWORKPLACE JS FILES -->
     <!--MS:<SharePoint:ScriptLink ID="ScriptLink1099" Name="~sitecollection/Style Library/DigitalWorkPlace/js/digitalworkplace.vendor.min.js" runat="server">-->
@@ -18,4 +18,41 @@ What enables a MasterPage to to support the Akumina Framework are a series of sc
     <!--ME:</SharePoint:CssRegistration>-->
 ```
 
-When making MasterPage Edits **do not** remove any of these links. They are required for the Akumina Framework to work on a site.
+When making Masterpage edits **do not** remove any of these links. They are required for the Akumina Framework to work on a site.
+
+## Walkthrough
+
+### Finding the Deployed Masterpage
+<insert image of file location here>
+
+### Making Edits
+Edit the masterpage to add elements to the site that you want to appear universally across your site. Common examples of masterpage additions are:
+* Embedding an image within the markup to act as a site logo
+* Adding markup to create customized headers and footers on the page
+* Adding wrapping the page in markup that allows styling of the page
+* Embedding widget snippets within the page. A Quicklinks widget for the main menu is very common.
+
+In this example we will just add the ```<h1 class="my-custom-h1">This is My Custom Masterpage!</h1>``` header to our site.
+```html
+<div id="s4-workspace">
+            <div id="s4-bodyContainer">
+                <div class="ak-page-outer">
+		<h1 class="my-custom-h1">This is My Custom Masterpage!</h1>
+                    <div class="ak-page-container">
+                        <div class="ak-page-wrapper">
+                            <!--CS: Start PlaceHolderMain Snippet-->
+                            <!--SPM:<%@Register Tagprefix="SharePoint" Namespace="Microsoft.SharePoint.WebControls" Assembly="Microsoft.SharePoint, Version=16.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c"%>-->
+                            <!--MS:<SharePoint:AjaxDelta ID="DeltaPlaceHolderMain" IsMainContent="true" runat="server">-->
+                                <!--MS:<asp:ContentPlaceHolder ID="PlaceHolderMain" runat="server">-->
+                                <!--ME:</asp:ContentPlaceHolder>-->
+                            <!--ME:</SharePoint:AjaxDelta>-->
+                            <!--CE: End PlaceHolderMain Snippet-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+```
+### Uploading in Design Manager
+
+### Setting the Masterpage
