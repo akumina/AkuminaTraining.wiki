@@ -23,7 +23,7 @@
 * [What's in the Core Site?](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
 * [Troubleshooting in the Core Site](https://todo)
 * [Building your first widget](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Development:-Building-your-First-Widget)
-* [Building a Custom Masterpage](https://todo)
+* [Building a Custom Masterpage](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Creating-a-Custom-Masterpage)
 * [Building a Page Layout](https://todo)
 * [Applying Custom Styles](https://todo)
 
