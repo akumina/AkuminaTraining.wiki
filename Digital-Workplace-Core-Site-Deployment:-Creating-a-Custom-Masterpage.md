@@ -30,6 +30,7 @@ Internet Explorer requires the following ```<meta>``` tags between the ```<head>
 ## Walkthrough
 
 ### Finding the Deployed Masterpage
+The Digital Workplace Core Site deploys a masterpage named **empty.html**. You can locate it within the DigitalWorkplaceCore folder inside of the site's **Master Page Gallery**. The Master Page Gallery can be navigated to by clicking on the gear in the SharePoint ribbon, selecting **Site Settings** from the dropdown, and clicking the **Master pages and page layouts** link in the **Site Settings** page.
 <insert image of file location here>
 
 ### Making Edits
@@ -78,5 +79,10 @@ and the **Associated File** checkbox is selected.
 Click **Save**.
 
 ### Verifying your Masterpage is compliant
+Custom masterpages should be verified in the Design Manager before being set as the site Masterpage. Navigate to the Design Manager by clicking the gear in the SharePoint ribbon and selecting **Design Manager** from the Dropdown Menu. In the left column of the Design Manager, select **4. Edit Master Pages**. You will see your custom masterpage and its status in the window.
+<insert image here>
+
+You can preview you master page by selecting its name. If your Masterpage's status is **Warnings and Errors** you can see which line is breaking your Masterpage by selecting its name.
 
 ### Setting the Masterpage
+Once your
