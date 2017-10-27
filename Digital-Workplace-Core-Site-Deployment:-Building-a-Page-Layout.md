@@ -14,7 +14,7 @@ The page layout can be found in the **Master Page Gallery**, which can be naviga
 <insert image here>
 
 ### Editing the Page Layout
-Download the **.html** file. Make edits within a text editor. When uploading the updated file back to the **Master Page Gallery** ensure **Html Page Layout** is set for the Content Type and **Associated File** is checked.
+Within the **Master Page Gallery**, download the **.html** file. Make edits within a text editor. When uploading the updated file back to the **Master Page Gallery** ensure **Html Page Layout** is set for the Content Type and **Associated File** is checked.
 <insert image here>
 
 ### Verifying the Page Layout is compliant
@@ -22,3 +22,12 @@ Custom page layouts should be verified in the **Design Manager** before being se
 <insert image here>
 
 The page layout can be previewed by selecting its name. If the Page Layout's status is Warnings and Errors the line that is breaking the layout can be viewed by selecting its name.
+
+### Publishing the Page Layout
+Within the **Master Page Gallery**, click the down error next to the **.html** file and select **Publish a Major Version**. This has to be done after the initial creation of the page layout as well as after any edits.
+
+### Setting a Page to use the Page Layout.
+Navigate to the page in question. Edit the page. In the top ribbon, select the **Page** tab. Click the **Page Layout** button. Select the custom page layout just created. 
+<insert image here>
+
+Check in the page and publish.
