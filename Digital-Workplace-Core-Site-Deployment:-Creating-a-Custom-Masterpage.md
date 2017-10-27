@@ -60,6 +60,23 @@ In this example we will just add the ```<h1 class="my-custom-h1">This is My Cust
             </div>
         </div>
 ```
-### Uploading in Design Manager
+
+After edits are made, save your file as **my-custom.html**
+
+### Uploading your Masterpage
+Navigate back to the DigitalWorkplaceCore Folder of the Masterpage gallery. Click **Files** on the top ribbon, then click **Upload Document**.
+<insert image here>
+
+In the following popup, select the **my-custom.html** file from your local storage. Click **OK**.
+
+On the following popup, ensure your Content Type is **Html Master Page**
+<insert image here>
+
+and the **Associated File** checkbox is selected.
+<insert image here>
+
+Click **Save**.
+
+### Verifying your Masterpage is compliant
 
 ### Setting the Masterpage
