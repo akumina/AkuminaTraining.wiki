@@ -50,7 +50,7 @@ Within the Dashboard Page, the Page Builder Interface has been added to enable e
 ### Widget Store
 Within the Widget Manager, the Widget Store has been added. The Widget Store enables developers to Share **Custom Widget Definitions** and **Widget Instances** across different AppManager instances.
 ![Widget Store](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/widget_store.png)
-For more information see [Widget Store Article](to do link)
+For more information see [Widget Store Article](https://github.com/akumina/AkuminaTraining/wiki/Widget-Store)
 
 ### AutoTranslate for Multilingual
 TBD upon completion of Learning Center Article
