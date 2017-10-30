@@ -1,6 +1,6 @@
 # Akumina Advanced Developer Training
 
-Welcome to the Akumina Advanced Developer Training.  The agenda below has many topic items linked to supporting documentation and/or videos. Links marked with an * navigate out of the wiki to the [Akumina Learning Center](http://akumina.com/learning-center/) which contains administrative and business user documentation.  
+The agenda below has many topic items linked to supporting documentation and/or videos. Links marked with an * navigate out of the wiki to the [Akumina Learning Center](http://akumina.com/learning-center/) which contains administrative and business user documentation.  
 
 To access all of the developer wiki pages directly, you can expand the "Pages" listing in the right hand column.
 
