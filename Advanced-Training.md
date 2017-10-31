@@ -25,6 +25,8 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Building a Custom Masterpage](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Creating-a-Custom-Masterpage)
     * [Building a Page Layout](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Building-a-Page-Layout)
     * [Applying Custom Styles](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Adding-Custom-Styles)
+* Content Management
+    * [Creating a content app](http://akumina.com/learning-center/default.html#!Documents/creatingmodifyingcontentapps.htm)
 
 
 
