@@ -20,7 +20,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 ### Session 2
 * Digital Workplace Core
     * [What's in the Core Site?](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
-    * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Troubleshooting)
+    * [Troubleshooting in the Core Site](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Troubleshooting)
     * [Building your first widget](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Development:-Building-your-First-Widget)
     * [Building a Custom Masterpage](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Creating-a-Custom-Masterpage)
     * [Building a Page Layout](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Deployment:-Building-a-Page-Layout)
