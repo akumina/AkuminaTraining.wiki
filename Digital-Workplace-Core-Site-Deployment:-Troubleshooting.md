@@ -11,7 +11,7 @@ If Azure AD is enabled, the Azure AD Settings will also need to be verified. Nav
 ![aad](https://akumina.azureedge.net/wiki/training/images/core%20site/troubleshooting_aad.png)
 
 ### InterchangeURL and InterchangeQueryKey
-After initial deployment, your **InterchangeURL** and **InterchangeQueryKey** fields are stored within the digitalworkplace.custom.js. Within the front end site, navigate to **/Style Library/DigitalWorkplace/JS** and download the **digitalworkplace.custom.js** file. Verify that the InterchangeURL and InterchangeQueryKey are correct. They will be within the **LoaderConfiguration.Custom** object.
+After initial deployment, your **InterchangeURL** and **InterchangeQueryKey** fields are stored within the digitalworkplace.custom.js (REMINDER: The InterchangeQueryKey MUST match the BackgroundProcessorKey value in the interchange.settings.config). Within the front end site, navigate to **/Style Library/DigitalWorkplace/JS** and download the **digitalworkplace.custom.js** file. Verify that the InterchangeURL and InterchangeQueryKey are correct. They will be within the **LoaderConfiguration.Custom** object.
 ![digitalworkplace custom js](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/interchangeurl_edit.png)
 
 If changes have to be made to these settings, ensure that the updated **digitalworkplace.custom.js** uploaded, checked in, and published within **/Style Library/DigitalWorkplace/JS**.
