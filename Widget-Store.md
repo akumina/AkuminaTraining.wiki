@@ -20,7 +20,8 @@ For the sake of example, we will export the custom **HelloWorldWidget** defined 
 
 ### Properties specific for Export
 Within the **Edit Widget** view the **WidgetJS** and **WidgetCSS** classes will be found at the bottom of the view. These currently require JSON objects detailing the **Name** and **WidgetFileUrl** of associated javscript and css files.
-<insert image of widget manager>
+![widget export properties](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/export_properties.png)
+
 #### WidgetJS
 [{ "Name": "HelloWorldJS", "WidgetFileUrl": "/Style%20Library/DigitalWorkPlace/JS/widgets/HelloWorldWidget.js"}]
 #### WidgetCSS
@@ -30,7 +31,7 @@ Within the **Edit Widget** view the **WidgetJS** and **WidgetCSS** classes will 
 When a Widget is exported all of its instances are are encoded in the Widget Instances JSON attached to the package. However, the Widget Export feature also supports exporting a widget with a subset of the Widget Instances. To do so, follow the steps below.
 1. Go through steps 1-5 of the **How to Export** section.
 2. In the Manage Widgets window, find HelloWorld and click its **View Instances** button. Click **+ Export Selected Widget Instances**. A zip file will be downloaded.
-<insert image here>
+![export selected instances](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/export_selected_instances.png)
 
 ## Importing a Widget
 In this example we will import the Widget exported in the previous section.
