@@ -7,7 +7,16 @@ The Widget Store allows developers to export and import widgets within AppManage
 * CSS associated with the Widget
 
 ## Exporting a Widget
-For the sake of example, we will export the custom **HelloWorldWidget** defined in this [article](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget). If you have not created this widget within your AppManager you may use any of the Out of the Box widgets.
+For the sake of example, we will export the custom **HelloWorldWidget** defined in this [article](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget). The same process also works with any widget defined within the Widget Manager
+
+### How to Export
+1. Copy the (Widget Definition)[https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget#widget-definition] from your digitalworkplace.custom.js into a new file within a text editor. Save this file as **HelloWorldWidget.js**.
+2. Upload **HelloWorldWidget.js**to the **/Style Library/DigitalWorkPlace/JS/widgets/** directory.
+3. Create a new file within a text editor. Save this file as **HelloWorldWidget.css**.
+4. Upload **HelloWorldWidget.css** to the **/Style Library/DigitalWorkPlace/CSS/** directory.
+5. In the Management Apps tab of AppManager, click on the Widget Manager. In the Manage Widgets window, find **HelloWorld** and click the **Edit** button. Ensure the WidgetJS and WidgetCSS fields have the values defined in the **Properties specific for Export** section. Click **Export Widget**.
+6. In the following **Export Widget** Pop Up, click **Download**. A zip file will be downloaded.
+
 
 ### Properties specific for Export
 Within the **Edit Widget** view the **WidgetJS** and **WidgetCSS** classes will be found at the bottom of the view. These currently require JSON objects detailing the **Name** and **WidgetFileUrl** of associated javscript and css files.
