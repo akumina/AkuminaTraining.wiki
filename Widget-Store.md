@@ -10,9 +10,10 @@ With the arrival of AppManager 4.0.0.0 features to allow developers to share wid
 This is a simple process.
 1. In the Management Apps tab of AppManager, click on the Widget Manager. In the Manage Widgets window, click **Widget Store**.
 2. Find the Widget you want to add to your site. Click **Install**.
-3. Navigate back to the Manage Widgets window. Your Widget will be installed there.
 
 ![Widget Store](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/widget_store.png)
+
+3. Navigate back to the Manage Widgets window. Your Widget will be installed there.
 
 ## Exporting a Widget
 For the sake of example, we will export the custom **HelloWorldWidget** defined in this [article](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget). The same process also works with any widget defined within the Widget Manager
