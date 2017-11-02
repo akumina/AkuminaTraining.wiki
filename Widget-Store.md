@@ -1,10 +1,18 @@
 ## Overview
-The Widget Store allows developers to export and import widgets within AppManager. When exporting a widget, a Widget Package **.zip** file is created. This file can be imported to the Widget Store on any AppManager with version 4.0.0.0 or higher and contains the following information about a widget.
+With the arrival of AppManager 4.0.0.0 features to allow developers to share widgets across different Site Collections are now available. The **Widget Store** is a portal on the AppManager that allows Akumina and Partners to make available new widgets for use on sites using the Akumina Framework. The **Widget Import-Export** Feature allows developers to export and import widgets within AppManager. When exporting a widget, a Widget Package **.zip** file is created. This file can be imported to the Widget Store on any AppManager with version 4.0.0.0 or higher and contains the following information about a widget.
 * Widget Definition Properties (defined as json)
 * Widget Instances built with the Widget Definition (defined as json)
 * Widget Definition javascript
 * All Views associated with the Widget
 * CSS associated with the Widget
+
+## Installing a Widget from the Widget Store
+This is a simple process.
+1. In the Management Apps tab of AppManager, click on the Widget Manager. In the Manage Widgets window, click **Widget Store**.
+2. Find the Widget you want to add to your site. Click **Install**.
+3. Navigate back to the Manage Widgets window. Your Widget will be installed there.
+
+![Widget Store](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/widget_store.png)
 
 ## Exporting a Widget
 For the sake of example, we will export the custom **HelloWorldWidget** defined in this [article](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget). The same process also works with any widget defined within the Widget Manager
