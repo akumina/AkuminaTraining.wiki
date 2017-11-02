@@ -27,6 +27,13 @@ There are several use cases where a developer would want to use this function, f
 
 Our example follows the second use case, as we will be using the browser language setting in place of the user selected one.
 
+# View Out of the Box Steps
+The Out of the Box Steps within the Page Life Cycle are stored as **CONSTANTS** within the **ConfigurationContext** object. Open a developer console within your browser on a site with the Akumina Framework enabled and type the line below
+```javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS
+```
+A JSON object will be returned. Expand it and you can investigate the status of each out of the box step. If the CONSTANT is **true**, the step is enabled. Else the step is disabled.
+
 # Removing a step
 Turning off an existing step requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in the namespace **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** by setting them to **false**, example:
 
