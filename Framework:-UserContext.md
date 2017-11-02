@@ -32,22 +32,3 @@ Akumina.Digispace.UserContext.OurProperty = customProperty;
 //Display in console
 console.log(Akumina.Digispace.UserContext.OurProperty);
 ```
-
-## Out-Of-The-Box Properties
-The UserContext object comes with multiple out-of-the-box properties, we list them below.
-* userSharePointGroups
-* userGroups
-* userProperties
-* Department
-* AdditionalDepartments
-* DisplayName
-* City
-* JobTitle
-* State
-* PostalCode
-* GraphUserId
-* LoginName
-* Photo
-* IsExternal
-* CanEditPage
-* IsLiveMode
