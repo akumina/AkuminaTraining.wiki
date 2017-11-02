@@ -27,6 +27,12 @@ Within the **Edit Widget** view the **WidgetJS** and **WidgetCSS** classes will 
 [{ "Name": "HelloWorldCSS", "WidgetFileUrl": "/Style%20Library/DigitalWorkPlace/CSS/HelloWorldWidget.css"}]
 
 ### Exporting Specific Widget Instances
-In the case that you do not want to 
+When a Widget is exported all of its instances are are encoded in the Widget Instances JSON attached to the package. However, the Widget Export feature also supports exporting a widget with a subset of the Widget Instances. To do so, follow the steps below.
+1. Go through steps 1-5 of the **How to Export** section.
+2. In the Manage Widgets window, find HelloWorld and click its **View Instances** button. Click **+ Export Selected Widget Instances**. A zip file will be downloaded.
+<insert image here>
 
 ## Importing a Widget
+In this example we will import the Widget exported in the previous section.
+
+### How to Import
