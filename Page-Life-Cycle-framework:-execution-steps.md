@@ -35,32 +35,9 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS
 A JSON object will be returned. Expand it and you can investigate the status of each out of the box step. If the CONSTANT is **true**, the step is enabled. Else the step is disabled.
 
 # Removing a step
-Turning off an existing step requires a developer to create a **LoaderConfiguration.Custom** object. In this object's **Init** method, we can turn off loader steps via the properties in the namespace **Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** by setting them to **false**, example:
+Out of the Box Page Life Cycle Steps can be controlled via entries in the DigispaceConfigurationIDS_AK list. In this example, we will deactivate the **LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** step by adding an entry to the **DigispaceConfigurationIDS_AK** list as shown below:
+<insert image here>
 
-> Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
-
-In the example below, we prevent the VALIDATEINTERCHANGEKEY and LOADUSERLANGSETTINGS steps from running, with the intention of replacing the language setting with our own custom step (in the next example).
-
-    if ((typeof LoaderConfiguration.Custom) === 'undefined') {
-	
-      //Add shipped steps to loader
-	
-      LoaderConfiguration.Custom = {
-        Init: function (config) {
-	
-          //turn off additional 
-          //hit to validate query
-          //string end point
-          Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
-	
-          //turning off load user
-          //language settings based
-          //on user selector
-          Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
-	
-          }
-        }
-    }
 
 # Add custom steps
 To add a custom steps, we create an object in the AdditionalSteps namespace.
