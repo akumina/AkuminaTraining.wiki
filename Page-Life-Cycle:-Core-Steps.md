@@ -6,9 +6,15 @@ The following document is a list of step CONSTANTS, their associated names, and 
 Steps are listed by their CONSTANT
 
 ## LOADER_STEPS_ENABLE_AUTOCLEAR
+### Name
+Auto Clear Local Cache
+### Description
+Enables Automated Cache Clear
 
 ## LOADER_STEPS_ENABLE_AUTOLOGINTOAPPMANAGER
+### Name
 
+### Description
 ## LOADER_STEPS_ENABLE_DEBUGINFO
 
 ## LOADER_STEPS_ENABLE_DETECTMULTIPLEVISIBLELANGS
