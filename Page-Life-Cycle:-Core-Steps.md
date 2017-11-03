@@ -1,175 +1,82 @@
-## Applies to
-Akumina Foundation 3.3.0.0 and later
+# Overview
+The following document is a list of step CONSTANTS, their associated names, and brief descriptions. Step CONSTANTS and their activation statuses can be viewed by entering the following line into your Console.
+> Akumina.Digispace.ConfigurationContext.CONSTANTS
 
-## Overview
-The Akumina Framework has the following steps built into its core. The core step names are listed in order of execution.
+# Steps
+LOADER_STEPS_ENABLE_AUTOCLEAR
 
-## Auto Clear Local Cache
-Clears the local cache while saving the current site id and site url.
+LOADER_STEPS_ENABLE_AUTOLOGINTOAPPMANAGER
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_DEBUGINFO
 
-## Display Loader
-Checks if there are any cached steps. If not, displays the loader icon.
+LOADER_STEPS_ENABLE_DETECTMULTIPLEVISIBLELANGS
 
-**Events fired:**
-* /loader/showloading/
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_DISPLAYLOADER
 
-## Fetching Digispace Configuration
-Loads the Digispace Configuration values from the DigispaceConfigurationIDS_AK list into the current Akumina.Digispace.ConfigurationContext object. 
+LOADER_STEPS_ENABLE_DISPLAYSHAREPOINTBAR
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_DISPLAYSITELOGO
 
-## Fetching Async Lists
-Initiates several asynchronous steps
-### GetWidgetTypes
-Returns the Widget types registered in Widgets_AK
-### GetWidgetInstances
-Returns the Widget Instances from WidgetProperties_AK
-### GetActiveLanguages
-Retrieves Languages that are enabled on the site
-### SetInterchangeLoginURL
-Sets Interchange Login URL
+LOADER_STEPS_ENABLE_EVENTSUBSCRIPTION
 
+LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
 
-## Detect Multiple SiteVisible Languages
-Determines whether or not the site has Multilingual enabled and sets a flag within the Akumina.Digispace.ConfigurationContext object accordingly
+LOADER_STEPS_ENABLE_FETCHLANGUAGENEUTRALLISTS
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_FETCHLANGUAGES
 
-## Load User Language Settings
-Determines the language to be used on the site from the UserContext. Loads the language specific script.
+LOADER_STEPS_ENABLE_FETCHPAGEPERMISSIONS
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_FETCHSPGROUPS
 
-## Getting Additional Markup template
-Loads AdditionalMasterMarkup.html and appends it to the page.
+LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_FETCHWORKSPACECONTEXT
 
-## Event Subscription
-The /genericlistcontrol/loaded/ event is subscribed and will render widgets on the dashboard when fired.
+LOADER_STEPS_ENABLE_GETADDITIONALMARKUP
 
-**Events fired:**
-* /loader/eventsubscription/
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_GETFOOTERMARKUP
 
-## Set Site Theme
-Appends the selected theme css to the page.
+LOADER_STEPS_ENABLE_GETGRAPHTOKEN
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL
 
-## Validating Interchange Query Key
-Validates the Interchange Query Key.
+LOADER_STEPS_ENABLE_GETLOADINGTEMPLATE
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_GETWIDGETJS
 
-## Get Loading Template
-Retrieves Loading.html and saves it within the Akumina.Digispace.ConfigurationContext object
+LOADER_STEPS_ENABLE_INDEXPAGEDATA
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_INITRAIL
 
-## Index Page Data
-Reindexes the PageData_AK list
+LOADER_STEPS_ENABLE_INITSEARCHFIELDS
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_INITSEARCHPAGE
 
-## Getting Interchange LoginURL
-Retrieves the Interchange Login URL and sets it to the cache.
+LOADER_STEPS_ENABLE_INITSNIPPETS
 
-**Events fired**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_INITWIDGETS
 
-## Getting Graph Token
-If Azure AD is enabled, the Graph Token is retrieved.
+LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS
 
-## Fetching User Properties
-If Azure AD is enabled, fetch user properties. Else, just fetch the page level permissions
+LOADER_STEPS_ENABLE_LOADWIDGETSINSTANCES
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_LOADWIDGETSTYPES
 
-## Fetching Page Permissions
-If the Fetch Page Permissions flag is enabled in the Configuration Context, page level permissions are set within the User Context.
+LOADER_STEPS_ENABLE_PROVISIONDASHBOARD
 
-**Events fired**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_REFRESHAKTOKEN
 
-## Prepare Widgets List
-Retrieves Widget Instances associated with the site language.
+LOADER_STEPS_ENABLE_RESUMEMAINWINDOWLOADER
 
-**Events fired**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_SETDEPARTMENTSITECOLOR
 
-## Initialize Widgets
-Initializes widget instances on the page.
+LOADER_STEPS_ENABLE_SETSITETHEME
 
-**Events fired:**
-* /loader/onexecuted/
+LOADER_STEPS_ENABLE_TRAYMENU
 
-## Initialize Generic Controls
-Calls init functions for OOB widgets
+LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY
 
-**Events fired:**
-* /loader/onexecuted/
-
-## Load Dashboard Widgets
-Loads Dashboard Widgets from DashboardWidgets_AK and initializes them
-
-**Events fired:**
-* /loader/onexecuted/
-
-## Display Sharepoint Bar
-Displays or Hides SharePoint Bar depending on a flag
- 
-**Events fired:**
-* /loader/handlesharepointbar/
-* /loader/onexecuted/
-
-## Debug Info
-Binds the Debug window to ctrl+up and the Widget Manager to ctrl+down
-
-**Events fired:**
-* /loader/onexecuted/
-
-## Init Tray
-Initializes Akumina Editing buttons in the bottom left corner
-
-**Events fired:**
-* /loader/onexecuted/
-
-## Resume Main Window Loader
-Calls Main Window Loader to resume progress if all iframe loaders are finished.
-
-**Events fired:**
-* /loader/onexecuted/
-
-## Auth Set Akumina Logo
-While on the AuthServicePage, this step sets the logo
-
-**Events fired:**
-* /loader/onexecuted/
-
-## References
-To learn how to customize the Page Life Cycle using the Akumina Framework see the following articles:
-* [Appending Additional Markup](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Appending-Additional-Markup)
-* [Adding Custom Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
-* [Execution Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
-* [Accessing UserContext](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-UserContext)
-* [Hello World Step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Hello-World-Step)
-* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
-* [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)
-* [Akumina Foundation Shipped Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Akumina-Foundation-Shipped-Site-Steps)
+LOADER_STEPS_ENABLE_VALIDATEWORKSPACECONFIG
