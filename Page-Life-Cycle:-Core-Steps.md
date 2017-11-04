@@ -3,7 +3,7 @@ The following document is a list of step CONSTANTS, their associated names, and 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS
 
 # Steps
-Steps are listed by their CONSTANT
+Steps are listed by their CONSTANT. Step **Names** are relevant when adding additional steps.
 
 ## LOADER_STEPS_ENABLE_AUTOCLEAR
 ### Name
@@ -13,14 +13,23 @@ Enables Automated Cache Clear
 
 ## LOADER_STEPS_ENABLE_AUTOLOGINTOAPPMANAGER
 ### Name
-
+Auto Login to AppManager
 ### Description
-## LOADER_STEPS_ENABLE_DEBUGINFO
 
+## LOADER_STEPS_ENABLE_DEBUGINFO
+### Name
+Debug Info
+### Description
+Enables Debug Window and binds keys accordingly to it.
 ## LOADER_STEPS_ENABLE_DETECTMULTIPLEVISIBLELANGS
+### Name
+Detect Multiple SiteVisible Languages
+### Description
+Detect if Mulitlingual is enabled on the site
 
 ## LOADER_STEPS_ENABLE_DISPLAYLOADER
 ### Name
+Display Loader
 ### Description
 Displays Loading symbol for the Page life cycle load
 
