@@ -3,7 +3,7 @@ The following document is a list of step CONSTANTS, their associated names, and 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS
 
 # Steps
-Steps are listed by their CONSTANT. Step **Names** are relevant when adding additional steps.
+Steps are listed by their CONSTANT. Step **Names** are relevant when [adding additional steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps).
 
 ## LOADER_STEPS_ENABLE_AUTOCLEAR
 ### Name
