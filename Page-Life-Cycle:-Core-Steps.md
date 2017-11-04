@@ -15,12 +15,14 @@ Enables Automated Cache Clear
 ### Name
 Auto Login to AppManager
 ### Description
+Automatically logs into AppManager in the background
 
 ## LOADER_STEPS_ENABLE_DEBUGINFO
 ### Name
 Debug Info
 ### Description
 Enables Debug Window and binds keys accordingly to it.
+
 ## LOADER_STEPS_ENABLE_DETECTMULTIPLEVISIBLELANGS
 ### Name
 Detect Multiple SiteVisible Languages
@@ -35,35 +37,37 @@ Displays Loading symbol for the Page life cycle load
 
 ## LOADER_STEPS_ENABLE_DISPLAYSHAREPOINTBAR
 ### Name
+Display Sharepoint Bar
 ### Description
-Enables ability to toggle SharePoint Bar
+Enables ability to toggle SharePoint Bar via a rail app
 
 ## LOADER_STEPS_ENABLE_DISPLAYSITELOGO
 ### Name
+Display Site Logo
 ### Description
 Displays Site Logo from configuration settings
 
 ## LOADER_STEPS_ENABLE_EVENTSUBSCRIPTION
 ### Name
-
+Event Subscription
 ### Description
 Registers functions to events.
 
 ## LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT
 ### Name
-
+Fetching Digispace Configuration
 ### Description
 Fetches data for Configuration Context from AppManager endpoint
 
 ## LOADER_STEPS_ENABLE_FETCHLANGUAGENEUTRALLISTS
 ### Name
-
+Get Extra LanguageNeutral Lists
 ### Description
 Retrieves Language Neutral lists from Configuration settings
 
 ## LOADER_STEPS_ENABLE_FETCHLANGUAGES
 ### Name
-
+Fetching Async Lists
 ### Description
 Retrieves available languages from Configuration settings
 
@@ -82,47 +86,70 @@ Retrieves available languages from Configuration settings
 Retrieves User Properties from App Manager Endpoint and initializes UserContext
 
 ## LOADER_STEPS_ENABLE_FETCHWORKSPACECONTEXT
+### Name
+_Not in page life cycle_
+### Description
+Workspace Context Functionality. Referenced within Workspaces.
 
 ## LOADER_STEPS_ENABLE_GETADDITIONALMARKUP
 ### Name
-
+Getting Async HTML
 ### Description
-Appends Widget Markup to the footer div.
+Appends addtional Markup to Masterpage.
 
 ## LOADER_STEPS_ENABLE_GETFOOTERMARKUP
 ### Name
-
+Getting Footer Markup template
 ### Description
 Appends Footer Markup to the page.
 
 ## LOADER_STEPS_ENABLE_GETGRAPHTOKEN
 ### Name
-
+_Not in page life cycle_
 ### Description
-Retrieves Graph Token from Configuration Settings
+Deprecated. Graph token fetched via **Fetch User Properties**
 
 ## LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL
 ### Name
-
+_Not in page life cycle_
 ### Description
-Retrieves InterchangeLoginURL from digitalworkplace.custom.js
+Deprecated. Interchange Login Url set in digitalworkplace.custom.js
 
 ## LOADER_STEPS_ENABLE_GETLOADINGTEMPLATE
+### Name
+Set Loading Template
+### Description
+Sets Loading markup for widgets
 
 ## LOADER_STEPS_ENABLE_GETWIDGETJS
+### Name
+_Not in page life cycle_
+### Description
+Gets widget javascript files from Widget Cache. Reference in GetWidgetInstances step
 
 ## LOADER_STEPS_ENABLE_INDEXPAGEDATA
 ### Name
 Index Page Data
+### Description
+Indexes PageData_AK list
 
 ## LOADER_STEPS_ENABLE_INITRAIL
+### Name
+_Not in page life cycle_
+### Description
+Deprecated
 
 ## LOADER_STEPS_ENABLE_INITSEARCHFIELDS
 ### Name
 
-### Desc
+### Description
+Initializes search on the search box in the masterpage
 
 ## LOADER_STEPS_ENABLE_INITSEARCHPAGE
+### Name
+Initialize Search Fields
+### Description
+Initializes Search.aspx page
 
 ## LOADER_STEPS_ENABLE_INITSNIPPETS
 ### Name
@@ -132,25 +159,25 @@ Index Page Data
 
 ## LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS
 ### Name
-
+Load Dashboard Widgets
 ### Description
-Loads Dashboard Widgets
+Loads Dashboard Widgets from the Dashboard List
 
 ## LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS
 ### Name 
-
+Load User Language Settings
 ### Description
 Loads User Language Settings from UserContext and determines Multilingual content.
 
 ## LOADER_STEPS_ENABLE_LOADWIDGETSINSTANCES
 ### Name
-
+Fetching Async Lists
 ### Description
 Loads Widget Instances from AppManager endpoint.
 
 ## LOADER_STEPS_ENABLE_LOADWIDGETSTYPES
 ### Name
-
+Fetching Async Lists
 ### Description
 Loads Widget Definitions
 
