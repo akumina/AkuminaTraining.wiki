@@ -145,15 +145,15 @@ Deprecated
 
 ## LOADER_STEPS_ENABLE_INITSEARCHFIELDS
 ### Name
-_Not a step_
+Initialize Search Fields
 ### Description
-Initializes search capabilities. Referenced within **Initialize Search Page**
+Initializes search box in Digital Workplace Foundation site masterpage.
 
 ## LOADER_STEPS_ENABLE_INITSEARCHPAGE
 ### Name
 Initialize Search Page
 ### Description
-Initializes search capabilties.
+Initializes Search.aspx page
 
 ## LOADER_STEPS_ENABLE_INITSNIPPETS
 ### Name
