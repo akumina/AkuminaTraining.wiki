@@ -73,11 +73,13 @@ Retrieves available languages from Configuration settings
 
 ## LOADER_STEPS_ENABLE_FETCHPAGEPERMISSIONS
 ### Name
-
+Fetching Page Permissions
 ### Description
-
+Retrieves Page Level permissions for the logged in user
 
 ## LOADER_STEPS_ENABLE_FETCHSPGROUPS
+### Name
+_Not in page life cycle_
 
 ## LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES
 ### Name
@@ -105,9 +107,9 @@ Appends Footer Markup to the page.
 
 ## LOADER_STEPS_ENABLE_GETGRAPHTOKEN
 ### Name
-_Not in page life cycle_
+Getting Graph Token
 ### Description
-Deprecated. Graph token fetched via **Fetch User Properties**
+Retrieves Graph Token
 
 ## LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL
 ### Name
