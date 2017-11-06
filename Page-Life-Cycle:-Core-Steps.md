@@ -3,7 +3,7 @@ The following document is a list of step CONSTANTS, their associated names, and 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS
 
 # Steps
-Steps are listed by their CONSTANT. Step **Names** are relevant when [adding additional steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps).
+Steps are listed by their CONSTANT. Step **Names** are relevant when [adding additional steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps). Some CONSTANTS are not explicit steps within the page life cycle but enable a feature within a step, the are listed as _Not a step_ and custom steps cannot be added after them. If any Out of the Box steps are not needed for your development scenario, you can [deactivate them](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps#removing-a-step) to [increase performance](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations).
 
 ## LOADER_STEPS_ENABLE_AUTOCLEAR
 ### Name
@@ -79,17 +79,19 @@ Retrieves Page Level permissions for the logged in user
 
 ## LOADER_STEPS_ENABLE_FETCHSPGROUPS
 ### Name
-_Not in page life cycle_
+_Not a step_
+### Description
+Enables loading of SharePoint Groups into the User Context.
 
 ## LOADER_STEPS_ENABLE_FETCHUSERPROPERTIES
 ### Name
-
+Fetching Async Lists
 ### Description
 Retrieves User Properties from App Manager Endpoint and initializes UserContext
 
 ## LOADER_STEPS_ENABLE_FETCHWORKSPACECONTEXT
 ### Name
-_Not in page life cycle_
+_Not a step_
 ### Description
 Workspace Context Functionality. Referenced within Workspaces.
 
@@ -113,7 +115,7 @@ Retrieves Graph Token
 
 ## LOADER_STEPS_ENABLE_GETINTERCHANGELOGINURL
 ### Name
-_Not in page life cycle_
+_Not a step_
 ### Description
 Deprecated. Interchange Login Url set in digitalworkplace.custom.js
 
@@ -125,7 +127,7 @@ Sets Loading markup for widgets
 
 ## LOADER_STEPS_ENABLE_GETWIDGETJS
 ### Name
-_Not in page life cycle_
+_Not a step_
 ### Description
 Gets widget javascript files from Widget Cache. Reference in GetWidgetInstances step
 
@@ -137,27 +139,33 @@ Indexes PageData_AK list
 
 ## LOADER_STEPS_ENABLE_INITRAIL
 ### Name
-_Not in page life cycle_
+_Not a step_
 ### Description
 Deprecated
 
 ## LOADER_STEPS_ENABLE_INITSEARCHFIELDS
 ### Name
-
+_Not a step_
 ### Description
-Initializes search on the search box in the masterpage
+Initializes search capabilities. Referenced within **Initialize Search Page**
 
 ## LOADER_STEPS_ENABLE_INITSEARCHPAGE
 ### Name
-Initialize Search Fields
+Initialize Search Page
 ### Description
-Initializes Search.aspx page
+Initializes search capabilties.
 
 ## LOADER_STEPS_ENABLE_INITSNIPPETS
 ### Name
-
+Initialize Generic Controls
 ### Description
+Initializes all OOB Widget Types
+
 ## LOADER_STEPS_ENABLE_INITWIDGETS
+### Name
+Initialize Widgets
+### Description
+Initializes widget instances
 
 ## LOADER_STEPS_ENABLE_LOADDASHBOARDWIDGETS
 ### Name
@@ -184,32 +192,49 @@ Fetching Async Lists
 Loads Widget Definitions
 
 ## LOADER_STEPS_ENABLE_PROVISIONDASHBOARD
+### Name
+Provision Dashboard Page
+### Description
+Sets up Page Manager on Dashboard Page
 
 ## LOADER_STEPS_ENABLE_REFRESHAKTOKEN
+### Name
+Refresh AKToken
+### Description
+Resets AKToken within the Cache
 
 ## LOADER_STEPS_ENABLE_RESUMEMAINWINDOWLOADER
+### Name
+_Not a Step_
+###
+Deprecated. Loads iFrames.
 
 ## LOADER_STEPS_ENABLE_SETDEPARTMENTSITECOLOR
 ### Name
-
+Set Department Site Color
 ### Description
 Sets department site color from site properties
 
 ## LOADER_STEPS_ENABLE_SETSITETHEME
 ### Name
+Set Site Theme
 ### Description
 Sets Site Theme from Configuration settings
 
 ## LOADER_STEPS_ENABLE_TRAYMENU
 ### Name
+Init Tray
 ### Description
 Enables Akumina flywheel found in the bottom left of the browser.
 
 ## LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY
 ### Name
 Validating Interchange Query Key
-
 ### Description
 This step is deprecated as of 4.0.0.0
 
 ## LOADER_STEPS_ENABLE_VALIDATEWORKSPACECONFIG
+### Name
+Validate Workspaces Extensions
+### Description
+Checks to see if Workspaces Feature is enabled.
