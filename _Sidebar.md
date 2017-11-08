@@ -15,7 +15,7 @@
 * [Building A Custom Widget: Angular Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Angular-Stock-Ticker-Widget)
 * [Building A Custom Widget: Flickr Image Library](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
 * [Building A Custom Widget: Stock Ticker Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
-* [Building A Custom Widget: Stub Widget to query Sharepoint Data using CAML](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stub-Widget-to-query-Sharepoint-Data-using-CAML)
+* [Building A Custom Widget that Accesses a List](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
 * [Building A Custom Widget: Yammer Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Yammer-Widget)
 
 # Implementing Akumina
