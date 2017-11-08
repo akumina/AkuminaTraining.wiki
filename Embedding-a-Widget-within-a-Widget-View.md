@@ -1,0 +1,32 @@
+## Overview
+Sometimes it may be required to nest a widget inside of another widget's view. A common request for this is to place a widget inside of a popup window fired off by another widget. As of 4.0.0.0, this can be done by pasting a widget instance's **snippet** within a widget view.
+
+## Embedded Hello World Widget
+For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget) will be embedded within a Widget View.
+<insert image here>
+
+### Deployment Steps
+1. Complete the [Hello World tutorial](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget) if you have not done so already.
+2. In the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to “/DigitalWorkplace/Content/Templates/” for the folder path. Click “Choose File”, navigate to your custom template (helloWidgetInWidget.html). Click **Save**.
+3. In the Management Apps tab of AppManager, click on the Widget Manager app. Find the **HelloWorld** Widget. Click its **Edit** button.
+4. In the Edit Widget window, add the view you just created (helloWidgetInWidget.html) to the **WidgetViews** row of the Widget Definition. Click **Save**.
+5. Return to the Manage Widgets window. Find the **HelloWorld** Widget. Click its **View Instances** button. Then click on **Add New**. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click Save & Exit
+7. Copy the Widget Snippet of your newly created Widget Instance.
+8. Return to the Manage Widgets window. Click **Cache Widget Instances**.
+8. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
+9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
+10. Refresh the page. You will see your Embedded Hello World Widget.
+
+### helloWidgetInWidget.html
+```html
+<div class="interAction">
+  <h1 style="color:purple;">Hello Outside Widget!!! - This is the coolest view: {{Test}}</h1>
+  <hr>
+  <h2 style="color:purple;"> Hello Embedded Widget!!!</h2>
+  <!--Embedded Widget Snippet-->
+  <div  rel="My First HelloWorld" class="ak-widget" id="ad2f1943-f425-4ebd-bc2b-6d13e3da1dc1"></div>
+</div>
+```
+
+### Widget Manager - Widget Instance
+<insert image here>
