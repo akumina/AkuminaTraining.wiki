@@ -37,6 +37,7 @@
 * [Building A Customdataload Callback: Hello World](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Hello-World)
 * [Building a Customdataload Callback: Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Customdataload-Callback:-Overview)
 * [Building A Customdataload Callback: Third Party Data](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Customdataload-Callback:-Third-Party-Data)
+* [Changing the Loading View of a Widget](https://github.com/akumina/AkuminaTraining/wiki/Changing-the-Loading-View-for-a-Widget)
 * [Multilingual widget instances](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 * [Search: Displaying search results with the GenericSearchList widget](https://github.com/akumina/AkuminaTraining/wiki/Search:-Displaying-search-results-with-the-GenericSearchList-widget)
 * [Upgrading Widget Snippets: Overview](https://github.com/akumina/AkuminaTraining/wiki/Upgrading-Widget-Snippets:-Overview)
