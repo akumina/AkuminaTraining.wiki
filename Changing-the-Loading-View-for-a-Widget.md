@@ -38,3 +38,5 @@ In the following example we will change the Loading view for one of the Hero Ite
 </div>
 {{/if}}
 ```
+### Result
+<insert image of custom-loading>
