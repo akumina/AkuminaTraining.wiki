@@ -81,7 +81,6 @@
 * [People Sync: Creating a Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
 * [People Sync: Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
 # Deployment
-* [Akumina Foundation Launch Checklist](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Launch-Checklist)
 * [AppManager: Enabling Load Balancing](https://github.com/akumina/AkuminaTraining/wiki/AppManager:-Enabling-Load-Balancing)
 * [Deployment Manager: Overview](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
 * [Deployment Manager: Adding A Custom Site Definition](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
@@ -91,6 +90,7 @@
 * [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
 * [Deployment Manager: Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
 * [Deployment Manager: Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
+* [Performance Considerations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations)
 * [Production Settings: Disabling debug mode](https://github.com/akumina/AkuminaTraining/wiki/Production-Settings:-Disabling-debug-mode)
 # Administration
 * [Akumina Foundation Site](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
