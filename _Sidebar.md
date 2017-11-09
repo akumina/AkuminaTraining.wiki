@@ -5,6 +5,8 @@
 
 [Akumina Learning Center](http://akumina.com/learning-center/)
 
+[Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
+
 [4.0.0.0 Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Framework-4.0.0.0-Overview)
 # Custom Widgets
 * [Building a Custom Widget: Overview](https://github.com/akumina/AkuminaTraining/wiki/Building-a-Custom-Widget:-Overview)
