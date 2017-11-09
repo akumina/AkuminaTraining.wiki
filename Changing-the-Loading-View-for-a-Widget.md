@@ -1,5 +1,5 @@
 ## Overview
-As of 4.0.0.0, Out of the Box Akumina Widgets have markup designated for display while the widget is loading built into their views. The markup displayed for Loading views is contained within the ```{{#if Loading}}`` mustache icon and is can easily be customized.
+As of 4.0.0.0, Out of the Box Akumina Widgets have markup designated for display while the widget is loading built into their views. The markup displayed for Loading views is contained within the ```{{#if Loading}}``` mustache icon and is can easily be customized.
 
 ## Walkthrough
 In the following example we will change the Loading view for one of the Hero Items on the Digital Workplace Foundation site to display a custom message. The out of the box Loading view is shown below.
