@@ -20,6 +20,8 @@ In the following example we will change the Loading view for one of the Hero Ite
 
 ### CustomLoadingTargetedNews.html
 Within a view, the markup will be split between Prerender (displayed while loading) and Postrender (displayed after load). This is control via logic through the mustache ```{{#if Loading}}...{{else}}...{{/if}}``` statement. The Prerender markup is between ```{{#if Loading}}...{{else}}``` and the Postrender markup is between ```{{else}}...{{/if}}```.
+
+#### Code
 ```html
 {{#if Loading}}
 <div class="ak-hero-banner-item small-6 medium-3 large-3 columns akloading">
