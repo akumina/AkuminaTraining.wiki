@@ -94,6 +94,7 @@
 * [Akumina Multilingual vs Variations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
 * [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
 * [Caching: Modifying Widget Caching Settings](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Widget-Caching-Settings)
+* [Managing Widget Load Priority](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)
 * [Theme: Adding a New Rail Icon](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Adding-a-New-Rail-Icon)
 * [Theme: Changing the Theme of an Akumina Foundation Site](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Changing-the-Theme-of-an-Akumina-Foundation-Site)
 * [Theme: Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)
