@@ -1,4 +1,4 @@
-Use the following table to help guide your training in the Akumina Framework.
+Check out the table below for a quick way to find out how you can extend the Akumina Framework.
 
 |**Category**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
