@@ -5,6 +5,8 @@
 
 [Akumina Learning Center](http://akumina.com/learning-center/)
 
+[Akumina and SPFx](https://github.com/akumina/AkuminaTraining/wiki/Akumina-and-SPFx)
+
 [Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
 
 [4.0.0.0 Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Framework-4.0.0.0-Overview)
