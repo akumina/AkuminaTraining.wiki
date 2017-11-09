@@ -3,7 +3,7 @@ As of 4.0.0.0, Out of the Box Akumina Widgets have markup designated for display
 
 ## Walkthrough
 In the following example we will change the Loading view for one of the Hero Items on the Digital Workplace Foundation site to display a custom message. The out of the box Loading view is shown below.
-<insert image of oob-loading here>
+![OOB Loading Widget](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/loading_oob.png)
 
 ### Deployment Steps
 
@@ -39,4 +39,4 @@ In the following example we will change the Loading view for one of the Hero Ite
 {{/if}}
 ```
 ### Result
-<insert image of custom-loading>
+![Custom Loading Widget](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/loading_custom.png)
