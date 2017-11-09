@@ -28,5 +28,56 @@ For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTra
 </div>
 ```
 
+### ImportantDatesNestedWidget.html
+```html
+<div class="interAction">
+	{{#if Loading}}
+	<div class="ak-event-list ak-module">
+		<h4 class="ak-module-header">{{translate "importantdates.title"}}</h4>
+		<ul>
+			<li>
+				<span class="ak-events-date">
+				<span class="ak-events-month"></span>
+				<span class="ak-events-day"></span>
+				</span>
+				<h5 class="ak-events-title"></h5>
+				<p class="ak-events-description"></p>
+			</li>
+			<li>{{translate "importantdates.noevents"}}</li>
+		</ul>
+		<a class="ak-events-more ak-module-more-link" href="#">{{translate "importantdates.allevents"}} &rsaquo;</a>
+	</div>
+	{{else}}
+	<div class="ak-event-list ak-module">
+		<h4 class="ak-module-header">{{WebPartTitle}}</h4>
+		<ul>
+			{{#HasItems}} {{#Items}}
+			<li>
+				<span class="ak-events-date">
+			<span class="ak-events-month">{{DateMonth}}</span>
+				<span class="ak-events-day">{{DateDay}}</span>
+				</span>
+				{{#HasLink}}
+				<h5 class="ak-events-title"><a href="{{LinkSrc}}" target="{{Target}}" target="{{Target}}">{{LinkText}}</a></h5>
+				{{/HasLink}} {{^HasLink}}
+				<h5 class="ak-events-title">{{LinkText}}</h5>
+				{{/HasLink}}
+				<p class="ak-events-description">{{SubText}}</p>
+			</li>
+			{{/Items}} {{/HasItems}} {{^HasItems}}
+			<li>{{translate "importantdates.noevents"}}</li>
+			{{/HasItems}}
+		</ul>
+		{{#if showAllLink}}
+		<a class="ak-events-more ak-module-more-link" href="{{ViewAllLink}}">{{translate "importantdates.allevents"}} &rsaquo;</a>		{{/if}}
+		<div>
+			<h4 class="ak-module-header">Hello Nested Widget!</h4>
+			<div  rel="My First HelloWorld" class="ak-widget" id="ad2f1943-f425-4ebd-bc2b-6d13e3da1dc1"></div>
+		</div>
+	</div>
+	{{/if}}
+</div>
+```
+
 ### Widget Manager - Widget Instance
 <insert image here>
