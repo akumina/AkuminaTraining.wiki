@@ -2,8 +2,8 @@ Use the following table to help guide your training in the Akumina Framework.
 
 |**Category**      |**Example**     |**Description**      |
 |------------|----------------------------|------------------------------------------------------------------------|
-|AppManager SDK| You want to create a custom content app for AppManager. | Use the AppManager SDK  See: [AppManager SDK Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Starter-Content-Apps)|
 |AppManager| You want to configure the AppManager for Load Balancing. | Follow the configuration steps in [Enabling Load Balancing](https://github.com/akumina/AkuminaTraining/wiki/AppManager:-Enabling-Load-Balancing)|
+|AppManager SDK| You want to create a custom content app for AppManager. | Use the AppManager SDK  See: [AppManager SDK Starter Content Apps](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Starter-Content-Apps)|
 |Core Site| You want the Akumina Framework on your site without the Foundation site content. | Deploy the Digital Workplace Core Site [Core Site Overview](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)|
 |Deployment Manager| You want to use the Deployment Manager to deploy custom branding | Use a custom site definition to deploy to a site. See: [Deployment Manager: Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)|
 |Deployment Manager| You want to use the Deployment Manager to deploy a custom subsite | Use a custom subsite definition to deploy to a subsite. See: [Deployment Manager: Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)|
