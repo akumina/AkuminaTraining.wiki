@@ -7,7 +7,8 @@ In the following example we will change the Loading view for one of the Hero Ite
 ![OOB Loading Widget](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/loading_oob.png)
 
 ### Deployment Steps
-1. In the Management Apps tab of AppManager, click on the View Manager. Click **Add New**. In the left pane navigate to **/DigitalWorkplace/Content/Templates/GenericList** for the folder path. Click **Choose File**, navigate to your custom template (CustomLoadingTargetedNews.html). Click **Save**.
+1. Create a new file in a text editor, paste the code found in the [CustomLoadingTargetedNews section](link) of this article. Save the file as **CustomLoadingTargetedNews.html**.
+2. In the Management Apps tab of AppManager, click on the View Manager. Click **Add New**. In the left pane navigate to **/DigitalWorkplace/Content/Templates/GenericList** for the folder path. Click **Choose File**, navigate to your custom template (CustomLoadingTargetedNews.html). Click **Save**.
 3. In the Management Apps tab of AppManager, click on the Widget Manager app. Find the **GenericList** Widget. Click its **Edit** button.
 4. In the Edit Widget window, add the view you just created (CustomLoadingTargetedNews.html) to the **WidgetViews** row of the Widget Definition. Click **Save**.
 5. Return to the Manage Widgets window. Find the **GenericList** Widget. Click its **View Instances** button. Then find **HomePage-Hero1**. Click **Edit**.
