@@ -78,6 +78,85 @@ For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTra
 	{{/if}}
 </div>
 ```
+### PhotosNestedWidget.html
+```html
+<div class="interAction">
+    {{#if Loading}}
+    <div class="ak-instagram-feed" style="margin:0px !important">
+        <div class="ak-instagram-top">
+            <a href="#photo-popup" class="ia-modal-inline-trigger-photo">
+                <div class="ak-shade-overlay"></div>
+            </a>
+            <span class="ak-instagram-tab">{{translate "genericlist.latestphotos"}}</span>
+        </div>
+        <div class="ak-instagram-item-wrap">
+            <div class="ak-instagram-item">
+                <a href="#photo-popup" class="ia-modal-inline-trigger-photo">
+                    <div class="ak-instagram-image">
+                    </div>
+                </a>
+            </div>
+            <div class="row">
+                <div class="small-12 columns">
+                    <a href="#" class="ak-featured-video-more ak-module-more-link">{{ViewMoreText}} &rsaquo;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {{else}}
+    <div class="ak-instagram-feed" style="margin:0px !important">
+        {{#if HasItems}}
+        <div class="ak-instagram-top">
+            <a href="#photo-popup" class="ia-modal-inline-trigger-photo">
+                <img src="{{HeaderImage}}" />
+                <div class="ak-shade-overlay"></div>
+            </a>
+            <span class="ak-instagram-tab">{{translate "genericlist.latestphotos"}}</span>
+        </div>
+        <div class="ak-instagram-item-wrap">
+            {{#Items}}
+            <div class="ak-instagram-item">
+                <a href="#photo-popup" class="ia-modal-inline-trigger-photo">
+                    <div class="ak-instagram-image">
+                        <img src="{{Image}}" />
+                    </div>
+                </a>
+            </div>
+            {{/Items}}
+            <div class="row">
+                <div class="small-12 columns">
+                    <a href="{{ViewMoreLink}}" class="ak-featured-video-more ak-module-more-link">{{ViewMoreText}} &rsaquo;</a>
+                </div>
+				<div>
+					<!-- Embedded Widget -->
+					<h4 class="ak-module-header">Hello Nested Widget!</h4>
+					<div  rel="My First HelloWorld" class="ak-widget" id="ad2f1943-f425-4ebd-bc2b-6d13e3da1dc1"></div>
+				</div>
+            </div>
+        </div>
+        {{else}}
+        <h2>{{translate "genericlist.nofeaturedphotos"}}</h2>
+        {{/if}}
+    </div>
+    <!-- end instagram-feed -->
+
+    {{/if}}
+
+</div>
+<script type="text/javascript">
+    $('.ia-modal-inline-trigger-photo').magnificPopup({
+        type: 'inline',
+        preloader: false,
+        closeBtnInside: true,
+        showCloseBtn: true,
+        fixedBgPos: true,
+        mainClass: 'ak-photo-modal'
+    });
+    $('.ia-modal-inline-trigger-photo').on('click', function () {
+        $('.imagepreview').attr('src', $(this).find('img').attr('src'));
+    });
+</script>
+```
 
 ### Widget Manager - Widget Instance
 <insert image here>
