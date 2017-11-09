@@ -3,7 +3,7 @@ The following document is a list of step CONSTANTS, their associated names, and 
 > Akumina.Digispace.ConfigurationContext.CONSTANTS
 
 # Steps
-Steps are listed by their CONSTANT. Step **Names** are relevant when [adding additional steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps). Some CONSTANTS are not explicit steps within the page life cycle but enable a feature within a step, the are listed as _Not a step_ and custom steps cannot be added after them. If any Out of the Box steps are not needed for your development scenario, you can [deactivate them](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps#removing-a-step) to [increase performance](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations).
+Steps are listed by their CONSTANT. Step **Names** are relevant when [adding additional steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps). Some CONSTANTS are not explicit steps within the page life cycle but enable a feature within a step, these are listed as _Not a step_ and custom steps cannot be added after them. If any Out of the Box steps are not needed for your development scenario, you can [deactivate them](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps#removing-a-step) to [increase performance](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations).
 
 ## LOADER_STEPS_ENABLE_AUTOCLEAR
 ### Name
