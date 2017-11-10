@@ -15,7 +15,12 @@ Below are listed some common actions users can take to customize an Akumina Foun
 | You want to change the icons on the Rail Widget. | Add a new font-awesome icon to your css. See: [Customizing Rail Icons](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Customizing-Rail-Icons)|
 | You want to improve performance on the site | Turn off steps using the DigispaceConfigurationIDS_AK following [performance considerations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations) |
 | You want to move widgets around on a page. | Edit the page and move your widget snippet to another Content Editor. See: [Widget Manager: Adding an Existing Widget to a Page](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)|
-| You want to create a new Department Site. | Use the Deployment Manager to provision a new Department Site.|
-| You want to customize the Main Navigation Bar. | Use AppManager to customize the Main Navigation.|
+| You want to create a new Department Site. | Use the Deployment Manager to provision a new [Department Site](http://akumina.com/learning-center/#!Documents/foundationsubsitedepartmentoverview.htm)|
+| You want to customize the Main Navigation Bar. | Use the [Main Menu app](http://akumina.com/learning-center/#!Documents/homesitecontentapps.htm) within AppManager to manage content.|
 | You want to add a new page to your Akumina Foundation Site. | Create a new page within the pages library.|
-| You want to manage Content on one of your pages. | Use your Content Apps within AppManager.|
+| You want to manage Content on one of your pages. | [Use your Content Apps within AppManager](http://akumina.com/learning-center/#!Documents/creatingmodifyingcontentapps.htm).|
+| You want to add new widget types onto your site. | [Visit the Widget Store](http://akumina.com/learning-center/#!Documents/theakuminawidgetstorepreview.htm).|
+| You want refresh the AppManager data endpoints. | Execute a configuration context [caching event](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext#caching-events)|
+| You want to fine tune Widget Loading priority. | See how to modify Widget Priority [here](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)|
+| You want to enable Multilingual on your site. | See the Multilingual [tutorial](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html).|
+| You want to install Workspaces. | See the following [install guide](http://akumina.com/learning-center/#!Documents/installingworkspaces.htm)|
