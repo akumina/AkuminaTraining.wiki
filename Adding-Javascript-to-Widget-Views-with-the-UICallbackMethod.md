@@ -12,8 +12,14 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 2. Download digitalworkplace.custom.js from the **/Style Library/DigitalWorkplace/JS** folder within SharePoint
 3. Paste the [UICallbackMethod](https://github.com/akumina/AkuminaTraining/wiki/Adding-Javascript-to-Widget-Views-with-the-UICallbackMethod#code) within digitalworkplace.custom.js
 4. Upload the updated digitalworkplace.custom.js to the **/Style Library/DigitalWorkplace/JS** folder within SharePoint
-5. In a text editor, create a new file, paste the [view]
-5. n the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to **/DigitalWorkplace/Content/Templates/GenericList** for the folder path. Click “Choose File”, navigate to your custom template (FaqWithUiCallback.html). Click “Save”. Repeat for ListItems2.html.
+5. In a text editor, create a new file, paste the [view](https://github.com/akumina/AkuminaTraining/wiki/Adding-Javascript-to-Widget-Views-with-the-UICallbackMethod#faqwithuicallbackhtml) markup within and save it as **FaqWithUiCallback.html**.
+6. In the Management Apps tab of AppManager, click on the View Manager. Click **Add New**. In the left pane navigate to **/DigitalWorkplace/Content/Templates/GenericList** for the folder path. Click **Choose File**, navigate to your custom template (FaqWithUiCallback.html). Click **Save**.
+In the Management Apps tab of AppManager, click on the Widget Manager app. Then in the list of Widgets find the GenericList widget. Click **Edit**. Add our newly added templates to the WidgetViews field. Name it **FAQ-UICallback**. Click **Save & Exit**.
+7. In the Manage Widgets window, find the GenericList widget and click its **View Instances** button. Then click on **Add New**. Create your widget instance with the values in the Widget Manager – Widget Instance section. Click **Save & Exit**
+8. Paste the snippet into a Content Editor Web Part on a page within the site. Publish the page.
+9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking **Refresh All Cache**
+10. Refresh the page. You will see the FAQ Widget with accordion markup initialized by the UICallbackMethod.
+
 ### FAQ_AK list
 If you are working on a Digital Workplace Foundation site, the **FAQ_AK** list will already be deployed. If not, create a new custom list called **FAQ_AK**. Add the following columns:
 * Answer (Type: Text)
