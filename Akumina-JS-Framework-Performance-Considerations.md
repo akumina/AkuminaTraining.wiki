@@ -70,7 +70,12 @@ In the below section we cover how to 'offline' these queries, or put them in a '
 ***
 
 # Integration points
+## Page Life Cycle Steps Status
+Out of the Box Page Life Cycle Steps are stored as CONSTANTS within the Configuration Context. As of 4.0.0.0, whether a step is active or not can be verified by checking the **Page Life Cycle** section of the **Debug Panel**
 
+![Debug Page Life Cycle](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/debug_page_life_cycle.png)
+
+Additional Info on Page life cycle steps can be found [here](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Core-Steps)
 ## Using LoaderConfiguration
 The LoaderConfiguration class allows a developer to set the ConfigurationContext before the rest of the steps in the page lifecycle execute.  The LoaderConfiguration is automatically detected by the framework.  Within this class, steps can be turned on and off, and logging can be enabled. 
 You can name the .Custom anything you wish.  The framework will execute the Init() method on anything in the namespace 'LoaderConfiguration' ... ie LoaderConfiguration.ClientName would also be fine
