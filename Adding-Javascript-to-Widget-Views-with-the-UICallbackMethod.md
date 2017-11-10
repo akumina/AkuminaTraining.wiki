@@ -9,7 +9,11 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 
 ### Deployment Steps
 1. If not on a Digital Workplace Foundation site, create the FAQ_AK list.
-2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
+2. Download digitalworkplace.custom.js from the **/Style Library/DigitalWorkplace/JS** folder within SharePoint
+3. Paste the [UICallbackMethod](https://github.com/akumina/AkuminaTraining/wiki/Adding-Javascript-to-Widget-Views-with-the-UICallbackMethod#code) within digitalworkplace.custom.js
+4. Upload the updated digitalworkplace.custom.js to the **/Style Library/DigitalWorkplace/JS** folder within SharePoint
+5. In a text editor, create a new file, paste the [view]
+5. n the Management Apps tab of AppManager, click on the View Manager. Click “Add New”. In the left pane navigate to **/DigitalWorkplace/Content/Templates/GenericList** for the folder path. Click “Choose File”, navigate to your custom template (FaqWithUiCallback.html). Click “Save”. Repeat for ListItems2.html.
 ### FAQ_AK list
 If you are working on a Digital Workplace Foundation site, the **FAQ_AK** list will already be deployed. If not, create a new custom list called **FAQ_AK**. Add the following columns:
 * Answer (Type: Text)
