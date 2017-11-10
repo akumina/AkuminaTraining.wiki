@@ -10,6 +10,7 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 ### Deployment Steps
 
 ### FAQ_AK list
+![faq list](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_ak.png)
 
 ### FaqWithUiCallback.html
 ```html
@@ -44,6 +45,12 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 ```
 ### UICallbackMethod
 
+#### control
+The control parameter is the div of the widget snippet. This provides a handle for the developer to manipulate child markup of the snippet.
+
+#### props
+The props parameter is a JSON object of the properties set within the widget instance. This allows the developer to utilize widget instance properties when initializing jquery plugins.
+
 ```javascript
 /* BEGIN - FAQ UI Callback */
 function faqUiCallback(control, props) {
@@ -75,5 +82,7 @@ function faqUiCallback(control, props) {
 ```
 
 ### Widget Instance
+![faq widget instance](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_widget_instance.png)
 
 ### Result
+![faq result](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_result.png)
