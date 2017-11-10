@@ -10,6 +10,12 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 ### Deployment Steps
 
 ### FAQ_AK list
+If you are working on a Digital Workplace Foundation site, the **FAQ_AK** list will already be deployed. If not, create a new custom list called **FAQ_AK**. Add the following columns:
+* Answer (Type: Text)
+* ItemOrder (Type: Number)
+* ItemActive (Type: Yes/No)
+
+Add items to the list shown in the image below.
 ![faq list](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_ak.png)
 
 ### FaqWithUiCallback.html
