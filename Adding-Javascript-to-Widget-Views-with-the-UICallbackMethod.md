@@ -8,7 +8,8 @@ The UICallbackMethod is currently only available within the GenericList and Gene
 In the following Walkthrough, we will incorporate an FAQ widget whose answers will slide up and down via a jquery accordion menu. The jquery will be bound to an onclick event within the UICallbackMethod.
 
 ### Deployment Steps
-
+1. If not on a Digital Workplace Foundation site, create the FAQ_AK list.
+2. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
 ### FAQ_AK list
 If you are working on a Digital Workplace Foundation site, the **FAQ_AK** list will already be deployed. If not, create a new custom list called **FAQ_AK**. Add the following columns:
 * Answer (Type: Text)
@@ -58,6 +59,7 @@ The control parameter is the div of the widget snippet. This provides a handle f
 #### props
 The props parameter is a JSON object of the properties set within the widget instance. This allows the developer to utilize widget instance properties when initializing jquery plugins.
 
+#### Code
 ```javascript
 /* BEGIN - FAQ UI Callback */
 function faqUiCallback(control, props) {
@@ -90,6 +92,15 @@ function faqUiCallback(control, props) {
 
 ### Widget Instance
 ![faq widget instance](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_widget_instance.png)
+
+Add the following properties to your widget instance:
+* **Title**: FAQ Widget - UI Callback
+* **WidgetDescription**: FAQ Widget with a UI Callback
+* **{genericlist.friendlyname_listname}**: FAQ_AK
+* **callbackmethod**: ShowFAQItems
+* **uicallbackmethod**: faqUiCallback
+
+For the View, select the **FAQ-UICallback** view.
 
 ### Result
 ![faq result](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/faq_result.png)
