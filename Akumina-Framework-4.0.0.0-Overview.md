@@ -52,6 +52,16 @@ Within the Widget Manager, the Widget Store has been added. The Widget Store ena
 ![Widget Store](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/widget_store.png)
 For more information see [Widget Store Article](https://github.com/akumina/AkuminaTraining/wiki/Widget-Store)
 
+### New Debug Panel Options
+The Debug Panel within the Akumina Framework has the following improvements made to it
+* Updated Caching UI
+* Updated Configuration Context UI
+* Updated Site Context UI
+* Updated User and Group Info UI
+* _New_ Page Life Cycle CONSTANTS Status UI
+* _New_ Widgets on Page Summary UI
+
+For more details, see the [Debug Panel Overview](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
 ### AutoTranslate for Multilingual
 TBD upon completion of Learning Center Article
 
