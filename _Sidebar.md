@@ -53,7 +53,6 @@
 * [Widget Development Process: Widget Design Use Cases](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases)
 
 ## Development Concepts
-* [Using the Debug Panel](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
 * [Eventing: OOB Digital Workplace Events](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-OOB-Digital-Workplace-Events)
 * [Eventing: Overview](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
 * [Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
@@ -83,6 +82,7 @@
 * [People Sync: Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
 * [People Sync: Creating a Custom Data Source](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Creating-a-Custom-Data-Source)
 * [People Sync: Custom User Processor](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Custom-User-Processor)
+* [Using the Debug Panel](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
 # Deployment
 * [AppManager: Enabling Load Balancing](https://github.com/akumina/AkuminaTraining/wiki/AppManager:-Enabling-Load-Balancing)
 * [Deployment Manager: Overview](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
