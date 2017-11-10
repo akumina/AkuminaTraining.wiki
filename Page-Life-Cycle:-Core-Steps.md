@@ -1,5 +1,9 @@
 # Overview
-The following document is a list of step CONSTANTS, their associated names, and brief descriptions. Step CONSTANTS and their activation statuses can be viewed by entering the following line into your Console.
+The following document is a list of step CONSTANTS, their associated names, and brief descriptions. Step CONSTANTS and their activation statuses can be viewed by opening the **Page Life Cycle** section of the debug panel.
+
+![Debug Page Life Cycle](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/debug_page_life_cycle.png)
+
+Alternatively, Page Life Cycle steps can be viewed by entering the following line into your Console.
 > Akumina.Digispace.ConfigurationContext.CONSTANTS
 
 # Steps
