@@ -36,7 +36,7 @@ A JSON object will be returned. Expand it and you can investigate the status of 
 
 # Removing a step
 Out of the Box Page Life Cycle Steps can be controlled via entries in the DigispaceConfigurationIDS_AK list. In this example, we will deactivate the **LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** step by adding an entry to the **DigispaceConfigurationIDS_AK** list as shown below:
-![Config entry](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/page_step_deactivate.png)
+![Deactivate Step](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/page_step_deactivate.png)
 ## New Item
 ### Title
 LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS
