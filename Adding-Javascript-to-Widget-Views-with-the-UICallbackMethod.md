@@ -47,10 +47,8 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 ```javascript
 /* BEGIN - FAQ UI Callback */
 function faqUiCallback(control, props) {
-	console.log(control);
-	console.log(props);
 	
-	$('.ak-faq-question').click(function (event) {
+	$(control).find('.ak-faq-question').click(function (event) {
 
         event.preventDefault();
 
