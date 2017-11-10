@@ -53,6 +53,7 @@
 * [Widget Development Process: Widget Design Use Cases](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Design-Use-Cases)
 
 ## Development Concepts
+* [Using the Debug Panel](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
 * [Eventing: OOB Digital Workplace Events](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-OOB-Digital-Workplace-Events)
 * [Eventing: Overview](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
 * [Framework Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
