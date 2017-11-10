@@ -105,7 +105,7 @@ Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINT
 
 
 ### Fetching the DigispaceConfiguration from the 'DigispaceConfigurationIDS_AK' list
-(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load)
+(this step can be disabled, but you MUST supply a new step that sets the correct values or the framework will fail to load). **IMPORTANT NOTE** This step must be disabled from the **LoaderConfiguration Class**, and if the step is disabled you can no longer disable steps within the **DigispaceConfigurationIDS_AK**.
   * [Replacement step code](#LOADER_STEPS_ENABLE_FETCHCONFIGCONTEXT)
 
 ````Javascript
