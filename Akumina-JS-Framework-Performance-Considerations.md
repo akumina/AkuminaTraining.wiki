@@ -72,7 +72,7 @@ In the below section we cover how to 'offline' these queries, or put them in a '
 # Integration points
 
 ## Using LoaderConfiguration
-The LoaderConfiguration class allows a developer to set the ConfigurationContext before the rest of the steps in the page lifecycle execute.  The LoaderConfiguration is automatically detected by the framework.  This is the best spot to turn on and off steps, or enable logging
+The LoaderConfiguration class allows a developer to set the ConfigurationContext before the rest of the steps in the page lifecycle execute.  The LoaderConfiguration is automatically detected by the framework.  Within this class, steps can be turned on and off, and logging can be enabled. 
 You can name the .Custom anything you wish.  The framework will execute the Init() method on anything in the namespace 'LoaderConfiguration' ... ie LoaderConfiguration.ClientName would also be fine
 
 ```Javascript
@@ -87,6 +87,12 @@ if ((typeof LoaderConfiguration.Custom) === 'undefined') {
 	}
 }
 ````
+
+## Using DigispaceConfigurationIDS_AK list
+As of 4.0.0.0, Out of the Box Page Life Cycle Steps can also be controlled via entries in the DigispaceConfigurationIDS_AK list. In this example, we will deactivate the **LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** step by adding an entry to the **DigispaceConfigurationIDS_AK** list as shown below:
+![Deactivate Step](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/page_step_deactivate.png)
+
+This is convenient in the fact that performance modifications can be made without having to alter code.
 
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
