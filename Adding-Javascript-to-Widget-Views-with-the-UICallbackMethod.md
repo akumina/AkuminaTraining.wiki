@@ -44,6 +44,7 @@ In the following Walkthrough, we will incorporate an FAQ widget whose answers wi
 </div>
 ```
 ### UICallbackMethod
+Every uicallbackmethod should be defined as a javascript function within the **digitalworkplace.custom.js**. This function will take two parameters: **control** and **props**
 
 #### control
 The control parameter is the div of the widget snippet. This provides a handle for the developer to manipulate child markup of the snippet.
