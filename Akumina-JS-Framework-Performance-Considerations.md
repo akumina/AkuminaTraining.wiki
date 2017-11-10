@@ -97,7 +97,7 @@ This is convenient in the fact that performance modifications can be made withou
 # Page lifecycle steps that can be switched to "Post Implementation" mode
 
 ### Validate Interchange query key
-(this step is not needed once the query key is functioning)
+This step is not needed once the query key is functioning. As of 4.0.0.0, this step is deprecated. The configuration is still there, set it to false to avoid confusion.
 
 ````Javascript
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_VALIDATEINTERCHANGEKEY = false;
