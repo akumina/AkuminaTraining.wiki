@@ -60,6 +60,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * Themes
         * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
         * [Alter Styles](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
+    * [Performance Considerations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations)
 
 * Multilingual support
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
