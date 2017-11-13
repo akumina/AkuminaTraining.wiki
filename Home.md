@@ -24,7 +24,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
 * Widget Management and Component Overview
     * [Widget Creation and Management*](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Overview)
-        * [Video Overview](http://www.akumina.com/resource-center/multimedia/video/widgets/default.html)
+        * [Video Overview*](http://www.akumina.com/resource-center/multimedia/video/widgets/default.html)
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
@@ -62,7 +62,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 
 * Multilingual support
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
-    * [Video Overview](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html)
+    * [Video Overview*](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html)
     * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/Multilingual:-Akumina-Framework-language-awareness)
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
