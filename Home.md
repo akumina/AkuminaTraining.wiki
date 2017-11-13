@@ -43,13 +43,12 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 * Framework Architecture
     * Framework Overview
         * [What's in the Core Framework?](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
-        * [Debug Panel Overview](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
-        * [Configuration](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
-        * Loader
-        * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
         * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
+        * [Debug Panel Overview](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
         * [Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
-        * [Widget Load Priority](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)
+        * [Configuration](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
+        * Loader        
+        * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)       
     * Dashboard framework
         * Page Builder
 * Akumina Foundation Site
@@ -60,6 +59,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * Themes
         * [Location](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
         * [Alter Styles](https://github.com/akumina/AkuminaTraining/wiki/Theme:-Modifying-an-Akumina-Foundation-Theme)
+    * [Widget Load Priority](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)
     * [Performance Considerations](https://github.com/akumina/AkuminaTraining/wiki/Akumina-JS-Framework-Performance-Considerations)
 
 * Multilingual support
