@@ -77,7 +77,9 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Dashboard widgets](http://akumina.com/resource-center/documents/developer/akumina-digital-workplace-customdataload-callback-widget.pdf)
     * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
-    * Widget Development Roadmap. Wrapping functionality within [Widget Definitions](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
+* Widget Development Roadmap 
+    * [Widget Store](https://github.com/akumina/AkuminaTraining/wiki/Widget-Store)
+    * Wrapping functionality within [Widget Definitions](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
 * AppManager Integration Points
     * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
     * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Main-Components)
