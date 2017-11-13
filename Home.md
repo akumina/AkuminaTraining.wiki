@@ -42,6 +42,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * Etc.
 * Framework Architecture
     * Framework Overview
+        * [What's in the Core Framework?](https://github.com/akumina/AkuminaTraining/wiki/Digital-Workplace-Core-Site-Overview)
         * [Debug Panel Overview](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
         * [Configuration](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
         * Loader
