@@ -42,14 +42,14 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * Etc.
 * Framework Architecture
     * Framework Overview
-        * Configuration
-        * Debugging
+        * [Debug Panel Overview](https://github.com/akumina/AkuminaTraining/wiki/Debug-Panel-Overview)
+        * [Configuration](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
         * Loader
         * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
         * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
-        * Caching
+        * [Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
     * Dashboard framework
-    * Manager Apps
+        * Page Builder
 * Akumina Foundation Site
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
     * Rail Framework
