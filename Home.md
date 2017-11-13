@@ -70,6 +70,10 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * Using Auto Translate
     * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 
+* Workspaces
+    * [Workspaces Overview](https://www.akumina.com/learning-center/#!Documents/akuminaworkspacesquickstartguide.htm)
+    * [Creating Your Workspace](https://www.akumina.com/learning-center/#!Documents/creatinganewworkspace.htm)
+    * [Using Your Workspace](https://www.akumina.com/learning-center/#!Documents/usingyourworkspace.htm)
 
 ### Day 2
 
