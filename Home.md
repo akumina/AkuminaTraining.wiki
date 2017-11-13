@@ -48,6 +48,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
         * [Eventing](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview)
         * [Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
+        * [Widget Load Priority](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)
     * Dashboard framework
         * Page Builder
 * Akumina Foundation Site
