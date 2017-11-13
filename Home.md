@@ -69,16 +69,18 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 
 ### Day 2
 
-* Building and Deploying Walkthrough
+* Akumina Framework Development
     * [Widget Build Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
     * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
     * [Creating your own widget ](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Stock-Ticker-Widget)
     * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
     * [Dashboard widgets](http://akumina.com/resource-center/documents/developer/akumina-digital-workplace-customdataload-callback-widget.pdf)
+    * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
+    * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
+    * Widget Development Roadmap. Wrapping functionality within [Widget Definitions](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
+* AppManager Integration Points
     * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
     * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Main-Components)
     * [People Fetcher](https://github.com/akumina/AkuminaTraining/wiki/People-Fetcher:-Getting-Users-from-XML)
-    * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
-    * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
     * [Integration Points](https://github.com/akumina/AkuminaTraining/wiki/Framework-Integration-Points)
 * Q&A and Wrap Up Session
