@@ -24,3 +24,4 @@ Below are listed some common actions users can take to customize an Akumina Foun
 | You want to fine tune Widget Loading priority. | See how to modify Widget Priority [here](https://github.com/akumina/AkuminaTraining/wiki/Setting-Widget-Loading-Priority)|
 | You want to enable Multilingual on your site. | See the Multilingual [tutorial](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html).|
 | You want to install Workspaces. | See the following [install guide](http://akumina.com/learning-center/#!Documents/installingworkspaces.htm)|
+| You want to the page life cycle to execute less often. | Change the site [Caching Strategy](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching) |
