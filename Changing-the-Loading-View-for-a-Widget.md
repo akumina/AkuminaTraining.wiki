@@ -12,11 +12,10 @@ In the following example we will change the Loading view for one of the Hero Ite
 3. In the Management Apps tab of AppManager, click on the Widget Manager app. Find the **GenericList** Widget. Click its **Edit** button.
 4. In the Edit Widget window, add the view you just created (CustomLoadingTargetedNews.html) to the **WidgetViews** row of the Widget Definition. Click **Save**.
 5. Return to the Manage Widgets window. Find the **GenericList** Widget. Click its **View Instances** button. Then find **HomePage-Hero1**. Click **Edit**.
-6. In the WidgetOptions row of the HomePage-Hero1 widget instance find the CustomLoadingTargetedNews.html view. Check **Display View** and **Selected View** options next to it.
-7. Return to the Manage Widgets window. Click **Cache Widget Instances**.
-8. Navigate to the home page of your Digital Workplace foundation site.
-9. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking **Refresh All Cache**
-10. Refresh the page. Hero Item 1 will load with the customized markup.
+6. In the WidgetOptions row of the HomePage-Hero1 widget instance find the CustomLoadingTargetedNews.html view. Check **Display View** and **Selected View** options next to it. Click **Save & Exit**
+7. Navigate to the home page of your Digital Workplace foundation site.
+8. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking **Refresh All Cache**
+9. Refresh the page. Hero Item 1 will load with the customized markup.
 
 ### CustomLoadingTargetedNews.html
 Within a view, the markup will be split between Prerender (displayed while loading) and Postrender (displayed after load). This is control via logic through the mustache ```{{#if Loading}}...{{else}}...{{/if}}``` statement. The Prerender markup is between ```{{#if Loading}}...{{else}}``` and the Postrender markup is between ```{{else}}...{{/if}}```.
