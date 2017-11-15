@@ -41,14 +41,10 @@ Fill in the properties as shown below
    * ASC
 
 
-For the **WidgetOptions**, ensure **Blank** view is checked and selected.
+For the **WidgetOptions**, ensure **Blank** view is checked and selected. Click **Save & Exit**.
 
-### Refreshing Widget Cache
-In order to ensure the Widget is cached on the endpoint we need to navigate to the **Widget Manager - Manage Widgets** page and click **Cache Widget Instances**.
-
-![cache widget instances](https://akumina.azureedge.net/wiki/training/images/core%20site/cache_widget_instances.png)
-
-Afterwards, on the front end site, navigate to the page you want to add the widget to. Bring up the **Debug Window** (CTRL + UP ARROW). Click **Refresh All Cache**
+### Refreshing Cache
+On the front end site, navigate to the page you want to add the widget to. Bring up the **Debug Window** (CTRL + UP ARROW). Click **Refresh All Cache**
 
 ![refresh cache](https://akumina.azureedge.net/wiki/training/images/core%20site/refresh_cache.png)
 
