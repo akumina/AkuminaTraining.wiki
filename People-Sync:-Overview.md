@@ -15,7 +15,7 @@ And this information is displayed in a searchable and filterable manner on the f
 ![overview2](https://akumina.azureedge.net/wiki/training/images/people_sync/overview2.png)
 
 ## People Sync Console App
-The Akumina People Sync functionality is now built into a Console App which can be scheduled to run at specified intervals. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
+A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file that is referenced by the People Directory Widget and Akumina Workspaces. As of 4.0.0.0, this functionality is now built into a Console App which can be scheduled to run at specified intervals. Information on configuring the People Sync Console App can be found at the [Akumina Learning Center](https://www.akumina.com/learning-center/#!Documents/usingthepeoplesyncconsoleapp40.htm)
 
 ## People Directory Sync App - DEPRECATED
 ![overview3](https://akumina.azureedge.net/wiki/training/images/people_sync/overview3.png)
