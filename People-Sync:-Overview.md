@@ -14,9 +14,12 @@ The Akumina Framework provides turnkey solutions to both problems. The latest in
 And this information is displayed in a searchable and filterable manner on the front end of the Akumina Foundation Intranet site via the People Directory Widget.
 ![overview2](https://akumina.azureedge.net/wiki/training/images/people_sync/overview2.png)
 
-## People Directory Sync App
+## People Sync Console App
+The Akumina People Sync functionality is now built into a Console App which can be scheduled to run at specified intervals. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
+
+## People Directory Sync App - DEPRECATED
 ![overview3](https://akumina.azureedge.net/wiki/training/images/people_sync/overview3.png)
-The People Directory Sync Management App within the AppManager provides a UI for a business user to manually initiate a People Sync. A People Sync is a threefold process. First, users and their associated data are retrieved from the specified Data Source. Second, the list of retrieved users pass through a filter which removes any undesired users from the sync. And lastly, the users are written into the aadusers.xml file.
+The People Directory Sync Management App within the AppManager provides a UI for a business user to manually initiate a People Sync. This UI is no longer supported as of 4.0.0.0.
 
 ### aadusers.xml
 The aadusers.xml file is where the User Data is stored and referenced by the People Directory Widget and the Directory Search Widget. Each User has an individual xml tag for them and within that tag, all associated data with the particular user is stored within attributes. Below is a sample user tag.
