@@ -2,7 +2,9 @@
 Akumina Foundation Site 4.0.0.0 and later
 
 ## Overview
-Within the Akumina Framework, there is the need to report if the page is found. This impacts the page indexing as well as fires an event for a developer to hook. This will impact the following cases:
+Within the Akumina Framework, there is the need to report if the page is found. This takes a variety of forms but is most often on a detail page, if the content is not found or expired then the page is considered "not found". 
+
+This impacts the page indexing for the following widgets and pages:
 
 * “Normal” SP pages that have been removed/never existed.
 * Generic Item control
