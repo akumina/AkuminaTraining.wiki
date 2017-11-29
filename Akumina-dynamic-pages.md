@@ -24,10 +24,25 @@ The SiteContext object has a property that sets if the page is not "found" accor
 
 | Property| Description|
 | ------------- |---------------------|
-| PageNotFound |  whether the page has/has not been found. This will be true either if we are on the notFound page (pagenotfounderror.aspx or a widget reports that the primary content is not found – more on this below).
- | 
+| PageNotFound |  whether the page has/has not been found. This will be true either if we are on the notFound page (pagenotfounderror.aspx or a widget reports that the primary content is not found – more on this below).| 
 
 This property can be accessed via the following call:
 
     Akumina.Digispace.SiteContext.PageNotFound
     true
+
+## ConfigurationContext Properties
+The ConfigurationContext object has a property representing the SharePoint not found page.
+
+| Property| Description|
+| ------------- |---------------------|
+| NotFoundPage |  By default is pages/pagenotfounderror.aspx | 
+| IsNotFoundPage | is the current page the above configured page? true or false |
+
+By Default is pages/pagenotfounderror.aspx as this is the SharePoint default, but it can be overridden with the key "NotFoundPage" in the digispace config
+
+## Events
+The event '/page/notfound/' is subscribed to CoreSteps.IndexPageData.PageNotFound, which changes 
+Akumina.Digispace.SiteContext.PageNotFound = true;
+
+If during the index process, the value Akumina.Digispace.SiteContext.PageNotFound == true, then the page is de-indexed from the Akumina search index (PageData_AK).
