@@ -89,7 +89,6 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
 * Widget Development Roadmap 
     * [Widget Store](https://github.com/akumina/AkuminaTraining/wiki/Widget-Store)
-    * Wrapping functionality within [Widget Definitions](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget-that-accesses-SharePoint-Lists)
 * AppManager Integration Points
     * [Custom Site Provisioning SDK](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
     * [Content App SDK ](https://github.com/akumina/AkuminaTraining/wiki/AppManager-Content-SDK:-Main-Components)
