@@ -69,7 +69,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
     * Creating Multilingual Content
-    * Using Auto Translate
+    * [Using Auto Translate](http://akumina.com/learning-center/#!Documents/usingmultilingualautotranslate.htm)
     * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 
 * Workspaces
