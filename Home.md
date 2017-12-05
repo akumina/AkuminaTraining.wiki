@@ -84,7 +84,6 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
     * [Creating your own widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
     * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
-    * [Dashboard widgets](http://akumina.com/resource-center/documents/developer/akumina-digital-workplace-customdataload-callback-widget.pdf)
     * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
 * Widget Development Roadmap 
