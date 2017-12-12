@@ -29,5 +29,35 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * [Creating a content app](http://akumina.com/learning-center/default.html#!Documents/creatingmodifyingcontentapps.htm)
 
 ### Session 3
+* Widget Management and Component Overview 
+    * Widget Creation and Management
+    * Building Packagable widgets
+* Building and Deploying Walkthrough 
+    * Widget Build Decision Tree
+    * Hello world!
+    * Creating your own widget
+    * Dashboard widgets
 
+### Session 4
+* Widget review 
+    * CAML helper/List data
+    * Multiple Views
+* Building and Deploying Walkthrough 
+    * Custom Page Lifecycle Steps
+* AppManager Overview 
+    * Creating an AppManager App from a SharePoint List*
+    * Assigning permissions to AppManager and Apps*
+    * Site Provisioning
 
+### Session 5
+* Multilingual support 
+    * Overview
+    * Language awareness in the InterChange Framework
+    * How to build widgets to leverage Multilingual
+    * How to leverage the new "token" technology for making static elements of the site language aware
+    * Creating language specific widget "instances"
+* Other Integration Points 
+    * Custom Site Provisioning SDK
+    * Content App SDK
+    * People Fetcher
+    * Q&A and Wrap Up Session
