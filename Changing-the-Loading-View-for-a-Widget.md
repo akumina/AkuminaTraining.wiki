@@ -58,29 +58,32 @@ Within a view, the markup will be split between Prerender (displayed while loadi
 ## Implementing in Custom Control
 
 Create a global widget variable to track the state of the loading..
-
+````javascript
 this._loaderReady = false;
-
+````
 In your 'Prerender' function (or Init)
+````javascript
 _cur.BindLoadingTemplate();
+````
 
 Define the BindLoadingTemplate function (Notice the Loading: true)
 ````javascript
  this.BindLoadingTemplate = function () {
-        if (!_cur.listRequest.disableCustomLoad) {
             new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(_cur.listRequest.displayTemplateUrl, { Loading: true }).then(function (html) {
                 if (!_cur._loaderReady) {
                     $("#" + _cur.listRequest.SenderId).html(html);
-                    Akumina.Digispace.AppPart.Eventing.Publish('/widget/loaded/', { properties: _cur.listRequest });
-                    _cur.ShowLoading();
                 }
             });
-        } else {
-            $("#" + _cur.listRequest.SenderId).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
-            Akumina.Digispace.AppPart.Eventing.Publish('/widget/loaded/', { properties: _cur.listRequest });
-            _cur.ShowLoading();
-        }
     };
+````
+
+Be sure to set the _loaderReady variable to true when your Render event executes so it doesnt show the Loading state of your view.
+
+````javascript
+this.Render = function(){
+_cur._loaderReady = true;
+...
+}
 ````
 
 
