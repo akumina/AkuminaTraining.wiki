@@ -63,10 +63,13 @@ this._loaderReady = false;
 ````
 In your 'Prerender' function (or Init)
 ````javascript
+this.Prerender = function () {
 _cur.BindLoadingTemplate();
+...
+}
 ````
 
-Define the BindLoadingTemplate function (Notice the Loading: true)
+Define the BindLoadingTemplate function (Notice the Loading: true), remember this ONLY gets called during the "Init" of the page lifecycle, your BindTemplate call that is your Render event will replace this with the proper markup.
 ````javascript
  this.BindLoadingTemplate = function () {
             new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(_cur.listRequest.displayTemplateUrl, { Loading: true }).then(function (html) {
