@@ -54,3 +54,35 @@ Within a view, the markup will be split between Prerender (displayed while loadi
 ### Result
 
 ![Custom Loading Widget](https://akumina.azureedge.net/wiki/training/images/4.0.0.0/loading_custom.png)
+
+## Implementing in Custom Control
+
+Create a global widget variable to track the state of the loading..
+
+this._loaderReady = false;
+
+In your 'Prerender' function (or Init)
+_cur.BindLoadingTemplate();
+
+Define the BindLoadingTemplate function (Notice the Loading: true)
+````javascript
+ this.BindLoadingTemplate = function () {
+        if (!_cur.listRequest.disableCustomLoad) {
+            new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(_cur.listRequest.displayTemplateUrl, { Loading: true }).then(function (html) {
+                if (!_cur._loaderReady) {
+                    $("#" + _cur.listRequest.SenderId).html(html);
+                    Akumina.Digispace.AppPart.Eventing.Publish('/widget/loaded/', { properties: _cur.listRequest });
+                    _cur.ShowLoading();
+                }
+            });
+        } else {
+            $("#" + _cur.listRequest.SenderId).html(Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml);
+            Akumina.Digispace.AppPart.Eventing.Publish('/widget/loaded/', { properties: _cur.listRequest });
+            _cur.ShowLoading();
+        }
+    };
+````
+
+
+
+
