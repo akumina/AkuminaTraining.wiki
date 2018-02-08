@@ -6,67 +6,7 @@ The GetList method of the Akumina.Digispace.Data.SharePoint object is an additio
 
 The GetList method requires a **request** object to be passed to it. It constructs a query and retrieves items from a list based off of the request object's properties.
 
-# Example 1
-We completely build our query with the [Akumina.CamlQueryBuilder](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder) and pass it to the **viewXml** property of our request object.
-```javascript
-function retrieveListItems() {
-    
-	var request = {};
-	request.listName = "CompanyNews_AK";
-	request.isRoot = true;
-	request.selectFields = ["Title","Body","Id"].join(",");
-	//Construct the entire query through Caml Query Builder
-	var q = new Akumina.CamlQueryCriteria();
-	q.SelectFields = ["Title","Body", "Id"].join(",");
-	var exp = (new Akumina.PropertyExpression("Title").EqualTo("Featured In the News_Company Awards"));
-	q.Filter = (exp);
-	var query = Akumina.CamlQueryBuilder.Build(q, 5);
-        
-        //Assign query to viewXml
-	request.viewXml = query;
-	
-	//Create instance of Akumina.Digispace.Data.SharePoint
-	var spcaller = new Akumina.Digispace.Data.SharePoint();
-
-	//Call GetList
-	spcaller.GetList(request).then(function (data) {
-			//retrieve response from the object returned
-		var response = data.response;
-			//pass reponse data to Success Handler
-		onQuerySucceeded(response);
-	}, function (error) {
-		onQueryFailed(error.sender, error.args);
-	})                
-}
-    
-function onQuerySucceeded(sender, args) {
-
-	var data = {};
-	data.Items = [];
-
-	var listItemEnumerator = sender.listItems.getEnumerator();
-		
-	while (listItemEnumerator.moveNext()) {
-		var oListItem = listItemEnumerator.get_current();
-		var listItemInfo =
-		{
-			"ID": oListItem.get_id(),
-			"Title": oListItem.get_item('Title'),
-			"Body": oListItem.get_item('Body')
-		};
-		data.Items.push(listItemInfo);
-	}
-
-	console.log(data);
-}
-
-function onQueryFailed(sender, args) {
-
-	console.log('Request failed. ' + args.get_message() + '\n' + args.get_stackTrace());
-}
-```
-
-# Example 2
+# Example
 We assign properties to the request object and let the GetList function build our query
 ```javascript
 function retrieveListItems() {
