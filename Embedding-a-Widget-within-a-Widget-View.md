@@ -191,9 +191,12 @@ PUTWIDGET INSTANCE HERE
 ```
 
 ```Javascript
+$(document).ready(function(){ 
 
 var widgetManager = new Akumina.Digispace.Data.WidgetManager();
 widgetManager.RenderChildWidgets(".GLC-SubWidget .ak-widget", null, "view");
+
+});
 
 ```
 
