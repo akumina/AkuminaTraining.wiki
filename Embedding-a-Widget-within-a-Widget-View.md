@@ -160,3 +160,39 @@ For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTra
 
 ### Widget Manager - Widget Instance
 <insert image here>
+
+
+
+###  Sample code for using this functionality in other widgets
+
+#### Make sure _cur.request.SenderId is your widgetinstanceid (the current one)  Its just a selector that says all children under it will get re-rendered.
+```Javascript
+    var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+            widgetManager.RenderChildWidgets("#" + _cur.request.SenderId + " .ak-widget", null, "view");
+```
+####Full sample:
+```Javascript
+  new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).then(function (html) {
+            $("#" + targetDiv).html(html);
+            var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+            widgetManager.RenderChildWidgets("#" + targetDiv + " .ak-widget", null, "view");
+        },
+```
+#### For use in GENERICLIST VIEW, try adding this call to your view 
+
+```HTML
+<div class=”GLC-SubWidget”>
+PUTWIDGET INSTANCE HERE
+</div>
+```
+
+```Javascript
+
+            var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+            widgetManager.RenderChildWidgets(“.GLC-SubWidget .ak-widget", null, "view");
+
+
+```
+
+
+
