@@ -172,23 +172,29 @@ For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTra
 ```
 #### Full sample:
 ```Javascript
+
 new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).then(function (html) {
    $("#" + targetDiv).html(html);
    var widgetManager = new Akumina.Digispace.Data.WidgetManager();
    widgetManager.RenderChildWidgets("#" + targetDiv + " .ak-widget", null, "view");
 }
+
 ```
 #### For use in GENERICLIST VIEW, try adding this call to your view 
 
 ```HTML
+
 <div class=”GLC-SubWidget”>
 PUTWIDGET INSTANCE HERE
 </div>
+
 ```
 
 ```Javascript
+
 var widgetManager = new Akumina.Digispace.Data.WidgetManager();
 widgetManager.RenderChildWidgets(“.GLC-SubWidget .ak-widget", null, "view");
+
 ```
 
 
