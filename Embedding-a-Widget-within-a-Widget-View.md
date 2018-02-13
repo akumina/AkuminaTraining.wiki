@@ -184,7 +184,7 @@ new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).
 
 ```HTML
 
-<div class=”GLC-SubWidget”>
+<div class="GLC-SubWidget">
 PUTWIDGET INSTANCE HERE
 </div>
 
@@ -193,7 +193,7 @@ PUTWIDGET INSTANCE HERE
 ```Javascript
 
 var widgetManager = new Akumina.Digispace.Data.WidgetManager();
-widgetManager.RenderChildWidgets(“.GLC-SubWidget .ak-widget", null, "view");
+widgetManager.RenderChildWidgets(".GLC-SubWidget .ak-widget", null, "view");
 
 ```
 
