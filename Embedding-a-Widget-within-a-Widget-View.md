@@ -170,13 +170,13 @@ For this example, the [Hello World Widget](https://github.com/akumina/AkuminaTra
     var widgetManager = new Akumina.Digispace.Data.WidgetManager();
             widgetManager.RenderChildWidgets("#" + _cur.request.SenderId + " .ak-widget", null, "view");
 ```
-####Full sample:
+#### Full sample:
 ```Javascript
-  new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).then(function (html) {
-            $("#" + targetDiv).html(html);
-            var widgetManager = new Akumina.Digispace.Data.WidgetManager();
-            widgetManager.RenderChildWidgets("#" + targetDiv + " .ak-widget", null, "view");
-        },
+new Akumina.Digispace.AppPart.Data().Templates.ParseTemplate(templateUri, data).then(function (html) {
+   $("#" + targetDiv).html(html);
+   var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+   widgetManager.RenderChildWidgets("#" + targetDiv + " .ak-widget", null, "view");
+}
 ```
 #### For use in GENERICLIST VIEW, try adding this call to your view 
 
@@ -187,11 +187,8 @@ PUTWIDGET INSTANCE HERE
 ```
 
 ```Javascript
-
-            var widgetManager = new Akumina.Digispace.Data.WidgetManager();
-            widgetManager.RenderChildWidgets(“.GLC-SubWidget .ak-widget", null, "view");
-
-
+var widgetManager = new Akumina.Digispace.Data.WidgetManager();
+widgetManager.RenderChildWidgets(“.GLC-SubWidget .ak-widget", null, "view");
 ```
 
 
