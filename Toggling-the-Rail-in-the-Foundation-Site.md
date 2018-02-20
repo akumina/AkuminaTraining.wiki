@@ -6,8 +6,10 @@ The Akumina Rail is a featured shipped with the Digital Workplace Foundation Sit
 
 ## Toggle the Rail
 
-``` javascript
+
 The following lines of jquery can be called from an event handler or a function subscribing to an event using the [Akumina Eventing Framework](https://github.com/akumina/AkuminaTraining/wiki/Eventing:-Overview) to toggle the rail.
+
+``` javascript
 $(".ak-user-nav").toggleClass("ak-active");
 $(".ak-page-container").toggleClass("ak-nav-active");
 $(".ak-user-nav-trigger").toggleClass("ak-nav-active");
