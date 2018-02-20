@@ -25,3 +25,4 @@ Below are listed some common actions users can take to customize an Akumina Foun
 | You want to enable Multilingual on your site. | See the Multilingual [tutorial](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html).|
 | You want to install Workspaces. | See the following [install guide](http://akumina.com/learning-center/#!Documents/installingworkspaces.htm)|
 | You want to the page life cycle to execute less often. | Change the site [Caching Strategy](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching) |
+| You want to toggle the Rail. | Use jquery to [Toggle the Rail](https://github.com/akumina/AkuminaTraining/wiki/Toggling-the-Rail-in-the-Foundation-Site) |
