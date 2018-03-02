@@ -2,17 +2,15 @@
 Akumina Foundation 3.4.0.0 and later
 
 ## Download
-You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/DepartmentCheck/DepartmentCheck.zip)
+You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/tree/master/4.0.0.0/DepartmentCheck)
 
 ## Overview
-The AppManager's People Directory Sync App allows us to pull users from various data sources and sync them to our site. However, by default the People Directory Sync pulls *all* users from the data source. We can filter the users retrieved by the People Directory Sync by creating a **Custom User Processor**
+By default the People Directory Sync pulls *all* users from the data source. We can filter the users retrieved by the People Directory Sync by creating a **Custom User Processor**
 
 ## Creating a User Processor
 A Custom User Processor takes the form of a Class that implements the **IPeopleDirectoryUserProcessor** interface.
 ```c#
-using Akumina.Interchange.Core.Entities.Connector;
-using Akumina.Interchange.Core.Interfaces;
-using Akumina.Interchange.Services;
+using Akumina.PeopleSync;
 using Akumina.Logging;
 using System;
 using System.Collections.Generic;
@@ -20,7 +18,7 @@ using System.Linq;
 
 namespace DepartmentCheck
 {
-    public class DepartmentCheckUserProcessService : BaseService, IPeopleDirectoryUserProcessor
+    public class DepartmentCheckUserProcessService : IPeopleDirectoryUserProcessor
     {
         private Dictionary<string, string> _options;
 
@@ -57,6 +55,7 @@ namespace DepartmentCheck
         }
     }
 }
+
 ```
 ### IPeopleDirectoryUserProcessor
 Extending the IPeopleDirectoryUserProcessor interface is required for the Custom UserProcessor to filter users for the People Directory Sync. It requires the following methods
@@ -88,15 +87,17 @@ Create a new class library project called **DepartmentCheck** within Visual Stud
 
 Save and build your solution. Open your solution in File Explorer and Navigate to your Debug folder at **...\DepartmentCheck\bin\Debug**. You will see your **DepartmentCheck.dll** file.
 
-Open your Hosted AppManager files, either in File Explorer if you are hosting locally or on a VM, or in an FTP manager if you are hosting on Azure. Within your Hosted AppManager files, navigate to the bin folder. Paste your DepartmentCheck.dll within.
+Locate the your People Sync Console App. This will be installed in the same environment as your AppManager Hosted files, which can be found either in File Explorer if you are hosting locally or on a VM, or in an FTP manager if you are hosting on Azure. Within your People Sync Console App directory, paste your DepartmentCheck.dll.
 ![processor2](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor2.png)
 
 ### Editing the unity.interchange.config file
-Locate your **unity.interchange.config** file within the root of your Hosted AppManager files. Edit it within a text editor. Insert the following after ```<assembly="Akumina.Infrastructure" />```.
+Locate your **unity.interchange.config** file within the root of your PeopleSync files. Edit it within a text editor and make the following edits:
+
+Insert the following after ```<assembly name="Akumina.PeopleSync" />```. The name of this tag corresponds to the name of the UserProcessor dll.
 ```xml
 <assembly name="DepartmentCheck" />
 ```
-Insert the following after ```<namespace="Akumina.Interchange.Core.Factory" />```.
+Insert the following after ```<namespace name="Akumina.PeopleSync"/>```. The name of this tag corresponds to the name of the UserProcessor dll.
 ```xml
 <namespace name="DepartmentCheck" />
 ```
@@ -105,19 +106,34 @@ Next, locate the following line
 ```xml
 <registertype="IPeopleDirectoryUserProcessor"mapTo="PeopleDirectoryUserProcessorService" />
 ```
-This entry within the the **unity.interchage.config** sets the default UserProcessor *class* for the People Directory Sync. We will need to change this line to have it to point to our *class* name, which in this case is **DepartmentCheckUserProcessService**. The modified line is shown below
+And change it to
 ```xml
 <register type="IPeopleDirectoryUserProcessor" mapTo="DepartmentCheckUserProcessService" />
 ```
+This maps the IPeopleDirectoryUserProcessor to the name of your User Processor class.
+
+After all of your edits the unity.interchange.config should resemble the one shown below:
+
+```xml
+<unity.interchange>
+  <assembly name="Akumina.PeopleSync" />
+  <assembly name="DepartmentCheck" />
+  <namespace name="Akumina.PeopleSync"/>
+  <namespace name="DepartmentCheck" />
+  <container>
+    <register type="IPeopleDirectoryUserFetcher" mapTo="PeopleDirectoryUserFetcherServiceADRest" />
+    <register type="IPeopleDirectoryUserProcessor" mapTo="DepartmentCheckUserProcessService" />
+    <register type="IPeopleDirectoryUserStorageHandler" mapTo="PeopleDirectoryStorageHandlerServiceAD" />
+  </container>
+</unity.interchange>
+```
 
 ### Synchronizing Users with your new UserProcessor
-Within AppManager, go to the People Directory Sync app inside the Management Aps tab. Select whatever data source you like and click **Synchronized**. Your new UserProcessor will filter the results.
-![image 6](https://akumina.azureedge.net/wiki/training/images/people_fetcher/image6.png)
-![processor4](https://akumina.azureedge.net/wiki/training/images/people_fetcher/processor4.png)
+Within your PeopleSync Console App, manually kick off a People Sync by double clicking **Akumina.PeopleSync.exe**. You can set the sync up as a scheduled task afterwards. Details on doing so can be found [here](https://www.akumina.com/learning-center/#!Documents/step3creatingascheduledtasktoautomaticallyrunpeoplesync.htm)
 
 
 ## Download
-You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/blob/master/DepartmentCheck/DepartmentCheck.zip)
+You can download the code referenced in this article [here](https://github.com/akumina/AkuminaTraining/tree/master/4.0.0.0/DepartmentCheck)
 
 ## Additional Articles
 * [Adding Attributes to the People Directory View](https://github.com/akumina/AkuminaTraining/wiki/People-Sync:-Adding-Attributes-to-the-People-Directory-View)
