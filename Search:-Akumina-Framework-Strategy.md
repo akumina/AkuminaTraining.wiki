@@ -42,3 +42,5 @@ Our search uses 2 scopes, denoting the breadth of what structures the search sho
 | Entire System      | Information in the entire site collection is searched.|   SPSiteURL:{SiteCollectionURL} |
 
 
+## References
+* [Search: Manually running the search indexer](https://github.com/akumina/AkuminaTraining/wiki/Search:-Manually-running-the-search-indexer)
