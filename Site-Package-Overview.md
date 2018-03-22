@@ -17,8 +17,19 @@ The Site Package instructions are located in **_AppManager path_/SiteDefinitions
 ![The folders for the DigitalWorkplace site package](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SitePackages-folders.png)
 
 | Folder|  Description|
-| ------------- |---------------------|
-| catalogs| Whether multiple languages are visible on the site (ie more than one is site visible).  | 
-| DefaultLanguage| The default language of the current site. |
-| IsMultiLingualEnabled|  Whether multilingual is enabled on the site.    | 
-| SiteVisibleLanguages| An array of the languages that are marked as site visible.    |
+| --------------------- |---------------------|
+| _catalogs| Items to be placed into the master page gallery, such as a search display template at **/_catalogs\masterpage\Display Templates\Search** . | 
+| Apps| AppManager app definitions, that get created when a site package is deployed. |
+| Branding|  JavaScript and CSS artifacts that get deployed into the **/Style Library/DigitalWorkplace/** directory. |
+| ContentEditor| AppManager system default. |
+| ContentTypes| SharePoint content types to be deployed. |
+| ListDefinitions| SharePoint list, library, calendar, etc definitions. |
+| MasterPages| SharePoint Masterpages to be deployed. |
+| PageContent| Content definition for SharePoint pages - ex, the zones, controls, and content. |
+| PageLayouts| SharePoint page layouts to be deployed. |
+| Pages| SharePoint pages in the site package (without content) |
+| ProvisionerFiles| Any supporting Javascript, Css, and other artifacts to customie the end user experience inside the Deployment Manager. For example, if selection of a dropdown changes another field, that is located here. |
+| Solutions| WSP solutions that get placed into the solutions gallery and deployed automatically. |
+| Taxonomy| SharePoint Taxonomy term store definitions that are deployed. |
+| UploadFiles| Each top level folder represents a document library (or equivalent); inside the folders represents the files and folders to deploy to that location. |
+| Workflow| Workflow definitions. |
