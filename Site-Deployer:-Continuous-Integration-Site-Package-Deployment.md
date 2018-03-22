@@ -1,3 +1,5 @@
+![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-ConsoleApp.png)
+
 ## Applies to:
 Akumina 4.0.0.0 and later
 
@@ -24,12 +26,14 @@ The site deployer accepts several command line parameters:
 | spuser |  The user to execute the package.    | 
 | sppassword | The password of the user to execute the package.    |
 
-To actually run the tool, you will use the following command (from a command prompt or batch file):
+To run the tool, you will use the following command (from a command prompt or batch file):
 
     Akumina.SiteDeployer.exe assetdirectory packageFolderName spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
 
+## Example:
 
-## Examples
+## Use cases and examples:
+
 
 
 
