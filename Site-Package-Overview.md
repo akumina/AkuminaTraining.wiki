@@ -14,17 +14,11 @@ The site package is a collection of steps that get executed by the Deployment Ma
 # Site Package folders
 The Site Package instructions are located in **_AppManager path_/SiteDefinitions/** - and inside each folder are the instructions needed for the common steps in the site packages.
 
-![The folders for the DigitalWorkplace site package](#)
+![The folders for the DigitalWorkplace site package](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SitePackages-folders.png)
 
-The folders that are 
-| Folder | Description|
-| ------------- |------------|
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-| _catalogs         | TBD |
-
+| Folder|  Description|
+| ------------- |---------------------|
+| catalogs| Whether multiple languages are visible on the site (ie more than one is site visible).  | 
+| DefaultLanguage| The default language of the current site. |
+| IsMultiLingualEnabled|  Whether multilingual is enabled on the site.    | 
+| SiteVisibleLanguages| An array of the languages that are marked as site visible.    |
