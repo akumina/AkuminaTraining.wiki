@@ -14,6 +14,8 @@ The site package is a collection of steps that get executed by the Deployment Ma
 # Site Package folders
 The Site Package instructions are located in **_AppManager path_/SiteDefinitions/** - and inside each folder are the instructions needed for the common steps in the site packages.
 
+> NOTE: not every site package will use all of the folders.
+
 ![The folders for the DigitalWorkplace site package](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SitePackages-folders.png)
 
 | Folder|  Description|
