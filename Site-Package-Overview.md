@@ -4,6 +4,8 @@ The Deployment Manager (or Site Creator) App is allows the creation of sites and
 
 These are called "Site Packages", and are available for selection via the deployment manager:
 
+> Site packages can also deployed using continuous integration via a console app.
+
 ![A list of site packages shown in the deployment manager.](http://akumina.com/learning-center/ImagesExt/image656_6.png)
 
 Each site package has properties defined, which allow the end user to enter the value in the process of creating or deploying a site. These properties can be simple types such as a textbox, checkbox, dropdown, etc, or more complex such as an image upload, as shown below:
