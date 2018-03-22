@@ -28,17 +28,24 @@ The site deployer accepts several command line parameters:
 
 To run the tool, you will use the following command (from a command prompt or batch file):
 
-    Akumina.SiteDeployer.exe assetdirectory packageFolderName spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
+    Akumina.SiteDeployer.exe assetdirectory _packageFolderName_ spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
 
 ## Example:
 In this example, we have a basic site package that only deploys a single list:
 ![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-packageFolderName.png)
 
-After running the tool, the resulting output inside the site, a deployed list as well as content:
+The SiteDeployer console app executes the step:
+![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-ConsoleStep.png)
+
+The resulting output inside the site - a deployed list as well as content:
 ![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-NewList.png)
 
-## Use cases and examples:
+## Other use cases:
+The following list are use cases where the site deployer tool will provide benefit for a single developer or entire development team: 
 
+* Deploying a single widget instance or a single list, or a set of files - packages can be as atomic as you wish.
+* A distributed team of Akumina Developers - Using a continuous integration server such as CruiseControl.NET to deploy changes on demand.
+* A project needing a development and staging environment - changes can be trialed in the development environment, then deployed using the tool to the production environment.
 
 
 
