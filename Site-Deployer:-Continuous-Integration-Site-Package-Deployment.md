@@ -28,7 +28,7 @@ The site deployer accepts several command line parameters:
 
 To run the tool, you will use the following command (from a command prompt or batch file):
 
-    Akumina.SiteDeployer.exe assetdirectory _packageFolderName_ spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
+    Akumina.SiteDeployer.exe assetdirectory packageFolderName spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
 
 ## Example:
 In this example, we have a basic site package that only deploys a single list:
