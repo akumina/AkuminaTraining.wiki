@@ -2,6 +2,7 @@
 The Deployment Manager App is a powerful feature within the Akumina Framework that allows us to deploy custom objects to a SharePoint site. We package these custom objects into a **Site Package**, or **Custom Site Definition**, which can be implemented through the Deployment Manager SDK and is covered in [additional articles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview#references). Below we will take a high level view at Deployment Manager functionality.
 
 > For information on site packages, please see [Site Packages Overview](https://github.com/akumina/AkuminaTraining/wiki/Site-Package-Overview).
+
 > Site packages can also deployed using continuous integration via a console app.
 
 The Deployment Manager app can be found under the Management Apps tab in the AppManager.
