@@ -10,8 +10,8 @@ An Akumina site is deployed via a site package; it is fundamentally a "package" 
 
 ## Integration into build process
 The console application allows continuous and unattended Akumina deployments; when integrated into a development process, a team of developers can collaborate on changes that are deployed into an Akumina site. In the example below:
-* TFS is used as the source control.
-* A Continuous integration process extracts out the artifacts from source control and it is placed in a build drop.
+* Developers check in code to source control (TFS).
+* A continuous integration process extracts out the artifacts from source control and it is placed in a build drop.
 * From there, a continuous delivery process takes the package from the build drop and deploys it to the QA and/or PROD environments.
 
 ![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-BuildProcess.png)
