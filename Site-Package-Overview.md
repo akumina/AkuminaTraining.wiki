@@ -1,5 +1,5 @@
 # Overview
-The Deployment Manager (or Site Creator) App is allows the creation of sites and/or deployment of artifacts within those sites. Here is a foundation site, an example of a site deployed using a site package:
+The Deployment Manager (or Site Creator) App is allows the creation of sites and/or deployment of artifacts within those sites. Here is an example of a site deployed using a site package, the foundation site:
 ![](http://akumina.com/learning-center/ImagesExt/image479_0.png)
 
 These are called "Site Packages", and are available for selection via the deployment manager:
