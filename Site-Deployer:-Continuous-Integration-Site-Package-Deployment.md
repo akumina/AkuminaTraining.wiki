@@ -31,6 +31,11 @@ To run the tool, you will use the following command (from a command prompt or ba
     Akumina.SiteDeployer.exe assetdirectory packageFolderName spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
 
 ## Example:
+In this example, we have a basic site package that only deploys a single list:
+![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-packageFolderName.png)
+
+After running the tool, the resulting output inside the site, a deployed list as well as content:
+![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-NewList.png)
 
 ## Use cases and examples:
 
