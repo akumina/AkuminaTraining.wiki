@@ -9,9 +9,12 @@ Akumina 4.0.0.0 and later
 An Akumina site is deployed via a site package; it is fundamentally a "package" of instructions, files, pages and other artifacts that determines what gets deployed into a site and/or site collection. This site package can be deployed either via the user interface in AppManager or via a console application. The console app uses the site collection credentials and your Site package name and will deploy the assets just like the Site Creator does, but from an automated command line. 
 
 ## Integration into build process
-The console application allows continuous and unattended Akumina deployments; when integrated into a development process, a team of developers can collaborate on changes that are deployed into an Akumina site.
+The console application allows continuous and unattended Akumina deployments; when integrated into a development process, a team of developers can collaborate on changes that are deployed into an Akumina site. In the example below:
+* TFS is used as the source control.
+* A Continuous integration process extracts out the artifacts from source control and it is placed in a build drop.
+* From there, a continuous delivery process takes the package from the build drop and deploys it to the QA and/or PROD environments.
 
-TBD: make changes that are committed into source control. 
+![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-BuildProcess.png)
 
 ## Comparison with using the Deployment Manager/Site Creator app
 An Akumina site package is generally deployed via the Deployment Manager/Site Creator app inside AppManager. There are a number of considerations to this - it requires a user to login to the app manager, navigated screens, click to take actions and have the browser open while deployment occurs. The console app  offers a better and faster way to deploy site packages, and one that can be integrated with existing build tools and processes.
@@ -47,7 +50,8 @@ The following list are use cases where the site deployer tool will provide benef
 * A distributed team of Akumina Developers - Using a continuous integration server such as CruiseControl.NET to deploy changes on demand.
 * A project needing a development and staging environment - changes can be trialed in the development environment, then deployed using the tool to the production environment.
 
-
+## Download
+To obtain the sitedeployer console application, please contact support@akumina.com
 
 
 
