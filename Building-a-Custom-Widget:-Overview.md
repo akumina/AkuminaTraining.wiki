@@ -8,6 +8,14 @@ A Custom Widget is needed when we want to utilize data that is not stored within
 * The Widget Instance
 * The View Template
 
+## Widget Definition
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/widgets/WidgetClass.png)
+
+## Widget Instance
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/widgets/WidgetInstance.png)
+
+## View Template
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/widgets/WidgetView.png)
 
 ## References
 For more info on Custom Widgets see the following articles
