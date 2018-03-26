@@ -6,7 +6,9 @@ Akumina 4.0.0.0 and later
 > Before proceeding, please review the [Site Package Overview](https://github.com/akumina/AkuminaTraining/wiki/Site-Package-Overview).
 
 ## Overview
-An Akumina site is deployed via a site package; it is fundamentally a "package" of instructions, files, pages and other artifacts that determines what gets deployed into a site and/or site collection. This site package can be deployed either via the user interface in AppManager or via a console application. The console app uses the site collection credentials and your Site package name and will deploy the assets just like the Site Creator does, but from an automated command line. 
+An Akumina site is deployed via a site package; it is fundamentally a "package" of instructions, files, pages and other artifacts that determines what gets deployed into a site and/or site collection. This **same** site package can be deployed either:
+* By a business user inside AppManager, using the Site Creator/Deployment Manager app.
+* By a developer using a console application - The console app uses the site collection credentials and your Site package name and will deploy the assets just like the Site Creator does, but from an automated command line. 
 
 ## Integration into build process
 The console application allows continuous and unattended Akumina deployments; when integrated into a development process, a team of developers can collaborate on changes that are deployed into an Akumina site. In the example below:
