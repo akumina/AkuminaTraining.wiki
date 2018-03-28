@@ -18,8 +18,8 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 * AppManager Overview
     * AppManager IA and [Global Settings*](http://akumina.com/learning-center/#!Documents/globalsettings.htm)
     * Various types of AppManager apps, how they are different and how they are managed.
-    * [Creating an AppManager App from a SharePoint List*](http://akumina.com/learning-center/#!Documents/creatingmodifyingcontentapps.htm)
-    * [Assigning permissions to AppManager and Apps*](http://akumina.com/learning-center/#!Documents/appmanagersettings.htm)
+    * [Creating an AppManager App from a SharePoint List*](http://akumina.com/learningcenter/Content/UG/AMUG/AMCACreateMod.htm)
+    * [Assigning permissions to AppManager and Apps*](http://akumina.com/learningcenter/Content/UG/AMUG/AMSettings.htm)
     * [Site Provisioning](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Overview)
     * [Troubleshooting](https://github.com/akumina/AkuminaTraining/wiki/Troubleshooting-AppManager)
 * Widget Management and Component Overview
@@ -28,7 +28,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
-    * [OOTB Widgets Overview*](http://akumina.com/learning-center/#!Documents/listofavailableakuminawidgets.htm)
+    * [OOTB Widgets Overview*](http://akumina.com/learningcenter/Content/WG/AKWidgetsRefGuide.htm#ListofAvailableAkuminaWidgets)
         * Content Block
         * Banner
         * QuickLinks
@@ -69,13 +69,13 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
     * Creating Multilingual Content
-    * [Using Auto Translate](http://akumina.com/learning-center/#!Documents/usingmultilingualautotranslate.htm)
+    * [Using Auto Translate](http://akumina.com/learningcenter/Content/UG/MLAutoTrans.htm)
     * [Creating language specific widget "instances"](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-widget-instances)
 
 * Workspaces
-    * [Workspaces Overview](https://www.akumina.com/learning-center/#!Documents/akuminaworkspacesquickstartguide.htm)
-    * [Creating Your Workspace](https://www.akumina.com/learning-center/#!Documents/creatinganewworkspace.htm)
-    * [Using Your Workspace](https://www.akumina.com/learning-center/#!Documents/usingyourworkspace.htm)
+    * [Workspaces Overview](http://akumina.com/learningcenter/Content/UG/WSQuickStart.htm)
+    * [Creating Your Workspace](http://akumina.com/learningcenter/Content/UG/WSQuickStart.htm#CreatingaNewWorkspace)
+    * [Using Your Workspace](http://akumina.com/learningcenter/Content/UG/WSQuickStart.htm#UsingYourWorkspace)
 
 ### Day 2
 
