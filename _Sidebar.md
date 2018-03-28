@@ -1,9 +1,9 @@
 # QuickLinks
-[Latest Release Notes](http://akumina.com/learning-center/#!Documents/releasenotes.htm)
+[Latest Release Notes](http://akumina.com/learningcenter/Content/RN/ReleaseNotes.htm)
 
 [Akumina Developer Training](https://github.com/akumina/AkuminaTraining/wiki)
 
-[Akumina Learning Center](http://akumina.com/learning-center/)
+[Akumina Learning Center](http://akumina.com/learningcenter/)
 
 [Akumina and SPFx](https://github.com/akumina/AkuminaTraining/wiki/Akumina-and-SPFx)
 
