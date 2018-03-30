@@ -64,7 +64,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 
 * Multilingual support
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Multilingual-vs-Variations)
-    * [Video Overview*](http://www.akumina.com/resource-center/multimedia/video/multilingual/default.html)
+    * [Video Overview*](http://www.akumina.com/learningcenter/Content/WG/AKWidgetsOverview.htm#VideoOverview)
     * [Language awareness in the InterChange Framework](https://github.com/akumina/AkuminaTraining/wiki/Multilingual:-Akumina-Framework-language-awareness)
     * How to build widgets to leverage Multilingual
     * [How to leverage the new "token" technology for making static elements of the site language aware](https://github.com/akumina/AkuminaTraining/wiki/Multilingual-tokens)
