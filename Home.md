@@ -28,6 +28,8 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * [Widget Build Decision Tree](https://github.com/akumina/AkuminaTraining/wiki/Widget-Development-Process:-Widget-Decision-Tree)
         * [Hello world!](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Hello-World-Widget)
         * [Creating your own widget](https://github.com/akumina/AkuminaTraining/wiki/Building-A-Custom-Widget:-Flickr-Image-Library)
+        * [Generating a widget package via NPM](https://github.com/akumina/AkuminaTraining/wiki/Generate-Akumina-widget-packages-using-NPM)
+        * [Deploying a widget package via a console app](https://github.com/akumina/AkuminaTraining/wiki/Site-Deployer:-Continuous-Site-Package-Deployment-via-a-console-app)
         * Basic Tasks
             * [Moving a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
             * [Adding a widget](https://github.com/akumina/AkuminaTraining/wiki/Widget-Manager:-Adding-an-Existing-Widget-to-a-Page)
