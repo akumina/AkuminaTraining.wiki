@@ -53,7 +53,8 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * [Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
         * [Configuration](https://github.com/akumina/AkuminaTraining/wiki/Framework:-ConfigurationContext)
         * Loader        
-        * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)       
+        * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)    
+        * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)   
     * Dashboard framework
         * Page Builder
 * SPFx and Modern Pages
@@ -87,7 +88,6 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 ### Day 2
 
 * Akumina Framework Development
-    * [Custom Page Lifecycle Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
     * [CAML Query Helper](https://github.com/akumina/AkuminaTraining/wiki/CAML-Query-Builder)
     * [Get List Items](https://github.com/akumina/AkuminaTraining/wiki/Getting-List-Items-with-JSOM)
 * Widget Development Roadmap 
