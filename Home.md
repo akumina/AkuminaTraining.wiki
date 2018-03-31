@@ -56,6 +56,8 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
         * [Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)       
     * Dashboard framework
         * Page Builder
+* SPFx and Modern Pages
+    * [Akumina and SPFx](/akumina/AkuminaTraining/wiki/Akumina-and-SPFx)
 * Akumina Foundation Site
     * [Overview](https://github.com/akumina/AkuminaTraining/wiki/Akumina-Foundation-Site)
     * Rail Framework
