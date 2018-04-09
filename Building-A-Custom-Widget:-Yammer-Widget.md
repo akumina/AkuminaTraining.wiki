@@ -1,4 +1,4 @@
-# Custom Widget - Yammer Ticker
+# Custom Widget - Yammer
 
 ## Screenshot
 ![image 10](https://akumina.azureedge.net/wiki/training/images/yammer/yammerfeed.png)
