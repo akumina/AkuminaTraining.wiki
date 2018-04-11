@@ -11,6 +11,7 @@ The example we will use is a list of company events or dates, with the following
 * Shows a reverse chronologically ordered list of items. 
 * For each item, there is a date, title, summary and an optional hyperlink.
 * The items shall be from today onward.
+* The display shall approximate the image above, and be responsive.
 
 We will examine how we would solution this in SharePoint, and then compare and contrast with the Akumina solution.
 
@@ -19,7 +20,9 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 
 | Item     | Type                | LOE  | Description|
 | ------------- |---------------------| ------------|------------|
-| List          | Data Storage              | Low         | The custom list that will store the data for the important dates. |
+| Custom List   | Data              | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. This will be manually created. |
+| Custom view          | Management              | Low         | A custom view that will show the correct fields for the item. The user will be expected to go into SharePoint and add/edit items. |
+| Control          | Display              | Med-High         | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
 
 
 ## Calendar Events: Akumina Solution
