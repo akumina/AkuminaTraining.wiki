@@ -49,3 +49,6 @@ In this example we will import the Widget exported in the previous section.
 1. In the Management Apps tab of AppManager, click on the View Manager. Click **+ Import Widget**.
 2. Click **Choose File**. Choose the **HelloWorld.zip** file created earlier. Click **Import Zip**.
 3. Navigate back to the **Manage Widgets** view. Your **HelloWorld** widget will be installed as a widget. If you click on its **View Instances** button you will find the Widget Instances imported as well.
+
+## References
+* [http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm#TheAkuminaWidgetStorePreview](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm#TheAkuminaWidgetStorePreview)
