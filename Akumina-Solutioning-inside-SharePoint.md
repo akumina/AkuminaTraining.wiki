@@ -37,6 +37,15 @@ We now contrast that with the solution in Akumina.
 
 Note that this solution uses much of Akumina's capability out of the box, including the app for management and control for display.
 
+## Comparison
+From the table below, you can see that the overall structure of the solution is roughly the same, the difference is in the solutions used to meet the requirements.
+
+| Item    | SharePoint               | Akumina  | Note|
+| ------------- |---------------------| ------------|------------|
+| Data Storage   | Custom List             | Custom List         | Solution is the same. |
+| Management   | Custom view inside SharePoint list             | App inside Akumina AppManager         | TBD. |
+| Display   | Content Search Web Part, List View part, or JavaScript APIs             | Important Dates widget         | TBD. |
+
 ## References
 For more information see the following:
 * [Important Dates Widget](http://akumina.com/learningcenter/Content/WG/WRGImpDates.htm)
