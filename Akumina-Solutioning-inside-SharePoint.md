@@ -27,13 +27,15 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 The above solution would not even factor in potential growth such as for multi lingual, or if we now wanted to display events from a calendar, or have the ability to alter the display depending on location. These additional requirements woudl add time to the solution.
 
 ## Calendar Events: Akumina Solution
-We now contrast that with how we would solution the same in Akumina.
+We now contrast that with the solution in Akumina.
 
 | Area     | Solution                | LOE  | Description|
 | ------------- |---------------------| ------------|------------|
 | Data Storage   | Custom List             | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 | Management          | App inside Akumina AppManager  | Low         | A content app that will display the ability to edit the dates, showing only the fields that the user needs. The App will only show for those personas whom have access to it. |
 | Display          | Important Dates widget  | Low         | An out of the box Akumina widget that will display the list of dates either from a custom list, or optionally from a calendar. |
+
+Note that this solution uses much of Akumina's capability out of the box, including the app for management and control for display.
 
 ## References
 For more information see the following:
