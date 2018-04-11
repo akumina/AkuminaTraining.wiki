@@ -2,7 +2,7 @@
 All versions
 
 ## Overview
-Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranet and similar sites. As a solution or technical architect, it is often asked how does Akumina solutioning differ from what would be done inside SharePoint. This article uses examples to explain that process.
+Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranets and similar sites. As a solution or technical architect, it is often asked how does Akumina solutioning differ from what would be done inside SharePoint. This article uses examples to explain that process.
 
 ## Example: Calendar Events
 ![Company Events](http://akumina.com/learningcenter/Content/Resources/Images/InterChange%20Widgets%20Reference%20Guide%20V3.4/Akumina%20Widgets%20Reference%20Guide_12_720x277.png)
