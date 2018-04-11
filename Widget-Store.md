@@ -51,4 +51,4 @@ In this example we will import the Widget exported in the previous section.
 3. Navigate back to the **Manage Widgets** view. Your **HelloWorld** widget will be installed as a widget. If you click on its **View Instances** button you will find the Widget Instances imported as well.
 
 ## References
-* [http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm#TheAkuminaWidgetStorePreview](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm#TheAkuminaWidgetStorePreview)
+* [The Akumina Widget Store](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm#TheAkuminaWidgetStorePreview)
