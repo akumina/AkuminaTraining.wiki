@@ -38,13 +38,13 @@ We now contrast that with the solution in Akumina.
 Note that this solution uses much of Akumina's capability out of the box, including the app for management and control for display.
 
 ## Comparison
-From the table below, you can see that the overall structure of the solution is roughly the same, the difference is in the solutions used to meet the requirements.
+From the table below, you can see that the overall structure of the solution is roughly the same, the difference is in the solutions used to meet the requirements, and the ability of the solution to be changed and extended over time.
 
 | Item    | SharePoint               | Akumina  | Note|
 | ------------- |---------------------| ------------|------------|
-| Data Storage   | Custom List             | Custom List         | Solution is the same. |
-| Management   | Custom view inside SharePoint list             | App inside Akumina AppManager         | TBD. |
-| Display   | Content Search Web Part, List View part, or JavaScript APIs             | Important Dates widget         | TBD. |
+| Data Storage   | Custom List             | Custom List         | Solution is the same. With Akumina, the list is or can be deployed automatically as part of a site creator package. |
+| Management   | Custom view inside SharePoint list             | App inside Akumina AppManager         | With Akumina, the user sees a persona based authoring environment, and is not forced to navigate inside SharePoint to find the information they are looking to edit. Editing also can occur via the front end, without having to leave the context of the site. |
+| Display   | Content Search Web Part, List View part, or JavaScript APIs             | Important Dates widget         | With Akumina, no coding needs to occur, just set the configuration. Furthermore, widget packaging allows existing functionality to be easily reused.  |
 
 ## References
 For more information see the following:
