@@ -14,6 +14,7 @@ We use an approach where we break the solution down into its parts; With these p
 | Business Logic | What are the rules for getting the data? |
 | Data           | Where does the data come from? |
 |                | How do we get it? |
+| Management     | How will it be managed?  |
 
 
 ## Example: Calendar Events
@@ -35,6 +36,7 @@ Translating those requirements into our model, we get the following.
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. |
 | Data           | Where does the data come from? | TBD |
 |                | How do we get it? | TBD |
+| Management     | How will it be managed?  | TBD |
 
 Note, we still have some gaps in our table. We will fill these in the next sections are define the solution in SharePoint, and then compare and contrast with a solution using Akumina.
 
@@ -48,17 +50,22 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
 | Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 |                | How do we get it? | CAML Query | |
+| Management     | How will it be managed?  | SharePoint List | All users will see it, confusing. |
 
-The above solution would not even factor in potential enhancements such as multi lingual, changing the data source to point to an exchange calendar, or have the ability to alter the display depending on location. These additional requirements would add time to the solution.
+>The above solution would not even factor in potential enhancements such as multi lingual, changing the data source to point to an exchange calendar, or have the ability to alter the display depending on location. These additional requirements would add time to the solution.
 
 ## Calendar Events: Akumina Solution
 We now contrast that with the solution inside SharePoint using the Akumina frameworks.
 
-| Area     | Solution                | LOE  | Description|
-| ------------- |---------------------| ------------|------------|
-| Data Storage   | Custom List             | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
-| Management          | App inside Akumina AppManager  | Low         | A content app that will display the ability to edit the dates, showing only the fields that the user needs. The App will only show for those personas whom have access to it. |
-| Display          | Important Dates widget  | Low         | An out of the box Akumina widget that will display the list of dates either from a custom list, or optionally from a calendar. |
+| Area           | Questions | Answers | Notes |
+| -------------  | ------------| ------------| ------------|
+| UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
+|                | How will we display the data? | Important Dates widget | An out of the box Akumina widget that will display the list of dates either from a custom list. |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
+| Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
+|                | How do we get it? | CAML Query | |
+| Management     | How will it be managed?  | AppManager App | Only relevant personas can interact with it. |
+
 
 Note: This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
 
