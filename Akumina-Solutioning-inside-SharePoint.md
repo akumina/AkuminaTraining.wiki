@@ -39,13 +39,15 @@ Translating those requirements into our model, we get the following.
 Note, we still have some gaps in our table. We will fill these in the next sections are define the solution in SharePoint, and then compare and contrast with a solution using Akumina.
 
 ## Calendar Events: SharePoint Solution
-Given the requirements above, we now look to solution inside SharePoint. In our example, we know that we have to store, manage and display our data that provides this capability. As such, the outline of our solution is thus:
+Given the requirements above, we now look to solution inside SharePoint. In our example, we know that we have to store, manage and display our data that provides this capability. We fill out our solution thus:
 
-| Area     | Solution                | LOE  | Description|
-| ------------- |---------------------| ------------|------------|
-| Data   | Custom List             | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required.  |
-| Business Logic          | Custom view inside SharePoint list              | Low         | A custom view that will show the correct fields for the item. The user will be expected to go into SharePoint and add/edit items. |
-| UI Model          | Content Search Web Part, List View part, or JavaScript APIs  | Med-High         | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
+| Area           | Questions | Answers | Notes |
+| -------------  | ------------| ------------| ------------|
+| UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
+|                | How will we display the data? | Content Search Web Part, List View part, or JavaScript APIs | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
+| Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
+|                | How do we get it? | CAML Query | |
 
 The above solution would not even factor in potential enhancements such as multi lingual, changing the data source to point to an exchange calendar, or have the ability to alter the display depending on location. These additional requirements would add time to the solution.
 
