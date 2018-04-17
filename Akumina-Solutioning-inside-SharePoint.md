@@ -2,7 +2,7 @@
 All versions
 
 ## Overview
-Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranets and similar sites. As a solution or technical architect, it is often asked how does a solution using Akumina with SharePoint differ from what would be done inside SharePoint. This article explains that process.
+Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranets and similar sites. As a solution or technical architect, often we are asked how does a solution using Akumina with SharePoint differ from what would be done inside SharePoint. This article explains that process.
 
 ## Example: Design Pattern
 We use a design pattern where we break the solution down into its parts; With these parts we ask specific questions to help us define the solution.
@@ -20,7 +20,7 @@ Now let us apply that design pattern to our example.
 ![Company Events](http://akumina.com/learningcenter/Content/Resources/Images/InterChange%20Widgets%20Reference%20Guide%20V3.4/Akumina%20Widgets%20Reference%20Guide_12_720x277.png)
 
 The example we will use is a list of company events or dates, with the following requirements:
-* Shows a reverse chronologically ordered list of items. 
+* Shows a chronologically ordered list of items. 
 * For each item, there is a date, title, summary and an optional hyperlink.
 * The items shall be from today onward.
 * The display shall approximate the image above, and be responsive.
@@ -33,9 +33,9 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 
 | Area     | Solution                | LOE  | Description|
 | ------------- |---------------------| ------------|------------|
-| Data Storage   | Custom List             | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required.  |
-| Management          | Custom view inside SharePoint list              | Low         | A custom view that will show the correct fields for the item. The user will be expected to go into SharePoint and add/edit items. |
-| Display          | Content Search Web Part, List View part, or JavaScript APIs  | Med-High         | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
+| Data   | Custom List             | Low         | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required.  |
+| Business Logic          | Custom view inside SharePoint list              | Low         | A custom view that will show the correct fields for the item. The user will be expected to go into SharePoint and add/edit items. |
+| UI Model          | Content Search Web Part, List View part, or JavaScript APIs  | Med-High         | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
 
 The above solution would not even factor in potential enhancements such as multi lingual, changing the data source to point to an exchange calendar, or have the ability to alter the display depending on location. These additional requirements would add time to the solution.
 
