@@ -27,6 +27,15 @@ The example we will use is a list of company events or dates, with the following
 * The display shall approximate the image above, and be responsive.
 * Implement caching on the returned data for performance considerations. 
 
+Translating those requirements into our model, we get the following.
+| Area           | Questions | Answers |
+| -------------  | ------------|
+| UI Model       | What values will we show? | Each event date, title, summary and an optional hyperlink |
+|                | How will we display the data? | TBD |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. |
+| Data           | Where does the data come from? | TBD |
+|                | How do we get it? | TBD |
+
 We will examine how we would solution this in SharePoint, and then compare and contrast with the Akumina solution.
 
 ## Calendar Events: SharePoint Solution
