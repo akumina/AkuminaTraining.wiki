@@ -4,7 +4,7 @@ All versions
 ## Overview
 Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranets and similar sites. As a solution or technical architect, often we are asked how does a solution using Akumina with SharePoint differ from what would be done inside SharePoint. This article explains that process.
 
-## Example: Design Pattern
+## Design Pattern
 We use a design pattern where we break the solution down into its parts; With these parts we ask specific questions to help us define the solution.
 
 | Area           | Questions |
