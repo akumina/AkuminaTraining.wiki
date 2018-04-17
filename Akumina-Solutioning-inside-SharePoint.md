@@ -57,13 +57,13 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 ## Calendar Events: Akumina Solution
 We now contrast that with the solution inside SharePoint using the Akumina frameworks.
 
-| Area           | Questions | Answers | Notes |
+| Area           | Questions | Answers | Akumina Solution
 | -------------  | ------------| ------------| ------------|
 | UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
-|                | How will we display the data? | Important Dates widget | An out of the box Akumina widget that will display the list of dates either from a custom list. |
-| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
-| Data           | Where does the data come from? | Custom List added automatically via Akumina site creator packages | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
-|                | How do we get it? | CAML Query | |
+|                | How will we display the data? | Important Dates widget | Akumina widget using an HTML view. |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | Callback, custom widget|
+| Data           | Where does the data come from? | Custom List | List and content type added automatically via widget packages. Caching provided as part of the widget framework. |
+|                | How do we get it? | CAML Query | Using JSOM and a jQuery Ajax call. The framework provides use this capability.|
 | Management     | How will it be managed?  | AppManager App | Only relevant personas will see and interact with it. |
 
 
