@@ -74,7 +74,7 @@ Our first observation is that our thought process is exactly the same - we have 
 
 When we compare the 2 solutions, we see that the difference lies in the actual implementation of the solution. Specifically, we use the Akumina design pattern and controls for the front end display, as well as the deployment methods for the information architecture. With the Akumina frameworks, the design patterns for obtaining data and displaying it are already in place, and we need merely use those, saving us time and effort vs building from scratch.
 
-Since we use an exiting widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm). If we want to change the functionality, we can also do so easily.
+Since we use an existing widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm). If we want to change the functionality, we can also do so easily.
 
 Finally, we have the ability to export our work into a single package, and publish into a library for easy reuse via Akumina's [widget store](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm). Anyone using the solution in the future can just click to download or import the zip file.
 
