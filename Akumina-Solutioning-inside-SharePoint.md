@@ -4,19 +4,20 @@ All versions
 ## Overview
 Akumina accelerates the implementation of Digital Workplaces, Employee dashboards, Intranets and similar sites. As a solution or technical architect, often we are asked how does a solution using Akumina with SharePoint differ from what would be done inside SharePoint. This article explains that process.
 
-## Design Pattern
-We use a design pattern where we break the solution down into its parts; With these parts we ask specific questions to help us define the solution.
+## Approach
+We use an approach where we break the solution down into its parts; With these parts we ask specific questions to help us define the solution.
 
 | Area           | Questions |
 | -------------  | ------------|
-| Data           | Where does the data come from? |
-|                | How do we get it? |
-| Business Logic | What are the rules for getting the data? |
 | UI Model       | What values will we show? |
 |                | How will we display the data? |
+| Business Logic | What are the rules for getting the data? |
+| Data           | Where does the data come from? |
+|                | How do we get it? |
+
 
 ## Example: Calendar Events
-Now let us apply that design pattern to our example.
+Now let us apply that approach to an example.
 ![Company Events](http://akumina.com/learningcenter/Content/Resources/Images/InterChange%20Widgets%20Reference%20Guide%20V3.4/Akumina%20Widgets%20Reference%20Guide_12_720x277.png)
 
 The example we will use is a list of company events or dates, with the following requirements:
