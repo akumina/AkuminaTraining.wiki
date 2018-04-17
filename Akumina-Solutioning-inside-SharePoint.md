@@ -50,7 +50,7 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
 | Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 |                | How do we get it? | CAML Query | |
-| Management     | How will it be managed?  | SharePoint List | All users will see it, confusing. |
+| Management     | How will it be managed?  | Edit directly in SharePoint List | All users will see it. |
 
 >The above solution would not even factor in potential enhancements such as multi lingual, changing the data source to point to an exchange calendar, or have the ability to alter the display depending on location. These additional requirements would add time to the solution.
 
@@ -64,10 +64,10 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
 | Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 |                | How do we get it? | CAML Query | |
-| Management     | How will it be managed?  | AppManager App | Only relevant personas can interact with it. |
+| Management     | How will it be managed?  | AppManager App | Only relevant personas will see and interact with it. |
 
 
-Note: This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
+> This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
 
 ## Comparison
 From the table below, you can see that the overall structure of the solution is roughly the same, the difference is in the solutions used to meet the requirements, and the ability of the solution to be changed and extended over time.
