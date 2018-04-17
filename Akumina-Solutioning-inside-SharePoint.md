@@ -38,7 +38,7 @@ Translating those requirements into our model, we get the following.
 |                | How do we get it? | TBD |
 | Management     | How will it be managed?  | TBD |
 
-Note, we still have some gaps in our table. We will fill these in the next sections are define the solution in SharePoint, and then compare and contrast with a solution using Akumina.
+Note, we still have some gaps in our table. We will fill these in the next sections are define the solution in SharePoint, and then compare and contrast with a solution using the Akumina frameworks.
 
 ## Calendar Events: SharePoint Solution
 Given the requirements above, we now look to solution inside SharePoint. In our example, we know that we have to store, manage and display our data that provides this capability. We fill out our solution thus:
@@ -48,7 +48,7 @@ Given the requirements above, we now look to solution inside SharePoint. In our 
 | UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
 |                | How will we display the data? | Content Search Web Part, List View part, or JavaScript APIs | A control that will query and display the items. This control needs to accept a CAML query, and we will need to format the display. Our options here are 1) A content Search Web Part with a SharePoint display template. 2) A List View part that uses a XSLT to customize the display. 3) or using SharePoint's JavaScript APIs to query and return data, that we will need to format into HTML. |
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
-| Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
+| Data           | Where does the data come from? | Custom List added manually | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 |                | How do we get it? | CAML Query | |
 | Management     | How will it be managed?  | Edit directly in SharePoint List | All users will see it. |
 
@@ -62,7 +62,7 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 | UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
 |                | How will we display the data? | Important Dates widget | An out of the box Akumina widget that will display the list of dates either from a custom list. |
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | |
-| Data           | Where does the data come from? | Custom List | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
+| Data           | Where does the data come from? | Custom List added automatically via Akumina site creator packages | The custom list that will store the data for the important dates. This list will have columns representing the fields that are required. |
 |                | How do we get it? | CAML Query | |
 | Management     | How will it be managed?  | AppManager App | Only relevant personas will see and interact with it. |
 
@@ -70,14 +70,17 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 > This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
 
 ## Comparison
-From the table below, you can see that the overall structure of the solution is roughly the same, the difference is in the solutions used to meet the requirements, and the ability of the solution to be changed and extended over time.
+Our first observation is that our thought process is exactly the same - we have the same core concepts regardless of solution. This is key, as we do not have to alter our concepts in order to user Akumina.
 
-| Item    | SharePoint               | Akumina  | Note|
-| ------------- |---------------------| ------------|------------|
-| Data Storage   | Custom List             | Custom List         | Solution is the same. With Akumina, the list is or can be deployed automatically as part of a site creator package. |
-| Management   | Custom view inside SharePoint list             | App inside Akumina AppManager         | With Akumina, the user sees a persona based authoring environment, and is not forced to navigate inside SharePoint to find the information they are looking to edit. Editing also can occur via the front end, without having to leave the context of the site. |
-| Display   | Content Search Web Part, List View part, or JavaScript APIs             | Important Dates widget         | With Akumina, no coding needs to occur, just set the configuration. Furthermore, widget packaging allows existing functionality to be easily reused.  |
+When we compare the 2 solutions, we see that the difference lies in the actual implementation of the solution. Specifically, we use the Akumina design pattern and controls for the front end display, as well as the deployment methods for the information architecture. With the Akumina frameworks, the design patterns for obtaining data and displaying it are already in place, and we need merely use those, saving us time and effort vs building from scratch.
+
+Since we use an exiting widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm). If we want to change the functionality, we can also do so easily.
+
+Finally, we have the ability to export our work into a single package, and publish into a library for easy reuse via Akumina's [widget store](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm). Anyone using the solution in the future can just click to download or import the zip file.
+
+
 
 ## References
 For more information see the following:
 * [Important Dates Widget](http://akumina.com/learningcenter/Content/WG/WRGImpDates.htm)
+* [Extending a Widget's View](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm)
