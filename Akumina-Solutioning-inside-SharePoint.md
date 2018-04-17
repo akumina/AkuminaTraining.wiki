@@ -64,7 +64,7 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | Callback, widget |
 | Data           | Where does the data come from? | Custom List | List and content type added automatically via widget packages. Caching provided as part of the widget framework. |
 |                | How do we get it? | CAML Query | Using JSOM and a jQuery Ajax call; framework provided capability. |
-| Management     | How will it be managed?  | AppManager | App targeted to specific roles. |
+| Management     | How will it be managed?  | AppManager | Content App targeted to specific roles. |
 
 
 > This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
@@ -72,13 +72,11 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 ## Comparison
 Our first observation is that our thought process is exactly the same - we have the same core concepts regardless of solution. This is key, as we do not have to alter our concepts in order to leverage the Akumina frameworks.
 
-When we compare the 2 solutions, we see that the difference lies in the actual implementation of the solution. Specifically, we use the Akumina design pattern and controls for the front end display, as well as the deployment methods for the information architecture. With the Akumina frameworks, the design patterns for obtaining data and displaying it are already in place, and we need merely use those, saving us time and effort vs building from scratch.
+When we compare the 2 solutions, we see that the difference lies in the actual implementation of the solution. Specifically, we use the Akumina design pattern and controls for the front end display, as well as the deployment methods for the information architecture. With the Akumina frameworks, the design patterns for obtaining data and displaying it are already in place, and we just use those, saving us time and effort vs. building from scratch.
 
 Since we use an existing widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm). If we want to change the functionality, we can also do so easily.
 
-Finally, we have the ability to export our work into a single package, and publish into a library for easy reuse via Akumina's [widget store](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm). Anyone using the solution in the future can just click to download or import the zip file.
-
-
+Finally, we have the ability to export our work into a package, and reuse it via [widget export and import](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm). Anyone using the solution in the future can just import the zip file, drastically lowering effort to reproduce the solution.
 
 ## References
 For more information see the following:
