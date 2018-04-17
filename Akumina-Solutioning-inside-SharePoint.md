@@ -24,15 +24,15 @@ The example we will use is a list of company events or dates, with the following
 * Shows a chronologically ordered list of items. 
 * For each item, there is a date, title, summary and an optional hyperlink.
 * The items shall be from today onward.
-* The display shall approximate the image above, and be responsive.
 * Implement caching on the returned data for performance considerations. 
 
 Translating those requirements into our model, we get the following.
+
 | Area           | Questions | Answers |
 | -------------  | ------------| ------------|
-| UI Model       | What values will we show? | Each event date, title, summary and an optional hyperlink |
+| UI Model       | What values will we show? | Each event has a date, title, summary and an optional hyperlink |
 |                | How will we display the data? | TBD |
-| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. |
 | Data           | Where does the data come from? | TBD |
 |                | How do we get it? | TBD |
 
