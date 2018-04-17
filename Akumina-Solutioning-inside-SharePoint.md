@@ -30,13 +30,13 @@ Translating those requirements into our model, we get the following.
 
 | Area           | Questions | Answers |
 | -------------  | ------------| ------------|
-| UI Model       | What values will we show? | Each event has a date, title, summary and an optional hyperlink |
+| UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink |
 |                | How will we display the data? | TBD |
 | Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. |
 | Data           | Where does the data come from? | TBD |
 |                | How do we get it? | TBD |
 
-We will examine how we would solution this in SharePoint, and then compare and contrast with the Akumina solution.
+Note, we still have some gaps in our table. We will fill these in the next sections are define the solution in SharePoint, and then compare and contrast with a solution using Akumina.
 
 ## Calendar Events: SharePoint Solution
 Given the requirements above, we now look to solution inside SharePoint. In our example, we know that we have to store, manage and display our data that provides this capability. As such, the outline of our solution is thus:
