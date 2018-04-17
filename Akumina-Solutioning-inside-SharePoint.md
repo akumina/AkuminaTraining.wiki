@@ -60,11 +60,11 @@ We now contrast that with the solution inside SharePoint using the Akumina frame
 | Area           | Questions | Answers | Akumina Solution
 | -------------  | ------------| ------------| ------------|
 | UI Model       | What values will we show? | A list of events, each with a date, title, summary and an optional hyperlink | |
-|                | How will we display the data? | Important Dates widget | Akumina widget using an HTML view. |
-| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | Callback, custom widget|
+|                | How will we display the data? | Important Dates widget | Widget, HTML view |
+| Business Logic | What are the rules for getting the data? | Event must be today and in the future, sorted by dates. When requested, the data will be put into a timed cache. If the data is requested within the cache time, then the version in the cache shall be returned. | Callback, widget |
 | Data           | Where does the data come from? | Custom List | List and content type added automatically via widget packages. Caching provided as part of the widget framework. |
-|                | How do we get it? | CAML Query | Using JSOM and a jQuery Ajax call. The framework provides use this capability.|
-| Management     | How will it be managed?  | AppManager App | Only relevant personas will see and interact with it. |
+|                | How do we get it? | CAML Query | Using JSOM and a jQuery Ajax call; framework provided capability. |
+| Management     | How will it be managed?  | AppManager | App targeted to specific roles. |
 
 
 > This recommended solution utilizes a subset of Akumina's pre-built functionality that organizations can leverage to accelerate the overall deployment of solutions across Office 365 and SharePoint.
