@@ -2,7 +2,8 @@
 As of 4.0.0.0, the **UICallbackMethod** property surfaces an integration point where we pass a callback function that is called after data is bound to the Widget's view html. This enables view specific javascript (like a jquery plugin or click eventing) to be executed when the widget is loaded.
 
 ### Addendum
-The UICallbackMethod is currently only available within the GenericList and GenericItem widgets.
+The UICallbackMethod is currently only available within the GenericList,GenericItem and QuickLink widgets.
+ If you require this functionality for additional widgets, please contact support, with the 4.0 branch we can patch just the widget code is very simple for us to do for you.
 
 ## Walkthrough
 In the following Walkthrough, we will incorporate an FAQ widget whose answers will slide up and down via a jquery accordion menu. The jquery will be bound to an onclick event within the UICallbackMethod.
