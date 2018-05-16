@@ -1,8 +1,3 @@
-# Table of Contents
-1. [Introduction](#introduction)
-2. [Edit View](#edit-view)
-3. [Deploying](#deploying)
-
 ## Introduction
 
 **Version: Akumina 3.4.0.0+**
