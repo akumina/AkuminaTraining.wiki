@@ -9,20 +9,24 @@
 
 The Akumina solution includes an Add Favorites capability. This can be easily reused via a few simple steps.
 
-## Favorites_AK List
+## Pre conditions
 
-The my favorites data is stored in a list that get deployed by default by the system. This is the Favorites_AK list, which is present in core and foundation deployments.
+To use the favorites, you will first need 2 things:
+* A div with id="favorites-popup" - this is found in the default template /Style Library/DigitalWorkplace/Content/templates/Core/AdditionalMasterMarkup.html
+* A custom list named Favorites_AK - The my favorites data is stored her and this list is automatically deployed in core and foundation sites.
 
-| FieldName     | Type                | Settings  | Description|
-| ------------- |---------------------| ------------|------------|
-| Title         | Single line of text | *Required: Yes *Enforce Unique: No *Max Characters: 255 *Default Value: Text         | . |
-| HyperLink| Multiple lines of text | Max: Default value | . |
-| Open With  | Choice              | Required: No, Enforce Unique: No, Choices:Same Window
-New Window  |   |
+## Opening the dialog
 
-## Edit View
-
-To have a entry 
-
+To call the Add Favorite dialog, you only have the call the **ShowAddFavoriteDialog** function. his can be done as part of a link, as shown below:
 
     <a href="#" onclick="ShowAddFavoriteDialog();">
+
+
+## Reference: Favorites_AK List
+
+| FieldName     | Type                | Settings  |
+| ------------- |---------------------| ------------|
+| Title         | Single line of text | *Required: Yes  |
+| HyperLink     | Multiple lines of text | Plain text |
+| Open With     | Choice              | Same Window, New Window  |
+
