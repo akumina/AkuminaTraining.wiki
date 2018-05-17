@@ -1,6 +1,7 @@
-## Introduction
+## Applies to
+Akumina 3.4.0.0 and later
 
-**Version: Akumina 3.4.0.0+**
+## Introduction
 
 This article explains how to display the currently logged in user's display name and avatar.
 
