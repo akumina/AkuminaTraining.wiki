@@ -3,7 +3,7 @@ Akumina 3.4.0.0 and later
 
 ## Introduction
 
-This article explains how to display the currently logged in user's display name and avatar.
+This article explains how to display the currently logged in user's display name and avatar, using the UserContext object.
 
 ![Username and Avatar](https://akuminadownloads.blob.core.windows.net/wiki/training/images/UserNameAndAvatar/UsernameAndAvatar.png)
 
