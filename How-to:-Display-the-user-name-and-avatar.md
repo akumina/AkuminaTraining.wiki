@@ -25,49 +25,39 @@ or
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint 
 2. Paste the Code within digitalworkplace.custom.js
 3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-4. Navigate to a page on your Akumina Foundation site
+4. Navigate to a page on your Akumina site
 5. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-6. Refresh the page. The alert should fire. Inspect the page and enter Akumina.Digispace.UserContext.MyCustomProperty into the console to view your property
+6. Refresh the page.
 
 ## Code
 ```javascript
-var AdditionalSteps = AdditionalSteps || {
+function ShowWelcomeMessage() {
+    SetUserName(".userNameDisplay");
+    SetUserProfileImage(".userImageDisplay", true);
+
+    //the framework will not go to the next step until you fire this event
+    Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
 }
 
-if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+function SetUserName(element) {
+    var msg = "Welcome " + Akumina.Digispace.UserContext.DisplayName;
+    $(element).text(msg);
+}
 
-    AdditionalSteps.MoreSteps = {
-
-        Init: function () {
-            console.log('AdditionalSteps.MoreSteps.Init');  
-			var steps = [];
-			steps.push({ stepName: "Initializing Rail", additionalSteps: [{ name: "Access User Context", callback: AccessUserContext}] });
-			steps.push({ stepName: "Access User Context", additionalSteps: [{ name: "Add My Data To User Context", callback: AddMyDataToUserContext}] });
-            return steps;
-		}       
+function SetUserProfileImage(element, userName, backgroundImage) {
+    var img = "/_layouts/15/userphoto.aspx?size=S&username=" + Akumina.Digispace.UserContext.UserLoginName.split('@')[0];
+                
+    if(backgroundImage) {
+        $(element).css({'border-radius':'1em', 'background': 'url(' + img + ') center center/cover'});
+    }
+    else {
+        $(element).attr('src', img);
     }
 }
-
-function AccessUserContext() {
-	//Grab LoginName
-	var loginName = Akumina.Digispace.UserContext.LoginName;
-	
-	//Display LoginName
-	alert ("Login Name: " + loginName);
-	
-	//Move on to next step
-	Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
-
-}
-function AddMyDataToUserContext() {
-    //stuff custom data into Digispace usercontext
-    Akumina.Digispace.UserContext.MyCustomProperty = "Custom Value";
-	
-	//Move on to next step
-    Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
-
-}
 ```
+
+> Note that the classes passed to SetUserName and SetUserProfileImage must match the classes in your html.
+
 ## Result
 
 ![Username and Avatar](https://akuminadownloads.blob.core.windows.net/wiki/training/images/UserNameAndAvatar/UsernameAndAvatar.png)
