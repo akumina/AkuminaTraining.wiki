@@ -31,6 +31,22 @@ or
 
 ## Code
 ```javascript
+var AdditionalSteps = AdditionalSteps || {
+}
+
+if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+
+    AdditionalSteps.MoreSteps = {
+
+        Init: function () {
+            console.log('AdditionalSteps.MoreSteps.Init');  
+            var steps = [];
+            steps.push({ stepName: "Initialize Generic Controls", additionalSteps: [{ name: "Show Welcome Message", callback: ShowWelcomeMessage}] });
+            return steps;
+		}       
+    }
+}
+
 function ShowWelcomeMessage() {
     SetUserName(".userNameDisplay");
     SetUserProfileImage(".userImageDisplay", true);
