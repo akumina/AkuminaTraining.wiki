@@ -77,6 +77,7 @@ To obtain the sitedeployer console application, please look at the *[Code](https
 
 > You will need to download the entirety of the SampleFrontEndStarterProject.
 
+Package examples can be found at https://github.com/akumina/AkuminaTraining/tree/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite/SiteDefinitions
 
 
 
