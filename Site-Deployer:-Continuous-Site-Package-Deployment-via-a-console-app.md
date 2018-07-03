@@ -53,7 +53,7 @@ The following list are use cases where the site deployer tool will provide benef
 * A project needing a development and staging environment - changes can be trialed in the development environment, then deployed using the tool to the production environment.
 
 ## Download
-To obtain the sitedeployer console application, please contact support@akumina.com
+To obtain the sitedeployer console application, please look at the *[Code](https://github.com/akumina/AkuminaTraining/tree/master/SampleFrontEndStarterProject)* section of this wiki.
 
 
 
