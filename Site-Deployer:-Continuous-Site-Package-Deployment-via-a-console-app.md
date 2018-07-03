@@ -37,6 +37,24 @@ To run the tool, you will use the following command (from a command prompt or ba
 
     tools\Akumina.SiteDeployer.exe options masterpage,js envdir C:\source\Site\ assetdirectory packageFolderName spdirectory DigitalWorkplace spurl https://tenant.sharepoint.com/sites/sharepointsitecollection spuser user@tenant.onmicrosoft.com sppassword userpassword
 
+## Options
+> See the [deploy.js](https://github.com/akumina/AkuminaTraining/blob/master/SampleFrontEndStarterProject/tools/deploy.js) file in SampleFrontEndStarterProject  
+
+The following options are available for deployment:
+* masterpage
+* js
+* css
+* lists
+* layouts
+* pages
+* controls - updates page content per the _assetdirectory_/PageContent directory
+* widgets - deploys widget pacakages in the _assetdirectory_/WidgetPackages directory
+* contentfiles
+* imagefiles - uploads images in the _assetdirectory_/branding/images directory
+* updatelists
+* homepage
+* fonts - uploads fonts in the _assetdirectory_/branding/fonts directory
+
 ## Example:
 In this example, we have a basic site package that only deploys a single list:
 ![](https://akuminadownloads.blob.core.windows.net/wiki/SitePackages/SiteDeployer-packageFolderName.png)
