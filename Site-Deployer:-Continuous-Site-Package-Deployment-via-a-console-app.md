@@ -26,14 +26,16 @@ The site deployer accepts several command line parameters:
 
 | Property|  Description|
 | ------------- |---------------------|
-| assetdirectory | The name of the package to be deployed; this corresponds to the folder name of the site package.    |
+| options | The artifacts to deploy from the package. |
+| envdir | The path to the package directory. See the SampleFrontEndStarterProject in the code link below. |
+| assetdirectory | The name of the package to be deployed; this corresponds to the folder name of the site package off the envdir. |
 | spurl | The URL of the site that the package will be executed against. |
-| spuser |  The user to execute the package.    | 
-| sppassword | The password of the user to execute the package.    |
+| spuser |  The user to execute the package. | 
+| sppassword | The password of the user to execute the package. |
 
-To run the tool, you will use the following command (from a command prompt or batch file):
+To run the tool, you will use the following command (from a command prompt or batch file, assumes the exe is in a directory named tools and you are in the parent directory to that). The example below deploys the master page and the js files to the specified site collection:
 
-    Akumina.SiteDeployer.exe assetdirectory packageFolderName spuser user@tenant.onmicrosoft.com sppassword userpassword spurl https://tenant.sharepoint.com/sites/sharepointsitecollection
+    tools\Akumina.SiteDeployer.exe options masterpage,js envdir C:\source\Site\ assetdirectory packageFolderName spdirectory DigitalWorkplace spurl https://tenant.sharepoint.com/sites/sharepointsitecollection spuser user@tenant.onmicrosoft.com sppassword userpassword
 
 ## Example:
 In this example, we have a basic site package that only deploys a single list:
