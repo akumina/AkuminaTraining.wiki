@@ -5,6 +5,13 @@ Akumina 4.0.0.0 and later
 
 > Before proceeding, please review the [Site Package Overview](https://github.com/akumina/AkuminaTraining/wiki/Site-Package-Overview).
 
+## Download
+To obtain the sitedeployer console application, please look at the *[Code](https://github.com/akumina/AkuminaTraining/tree/master/SampleFrontEndStarterProject)* section of this wiki, at SampleFrontEndStarterProject/tools/Akumina.SiteDeployer.exe
+
+> You will need to download the entirety of the SampleFrontEndStarterProject.
+
+Package examples can be found at https://github.com/akumina/AkuminaTraining/tree/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite/SiteDefinitions
+
 ## Overview
 An Akumina site is deployed via a site package; it is fundamentally a "package" of instructions, files, pages and other artifacts that determines what gets deployed into a site and/or site collection. This **same** site package can be deployed either:
 * By a business user inside AppManager, using the Site Creator/Deployment Manager app.
@@ -72,12 +79,7 @@ The following list are use cases where the site deployer tool will provide benef
 * A distributed team of Akumina Developers - Using a continuous integration server such as CruiseControl.NET to deploy changes on demand.
 * A project needing a development and staging environment - changes can be trialed in the development environment, then deployed using the tool to the production environment.
 
-## Download
-To obtain the sitedeployer console application, please look at the *[Code](https://github.com/akumina/AkuminaTraining/tree/master/SampleFrontEndStarterProject)* section of this wiki, at SampleFrontEndStarterProject/tools/Akumina.SiteDeployer.exe
 
-> You will need to download the entirety of the SampleFrontEndStarterProject.
-
-Package examples can be found at https://github.com/akumina/AkuminaTraining/tree/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite/SiteDefinitions
 
 
 
