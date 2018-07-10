@@ -3,76 +3,39 @@ Akumina 3.4.0.0 and later
 
 ## Introduction
 
-This article explains how to add the Google Analytics tag to .
+This article explains how to properly add the Google Analytics tag to an Akumina site. 
 
-![Username and Avatar](https://akuminadownloads.blob.core.windows.net/wiki/training/images/UserNameAndAvatar/UsernameAndAvatar.png)
-
-## How to Deploy
-1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint 
-2. Paste the Code within digitalworkplace.custom.js
-3. Upload the updated digitalworkplace.custom.js to the “/Style Library/DigitalWorkplace/JS” folder within SharePoint
-4. Navigate to a page on your Akumina site
-5. Flush your cache by clicking on the Akumina icon in the left rail, clicking the refresh icon, then clicking “Refresh All Cache”
-6. Refresh the page.
+![Google Analytics](https://akuminadownloads.blob.core.windows.net/wiki/training/images/googleanalytics/Google%20Analytics.png)
 
 ## Code
-```javascript
-var AdditionalSteps = AdditionalSteps || {
-}
+>This code will be placed right after the <HEAD> tag in the master page.
 
-if ((typeof AdditionalSteps.MoreSteps) === 'undefined') {
+The google analytics code is below; replace *'UA-101111111-1* with your correct identifier.
 
-    AdditionalSteps.MoreSteps = {
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async="async" src="https://www.googletagmanager.com/gtag/js?id=UA-101111111-1"></script>
+		<script>
+		  window.dataLayer = window.dataLayer || [];
+		  function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date());
+		 
+		  gtag('config', 'UA-101111111-1');
+		</script>
 
-        Init: function () {
-            console.log('AdditionalSteps.MoreSteps.Init');  
-            var steps = [];
-            steps.push({ stepName: "Initialize Generic Controls", additionalSteps: [{ name: "Show Welcome Message", callback: ShowWelcomeMessage}] });
-            return steps;
-		}       
-    }
-}
+>Note that we change *async* to include a value, to prevent an error inside SharePoint
 
-function ShowWelcomeMessage() {
-    SetUserName(".userNameDisplay");
-    SetUserProfileImage(".userImageDisplay", true);
+    <script async src=
 
-    //the framework will not go to the next step until you fire this event
-    Akumina.Digispace.AppPart.Eventing.Publish('/loader/onexecuted/');
-}
+becomes:
 
-function SetUserName(element) {
-    var msg = "Welcome " + Akumina.Digispace.UserContext.DisplayName;
-    $(element).text(msg);
-}
+    <script async="async" src=
 
-function SetUserProfileImage(element, userName, backgroundImage) {
-    var img = "/_layouts/15/userphoto.aspx?size=S&username=" + Akumina.Digispace.UserContext.UserLoginName.split('@')[0];
-                
-    if(backgroundImage) {
-        $(element).css({'border-radius':'1em', 'background': 'url(' + img + ') center center/cover'});
-    }
-    else {
-        $(element).attr('src', img);
-    }
-}
-```
-
-> Note that the classes passed to SetUserName and SetUserProfileImage must match the classes in your html.
-
-## Result
-
-![Username and Avatar](https://akuminadownloads.blob.core.windows.net/wiki/training/images/UserNameAndAvatar/UsernameAndAvatar.png)
-
-The current user's display name and avatar are displayed on the page.
+## How to Deploy
+1. Identify the current master page used by the site. You can go to [siteurl]/_layouts/15/ChangeSiteMasterPage.aspx and see what is listed for "Site Master Page".
+2. Locate the master page in the Master Page Gallery, and download the same. For an Akumina Foundation site, the master page is located at [siteurl]/_catalogs/masterpage/DigitalWorkPlace/digitalworkspace.html
+2. Paste the code (witg correct identifier) right after the <HEAD> tag in the master page.
+3. Re-upload the updated master page into the master page gallery.
+4. Publish the master page to ensure that all users can see it.
 
 ## References
-To learn how to customize the Page Life Cycle using the Akumina Framework see the following articles:
-* [Core Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Core-Steps)
-* [Akumina Foundation Site Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Digital-Workplace-Shipped-Site-Steps)
-* [Execution Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle-framework:-execution-steps)
-* [Adding Custom Steps](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
-* [Hello World Step](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Hello-World-Step)
-* [Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
-* [Accessing a List](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Accessing-a-List)
-* [Appending Additional Markup during the Page Life Cycle](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Adding-Custom-Steps)
+* [Google Analytics Help Center](https://support.google.com/analytics/)
