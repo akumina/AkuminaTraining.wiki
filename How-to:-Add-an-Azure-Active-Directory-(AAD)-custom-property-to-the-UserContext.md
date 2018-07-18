@@ -29,7 +29,11 @@ By default The Akumina framework will return a base set of properties from AAD, 
 * PostalCode
 
 ## Code
-In our example, we want to get 2 additional properties from AAD: extension_15a57b96db9b4c1db3446b618c8eeab6_employeetype and usagelocation. To do so, we need to add them to the call that is made to get the current user properties, by editing the **Akumina.Digispace.UserContext.customProperties** object.
+In our example, we want to get 2 additional properties from AAD: 
+* extension_15a57b96db9b4c1db3446b618c8eeab6_employeetype
+* usagelocation
+
+To do so, we need to add them to the call that is made to get the current user properties, by editing the **Akumina.Digispace.UserContext.customProperties** object.
 
 >We edit the property as we want to add fields to the call.
 
