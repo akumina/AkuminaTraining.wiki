@@ -5,9 +5,28 @@ Akumina 4.0.0.0 and later
 
 ## Introduction
 
-This article explains how to add a custom property in Azure Active Directory (AAD) to the UserContext. By default the  
+When using Azure Active Directory, if you have custom properties you will often want to use these for personalizationand other purposes. This article explains how to add a custom property in Azure Active Directory (AAD) to the UserContext.
 
-![User Properties-Init](https://akuminadownloads.blob.core.windows.net/wiki/training/images/AADProperties/UserProps-Init.png)
+![User Properties-Custom](https://akuminadownloads.blob.core.windows.net/wiki/training/images/AADProperties/UserProps-Custom.png)
+
+## Overview
+By default The Akumina framework will return a base set of properties from AAD, shown below.
+* Department
+* UsageLocation
+* DisplayName
+* GivenName
+* Id
+* JobTitle
+* Mail
+* MobilePhone
+* OfficeLocation
+* PreferredLocation
+* Surname
+* UserPrincipalName
+* BusinessPhones
+* City
+* State
+* PostalCode
 
 ## Code
 In our example, we want to get 2 additional properties from AAD: extension_15a57b96db9b4c1db3446b618c8eeab6_employeetype and usagelocation. To do so, we need to add them to the call that is made to get the current user properties, by editing the **Akumina.Digispace.UserContext.customProperties** object.
