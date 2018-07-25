@@ -62,4 +62,4 @@ For a new user, go to the dashboard page and you will see the controls specified
 
 ## References
 To learn how to customize the Page Life Cycle using the Akumina Framework see the following articles:
-* TBD
+[Page Life Cycle Overview](https://github.com/akumina/AkuminaTraining/wiki/Page-Life-Cycle:-Overview)
