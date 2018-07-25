@@ -1,8 +1,10 @@
 ## Applies to
-Akumina Foundation 4.0.0.0 and later
+Akumina Foundation 4.0.1802.0159 and later
 
 ## Overview
-TBD
+There may be cases where you would like to automatically add default Dashboard widgets to the Dashboard page so it is already populated when a user FIRST accesses their Dashboard.  The following steps and code can be used to enable that capability and specify which widgets to add, and in what position, by default.
+
+**NOTE**: Once a user accesses their dashboard page for the first time, and the default widgets are applied, this code will no longer have any impact.  Any changes the user makes to their dashboard from that point forward will be maintained, including removing the original default widgets.
 
 ## How to Deploy
 1. Download digitalworkplace.custom.js from the “/Style Library/DigitalWorkplace/JS” folder within SharePoint 
