@@ -7,6 +7,25 @@ Akumina Foundation 4.0.0.0 and later
 The replacement step code here is for multi lingual sites who want to optimize performance by not downloading the ll-cc.js token files.
 
 ## Adding the language file content
+The contents of the ll-cc.js language files in the path **/Style%20Library/DigitalWorkplace/Content/language/** must be brought into the digitalworkplace.custom.js file, or a file of your choice. This is in place of the framework dynamically loading this file. Since we have multiple languages, we will set different variables, then set a default on the **lang** object. In the step code, we will switch languages as needed.
+
+For each file, we add its contents to a variable, **window["ll-cc-lang"]**. So in the files,
+
+    lang = {
+
+becomes 
+
+    window["en-us-lang"] = {
+
+when we add it to the file. Note, we can automate this step as part of our build process. We then set **lang** to our default language:
+
+    // set to default
+    lang = window["en-us-lang"];
+
+The result is shown below:
+
+![language objects in custom.js](https://akuminadownloads.blob.core.windows.net/wiki/training/images/languages/customJSlang.png)
+
 
 ## Step
 The **LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** step must be disabled, either via the configuration or the following line in  **LoaderConfiguration.Custom**:
@@ -17,6 +36,9 @@ The **LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS** step must be disabled, either v
 ![LoaderConfiguration.Custom](https://akuminadownloads.blob.core.windows.net/wiki/training/images/languages/loaderConfig-loaduserlanguar.png)
 
 ## Code
+The code below is similar to **CoreSteps.LoadUserLanguage**, but will use the language objects above instead of downloading the files.
+
+The main function is **AdditionalSteps.MoreSteps.LoadUserLangSettings**.
 
 ```javascript
 var AdditionalSteps = AdditionalSteps || {
