@@ -170,6 +170,16 @@ be properly replaced)
 Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
 ````
 
+### For MULTI-LINGUAL sites - Fetching the ll-cc.js TOKEN files
+The contents of the ll-cc.js language files in the path /Style%20Library/DigitalWorkplace/Content/language/ must be brought into the digitalworkplace.custom.js file, or a file of your choice. This is in place of the framework dynamically loading this file. Since we have multiple languages, we will set different variables, then set a default on the lang object. In the step code, we will switch languages as needed.
+
+This process is detailed in the following article:
+  * [Replacement step code](https://github.com/akumina/AkuminaTraining/wiki/Replacement-step-code-to-fetch-the-ll-cc.js-token-file-for-multi-lingual)
+
+````Javascript
+Akumina.Digispace.ConfigurationContext.CONSTANTS.LOADER_STEPS_ENABLE_LOADUSERLANGSETTINGS = false;
+````
+
 ### For MULTI-LINGUAL sites - Fetching the enabled languages from the 'Languages_AK' list
 (this step can be disabled if you are done configuring the languages that will be used on the site, there is no need to query this list, you MUST supply a new step that sets the enabled languages or the framework will fail to function)
   * Replacement step code
