@@ -9,7 +9,7 @@ The replacement step code here is for multi lingual sites who want to optimize p
 ## Adding the language file content
 The contents of the ll-cc.js language files in the path **/Style%20Library/DigitalWorkplace/Content/language/** must be brought into the digitalworkplace.custom.js file, or a file of your choice. This is in place of the framework dynamically loading this file. Since we have multiple languages, we will set different variables, then set a default on the **lang** object. In the step code, we will switch languages as needed.
 
-For each file, we add its contents to a variable, **window["ll-cc-lang"]**. So in the files,
+For each file, we add its contents to a variable, **window["ll-cc-lang"]**. So for example, in the en-us.js file,
 
     lang = {
 
@@ -17,7 +17,7 @@ becomes
 
     window["en-us-lang"] = {
 
-when we add it to the file. Note, we can automate this step as part of our build process. We then set **lang** to our default language:
+when we add it to the digitalworkplace.custom.js file. Note, we can automate this step as part of our build process. We then set **lang** to our default language:
 
     // set to default
     lang = window["en-us-lang"];
