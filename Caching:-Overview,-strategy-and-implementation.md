@@ -19,6 +19,15 @@ The Akumina framework provides several caching levels by default, detailed in th
 # Caching Strategy
 The overall goal with caching is to make the site more performant while retaining the ability to deliver content to users in a timely manner. To this end, a properly executed caching strategy will be tuned to the data being shown.
 
+As a general rule, all data should be cached. Data will have different caching needs, but this can be accomodated by making the cache values low, yet still greater than zero. The startegy depends on the data to be shown, and how often that is to be refreshed. Some examples:
+
+| Data     | Change frequency                | Strategy|
+| ------------- |---------------------| ------------|
+| Calendar        | Hourly              | A medium cache value, 60 minutes or greater. |
+| News | Constant | A low cache value, 5 minutes or less. |
+| Employee Spotlight  | Daily              | A high cache value, 24 hours |
+
+We can see here we target our cache values to match the frequency of the data. As that need changes we can address the cache duration over time.
 
 # Implementation: APIs
 The Akumina framework provides a javascript wrapper to get and set caching keys; these are located in the **Akumina.AddIn.Cache** namespace. To set a cache key, you must provide the keyname, value and expiration (in minutes):
