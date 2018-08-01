@@ -14,7 +14,13 @@ For front end caching of widget data, views, etc., Akumina uses a feature of mod
 Since localStorage cache does not have the concept of expiration, we additionally leverage a wrapper component that provides this capability. So in this way we provide a timed caching mechanism that is used throughout the framework.
 
 # Caching levels
-The Akumina framework provides several caching levels by default, detailed in the article [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching).
+The Caching Strategy of the site determines how often the Akumina Framework cache is refreshed within a browser. The heavier the caching strategy, the less often a page needs to execute the entire page life cycle. Caching strategies are set via the Configuration Settings in the Site Creator. Caching strategies have a set list of names that correspond to specific Caching Intervals, which are listed in minutes. Use one of the following values when setting up your caching strategy.
+
+* **off** - 0 minutes
+* **light** - 1 minute
+* **medium** - 60 minutes
+* **heavy** - 360 minutes
+* **extreme** - 1440 minutes
 
 # Caching Strategy
 The overall goal with caching is to make the site more performant while retaining the ability to deliver content to users in a timely manner. To this end, a properly executed caching strategy will be tuned to the data being shown.
@@ -65,7 +71,9 @@ Akumina caching values are set in 2 locations:
 * Globally - for the site as part of the global settings.
 * Per Control - a setting for each individual control
 
-Cache is set globally for the site via the site creator and you can read more about this by referencing [Caching Strategy (Part of Core Site)](http://akumina.com/learningcenter/Content/IG/FoundSiteInstall.htm). Look for "Caching Strategy (Part of Core Site)".
+Cache is set globally for the site via the site creator and you can read more about this by referencing [Caching Strategy (Part of Core Site)](http://akumina.com/learningcenter/Content/IG/FoundSiteInstall.htm). Look for "Caching Strategy (Part of Core Site)". Below is a screenshot of the setting inside the site creator:
+
+![Site Creator caching settings](http://akumina.com/learningcenter/Content/Resources/Images/Akumina%20Foundation%20Site%20Install%20Configuration%20Guide%20V4.3/Akumina%20Foundation%20Site%20Installation_10_668x65.png)
 
 Cache on the controls is set on a per control basis. You can see in the properties dialog below the property **Cache Interval**. When this value is either -1 or left unset, then the system default value is used.
 
