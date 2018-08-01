@@ -40,7 +40,7 @@ You can obtain the value of a cache key via the **Get** method:
 
 While the item is cached, it will return the value. After the expiration, a **null** is returned.
 
-# Implementation: Custom Widgets
+# Implementation: in custom widgets
 All Akumina widgets support caching via the **cacheinterval** property; it is recommended that all custom widgets make use of cache as well. It is very easy to implement, in the widget code (usually in the Render method), there will be a call to get the cache value. If there is a value return it, if null, then get the data from the data source.
 
 In pseudo code, this is shown as:
@@ -54,7 +54,16 @@ In pseudo code, this is shown as:
         Akumina.AddIn.Cache.Get(cacheKey, data, cacheExpiration);
     }
 
-Used in conjunction with a user defined cacheinterval property, cache will speed up the display of the widget on the page.
+Used in conjunction with a settable **cacheinterval** property, cache will speed up the display of the widget on the page.
+
+# Implementation: Settings
+Akumina caching values are set in 2 locations:
+* Globally - for the site as part of the global settings.
+* Per Control - a setting for each individual control
+
+Cache is set globally for the site via the site creator and you can read more about this by referencing [Caching Strategy (Part of Core Site)](http://akumina.com/learningcenter/Content/IG/FoundSiteInstall.htm). Look for "Caching Strategy (Part of Core Site)".
+
+Cache on the controls is set 
 
 # Implementation: Diagnostics
 
