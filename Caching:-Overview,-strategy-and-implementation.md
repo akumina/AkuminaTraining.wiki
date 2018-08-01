@@ -2,16 +2,18 @@
 Akumina Foundation 3.4 and above
 
 # Overview
-The Akumina framework has a built in caching subsystem that is used in the front end framework. This article will detail 
+The Akumina framework has a built in caching subsystem that is used in the front end framework. This article will detail how caching is used inside Akumina, the strategy surrounding using the cache, and the implementation of caching in your own widgets.
 
-# Required List Columns
-> This is ONLY if the list is enabled for multilingual and not on the Language Neutral List.
+> Note, this deals exclusively with front end caching; in other words, how components within JavaScript cache data and other objects.
 
-To make content apps multilingual enabled within interchange, the list that those content apps are connected to need to have certain data columns available in them. Specifically, there are 3 columns that are used to update a list to be multilingual aware.
+# Technical details
+For front end caching of widget data, views, etc., Akumina uses a feature of modern browsers called the **localStorage**. This is a persistent client side cache, that is used to store data. You can read more about the localStorage at the developer.mozilla.org [documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
 
-> This is important information because if you need to make any manual updates to any lists that you have created for multilingual, this is the process that can be used.
+Since localStorage cache does not have the concept of expiration, we additionally leverage a wrapper component that provides this capability. So in this way we provide a timed caching mechanism that is used throughout the framework.
 
-There are 3 columns in the list (using the important dates_AK list as an example) required for multi lingual.
+
+
+# Caching levels
 
 | FieldName     | Type                | Properties  | Description|
 | ------------- |---------------------| ------------|------------|
