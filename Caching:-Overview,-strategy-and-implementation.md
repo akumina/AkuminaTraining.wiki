@@ -16,6 +16,13 @@ Since localStorage cache does not have the concept of expiration, we additionall
 # Caching levels
 The Akumina framework provides several caching levels by default, detailed in the article [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching).
 
+# Caching Strategy
+The overall goal with caching is to make the site more performant while retaining the ability to deliver content to users in a timely manner. To this end, a properly executed caching strategy will be tuned to the data being shown.
+
+
+# Implementation: APIs
+The Akumina 
+
 # References
 * [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
 * [Caching: Modifying Widget Caching Settings](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Widget-Caching-Settings)
