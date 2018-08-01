@@ -74,8 +74,21 @@ Cache on the controls is set on a per control basis. You can see in the properti
 When set, this value will override the siste setting for this control ONLY.
 
 # Implementation: Diagnostics
+The Akumina framework provides several diagnostic tools to assist a developer in optimizing the use of cache. In the framework debug panel, we provide a **SP Call Count** property. This value, shown below, corresponds to the number of times a call "leaks" through the cache.
 
+![SPCallCount](https://akuminadownloads.blob.core.windows.net/wiki/training/images/caching/Cache-SPCallCount.png)
 
+There are several implications of this value:
+* This number should be as low as possible.
+* This number will be higher on the first page load and lower subsequently.
+
+We can tune this number by changing the cache values for the individual widgets, and on the widget properties screen we can also see how many minutes are left in the cache for a given widget:
+
+![Widget Properties](https://akuminadownloads.blob.core.windows.net/wiki/training/images/caching/Cache-WidgetProperties.png)
+
+Finally, we can use another feature of the debug panel, **Widgets on page**, to inspect the cache interval values of all widgets on the page. We can see any controls with a low or no cache value, and determine if these can be altered.
+
+![Widgets on page](https://akuminadownloads.blob.core.windows.net/wiki/training/images/caching/Cache-WidgetsOnPage.png)
 
 # References
 * [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
