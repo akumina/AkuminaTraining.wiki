@@ -40,6 +40,10 @@ You can obtain the value of a cache key via the **Get** method:
 
 While the item is cached, it will return the value. After the expiration, a **null** is returned.
 
+The system default value can be obtained via the ConfigurationContext:
+
+    Akumina.Digispace.ConfigurationContext.CachingStrategyInterval
+
 # Implementation: in custom widgets
 All Akumina widgets support caching via the **cacheinterval** property; it is recommended that all custom widgets make use of cache as well. It is very easy to implement, in the widget code (usually in the Render method), there will be a call to get the cache value. If there is a value return it, if null, then get the data from the data source.
 
@@ -63,9 +67,15 @@ Akumina caching values are set in 2 locations:
 
 Cache is set globally for the site via the site creator and you can read more about this by referencing [Caching Strategy (Part of Core Site)](http://akumina.com/learningcenter/Content/IG/FoundSiteInstall.htm). Look for "Caching Strategy (Part of Core Site)".
 
-Cache on the controls is set 
+Cache on the controls is set on a per control basis. You can see in the properties dialog below the property **Cache Interval**. When this value is either -1 or left unset, then the system default value is used.
+
+![Widget Properties](http://akumina.com/learningcenter/Content/Resources/Images/InterChange%20Widgets%20Reference%20Guide%20V3.4/Akumina%20Widgets%20Reference%20Guide_42_480x548.png)
+
+When set, this value will override the siste setting for this control ONLY.
 
 # Implementation: Diagnostics
+
+
 
 # References
 * [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
