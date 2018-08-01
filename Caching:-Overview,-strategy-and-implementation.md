@@ -21,7 +21,33 @@ The overall goal with caching is to make the site more performant while retainin
 
 
 # Implementation: APIs
-The Akumina 
+The Akumina framework provides a javascript wrapper to get and set caching keys; these are located in the **Akumina.AddIn.Cache** namespace. To set a cache key, you must provide the keyname, value and expiration (in minutes):
+
+    Akumina.AddIn.Cache.Set("keyname","value", Akumina.AddIn.Constants.MIN_CACHE_EXPIRATION);
+
+You can obtain the value of a cache key via the **Get** method:
+
+    Akumina.AddIn.Cache.Get("keyname");
+
+While the item is cached, it will return the value. After the expiration, a **null** is returned.
+
+# Implementation: Custom Widgets
+All Akumina widgets support caching via the **cacheinterval** property; it is recommended that all custom widgets make use of cache as well. It is very easy to implement, in the widget code (usually in the Render method), there will be a call to get the cache value. If there is a value return it, if null, then get the data from the data source.
+
+In pseudo code, this is shown as:
+
+    var data = Akumina.AddIn.Cache.Get(cacheKey);
+    if (data != null) {
+        // skip to bind template method
+        return;
+    } else {
+        // get the data from the source
+        Akumina.AddIn.Cache.Get(cacheKey, data, cacheExpiration);
+    }
+
+Used in conjunction with a user defined cacheinterval property, cache will speed up the display of the widget on the page.
+
+# Implementation: Diagnostics
 
 # References
 * [Caching: Modifying Site Caching](https://github.com/akumina/AkuminaTraining/wiki/Caching:-Modifying-Site-Caching)
