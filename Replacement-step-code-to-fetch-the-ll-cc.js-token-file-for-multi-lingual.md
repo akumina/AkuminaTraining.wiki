@@ -14,6 +14,7 @@ As a first step, we copy the ll cc files locally in your project, in the path sr
 For each file, we add its contents to a variable, **Akumina.Digispace.SiteContext["ll-cc-lang"]**. So for example, in the en-us.js file,
 
     lang = {
+      ...
 
 becomes
 
