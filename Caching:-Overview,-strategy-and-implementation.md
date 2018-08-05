@@ -64,7 +64,32 @@ In pseudo code, this is shown as:
         Akumina.AddIn.Cache.Get(cacheKey, data, cacheExpiration);
     }
 
-Used in conjunction with a settable **cacheinterval** property, cache will speed up the display of the widget on the page.
+Used in conjunction with a settable **cacheinterval** property, cache will speed up the display of the widget on the page. The property entry in the widget code would look like this:
+
+    this.SetDefaultsProperties = function (requestIn) {
+        var requestOut = requestIn
+        ...
+        requestOut.CacheInterval = _cur.GetPropertyValue(requestIn, "cacheinterval", "");
+        ...
+    };
+
+In addition, you can have methods that help in obtaining this value,
+
+    // Gets a unique cache ID value for the control
+    this.GetCacheKey = function () {
+        return Akumina.Digispace.ConfigurationContext.getCacheKey(_cur.properties.SenderId);
+    };
+    // Gets the cache interval value for the control
+    // If no value is set, or it is -1, then use the site setting
+    this.GetCacheInterval = function () {
+        if (_cur.properties.CacheInterval && _cur.properties.CacheInterval != null && !isNaN(_cur.properties.CacheInterval)) {
+            return parseInt(_cur.properties.CacheInterval);
+        }
+        else {
+            return Akumina.Digispace.ConfigurationContext.CachingStrategyInterval;
+        }
+    };
+
 
 # Implementation: Settings
 Akumina caching values are set in 2 locations:
