@@ -73,7 +73,7 @@ Used in conjunction with a settable **cacheinterval** property, cache will speed
         ...
     };
 
-In addition, you can have methods that help in obtaining this value,
+In addition, you can have methods that help in getting and setting the cache propertly:
 
     // Gets a unique cache ID value for the control
     this.GetCacheKey = function () {
