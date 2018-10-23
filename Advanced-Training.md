@@ -44,7 +44,7 @@ To access all of the developer wiki pages directly, you can expand the "Pages" l
 * Continuous Integration and Delivery
 * Content Management
     * [Creating a content app](http://akumina.com/learning-center/default.html#!Documents/creatingmodifyingcontentapps.htm)
-* Widget build out
+* Widget builder
     * Hello world!
     * Creating your own widget
     * Dashboard widgets
