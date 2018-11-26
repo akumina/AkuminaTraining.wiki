@@ -3,7 +3,7 @@
 
 [Akumina Developer Training](https://github.com/akumina/AkuminaTraining/wiki)
 
-[Akumina Learning Center](http://akumina.com/learningcenter/)
+[Akumina Learning Center](https://content.akumina.com/learningcenter/Content/Home.htm)
 
 [Akumina and SPFx](https://github.com/akumina/AkuminaTraining/wiki/Akumina-and-SPFx)
 
