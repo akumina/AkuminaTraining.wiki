@@ -72,7 +72,7 @@ if ((typeof Akumina.AddIn.HelloWorldListWidget) === 'undefined') {
             //data.Test = _cur.HelloWorldRequest.Test;
 			request.listName = "HelloWorldList_AK";
 			request.isRoot = true;
-			request.SelectFields = ["Title","Value"];
+			request.selectFields = ["Title","Value"].join();
 			
 			//Create instance of Akumina.Digispace.Data.SharePoint
 			var spcaller = new Akumina.Digispace.Data.SharePoint();
