@@ -145,13 +145,13 @@ The id of the content langugage to be retrieved from the list. This is a numeric
 ```javascript
 var request = {};
 //language code (Croatian)
-request.languageId = 1050;
+request.LanguageId = 1050;
 ```
 ### UserContext
 ```javascript
 var request = {};
 //language code from UserContext
-request.languageId = Akumina.Digispace.UserContext.LanguageId;
+request.LanguageId = Akumina.Digispace.UserContext.LanguageId;
 ```
 
 ### additionalProperties
