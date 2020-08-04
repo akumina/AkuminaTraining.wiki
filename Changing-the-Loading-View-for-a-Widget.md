@@ -89,6 +89,9 @@ _cur._loaderReady = true;
 }
 ````
 
+### Global variable
+The global loading template can also be altered by changing the following variable:
 
+    Akumina.Digispace.ConfigurationContext.LoadingTemplateHtml
 
 
