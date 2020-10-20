@@ -15,4 +15,4 @@ The indexer step is located at **CoreSteps.IndexPageData** and runs as one of th
 ## Run the indexer manually
 To run the index function manually, use the followng JavaScript function: 
 
-    SP.SOD.executeFunc('sp.js', 'SP.ClientContext', CoreSteps.IndexPageData.LoadPageData);
+    SP.SOD.executeFunc('sp.js', 'SP.ClientContext', CoreSteps.IndexPageData.IndexPage);
