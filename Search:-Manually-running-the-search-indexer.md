@@ -16,3 +16,14 @@ The indexer step is located at **CoreSteps.IndexPageData** and runs as one of th
 To run the index function manually, use the followng JavaScript function: 
 
     SP.SOD.executeFunc('sp.js', 'SP.ClientContext', CoreSteps.IndexPageData.IndexPage);
+
+An extended example, which shows how to run the Indexer when the Virtual Page is rendered:
+
+    if (Akumina.Digispace.SiteContext.IsVirtualPage){
+        // subscribe to the virtual page load function.
+        Akumina.Digispace.AppPart.Eventing.Subscribe("/page/render/", window.OnPageRenderHandler);
+    }
+    window.OnPageRenderHandler = function () {
+	CoreSteps.IndexPageData.IndexPage();
+    };
+
