@@ -24,6 +24,6 @@ An extended example, which shows how to run the Indexer when the Virtual Page is
         Akumina.Digispace.AppPart.Eventing.Subscribe("/page/render/", window.OnPageRenderHandler);
     }
     window.OnPageRenderHandler = function () {
-	CoreSteps.IndexPageData.IndexPage();
+        CoreSteps.IndexPageData.IndexPage();
     };
 
