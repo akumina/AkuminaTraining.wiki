@@ -18,10 +18,7 @@ We use an approach where we break the solution down into its parts; With these p
 
 
 ## Example: Calendar Events
-Now let us apply that approach to an example.
-![Company Events](http://akumina.com/learningcenter/Content/Resources/Images/InterChange%20Widgets%20Reference%20Guide%20V3.4/Akumina%20Widgets%20Reference%20Guide_12_720x277.png)
-
-The example we will use is a list of company events or dates, with the following requirements:
+Now let us apply that approach to an example - The example we will use is a list of company events or dates, with the following requirements:
 * Shows a chronologically ordered list of items. 
 * For each item, there is a date, title, summary and an optional hyperlink.
 * The items shall be from today onward.
@@ -74,11 +71,11 @@ Our first observation is that our thought process is exactly the same - we have 
 
 When we compare the 2 solutions, we see that the difference lies in the actual implementation of the solution. Specifically, we use the Akumina design pattern and controls for the front end display, as well as the deployment methods for the information architecture. With the Akumina frameworks, the design patterns for obtaining data and displaying it are already in place, and we just use those, saving us time and effort vs. building from scratch.
 
-Since we use an existing widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm). If we want to change the functionality, we can also do so easily.
+Since we use an existing widget, we do not have to build it but instead configure. If we need to change how the widget looks, we could alter it very easily by [extending the widget's view](https://community.akumina.com/knowledge-base/extending-a-widgets-view/). If we want to change the functionality, we can also do so easily.
 
-Finally, we have the ability to export our work into a package, and reuse it via [widget export and import](http://akumina.com/learningcenter/Content/WG/AKWidgetsImp_Exp.htm). Anyone using the solution in the future can just import the zip file, drastically lowering effort to reproduce the solution.
+Finally, we have the ability to export our work into a package, and reuse it via [widget export and import](https://community.akumina.com/knowledge-base/using-widget-export-import-in-appmanager/). Anyone using the solution in the future can just import the zip file, drastically lowering effort to reproduce the solution.
 
 ## References
 For more information see the following:
-* [Important Dates Widget](http://akumina.com/learningcenter/Content/WG/WRGImpDates.htm)
-* [Extending a Widget's View](http://akumina.com/learningcenter/Content/WG/ExtWidgetView.htm)
+* [Important Dates Widget](https://community.akumina.com/knowledge-base/importantdateswidget/)
+* [Extending a Widget's View](https://community.akumina.com/knowledge-base/extending-a-widgets-view/)
