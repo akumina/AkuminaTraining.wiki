@@ -9,7 +9,7 @@ Edit the SharePoint master page to append a **v** value (for version) to the end
 
     /style%20library/digitalworkplace/js/digitalworkplace.custom.js?v=20200226
 
->> Note: for modern, this is also applicable for the Akumina Single Page Application
+> Note: for modern, this is also applicable for the Akumina Single Page Application
 
 # See also
 * [Script file ordering in the Master Page](https://github.com/akumina/AkuminaDev/wiki/Akumina-Framework-Performance-Considerations#script-file-ordering-in-the-master-page)
