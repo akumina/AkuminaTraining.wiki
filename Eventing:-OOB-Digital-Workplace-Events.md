@@ -19,6 +19,13 @@ Fires when the loader is shown
 ### /loader/handlesharepointbar/
 Fires during the Digispace loader core step that determines whether the sharepoint bar will be shown or hidden
 
+### /loader/servicehubendpointready/
+For calling graph (Note: introduced in 5.0, but improved in 5.5)
+
+## Page
+
+### /page/loaded/ - for attaching analytics code (new in 5.5)
+
 ## Dashboard
 
 ### /dashboardcontainer/render/
