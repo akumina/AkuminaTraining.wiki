@@ -24,7 +24,13 @@ For calling graph (Note: introduced in 5.0, but improved in 5.5)
 
 ## Page
 
-### /page/loaded/ - for attaching analytics code (new in 5.5)
+### /page/loaded/
+For attaching analytics code (new in 5.5)
+
+## Virtual Master Page
+
+### /virtualmasterpage/didrender/
+Fires when the virtual master page renders
 
 ## Dashboard
 
