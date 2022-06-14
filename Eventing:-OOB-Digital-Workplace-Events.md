@@ -24,6 +24,9 @@ For calling graph (Note: introduced in 5.0, but improved in 5.5)
 
 ## Page
 
+### /page/changed/
+When using the SPA, fires when the page is changed. Note - this is not a full reload of the page, just the interior.
+
 ### /page/loaded/
 For attaching analytics code (new in 5.5)
 
