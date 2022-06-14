@@ -28,12 +28,7 @@ For calling graph (Note: introduced in 5.0, but improved in 5.5)
 When using the SPA, fires when the page is changed. Note - this is not a full reload of the page, just the interior.
 
 ### /page/loaded/
-For attaching analytics code (new in 5.5)
-
-## Virtual Master Page
-
-### /virtualmasterpage/didrender/
-Fires when the virtual master page renders
+Fires after the page has loaded - for attaching analytics code (new in 5.5)
 
 ## Dashboard
 
@@ -46,6 +41,9 @@ Fires whenever the dashboard is navigated to or updated
 Fires when we click on a widget in edit widget mode
 
 ## Widget
+
+### /widget/loaded/
+For those widgets that support it, fires after the widget is loaded (binds its UI and events)
 
 ### /widget/updated/
 Fires after we click ‘Update’ in the WidgetManager Menu
