@@ -28,7 +28,8 @@ For calling graph (Note: introduced in 5.0, but improved in 5.5)
 When using the SPA, fires when the page is changed. Note - this is not a full reload of the page, just the interior.
 
 ### /page/loaded/
-Fires after the page has loaded - for attaching analytics code (new in 5.5)
+Fires after the page has loaded - for attaching analytics code (new in 5.5). Note - this fires when navigating within the SPA as well as on full page load.
+
 
 ## Dashboard
 
