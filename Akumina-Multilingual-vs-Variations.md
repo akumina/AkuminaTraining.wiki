@@ -2,7 +2,7 @@
 The Multilingual feature offers a quantum leap over the current way SharePoint implements multi language. It is meant to address some of the major shortcomings of the Variations feature.
 
 # Managed content approach
-![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/Multilingual_ImportantDates_AK.png)
+![Multilingual ImportantDates_AK](https://akumina.azureedge.net/wiki/training/images/multilingual/multilingual_importantdates_ak.png)
 
 AppManager has taken a very unique approach to the support of multilingual. As you can see in the image, we have language 1 and language 2, English and Spanish. The difference vs variations is there is one front end site, and one site collection, that supports both of these languages. We do not need a different dedicated site for each language that we want to support nor do we have to, within SharePoint, have a different site collection for each language that we want to support.
 
